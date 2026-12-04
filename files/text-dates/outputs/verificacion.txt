@@ -1,0 +1,8 @@
+Rows compared:                 30
+Same date as Python:           29
+Flagged CHECK by both:         1
+Different:                     0
+Equal to the true date:        29 of 29
+Same result in en-US / es-ES:  yes
+Formulas on screen = workbook: yes
+MATCH

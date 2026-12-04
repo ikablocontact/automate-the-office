@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel Date Format Won&#x27;t Change? Fix Text Dates for Good | Automate the Office</title>
+<meta name="description" content="Excel date format won&#x27;t change? Usually the cells are text, not dates. We take one messy export of 30 orders, with dates in five different formats…">
+<link rel="canonical" href="https://ikablocontact.github.io/automate-the-office/text-dates/">
+<meta property="og:type" content="article"><meta property="og:title" content="Excel Date Format Won&#x27;t Change? Fix Text Dates for Good | Automate the Office"><meta property="og:description" content="Excel date format won&#x27;t change? Usually the cells are text, not dates. We take one messy export of 30 orders, with dates in five different formats…">
+<meta property="og:url" content="https://ikablocontact.github.io/automate-the-office/text-dates/"><meta property="og:image" content="https://i.ytimg.com/vi/nl1fugZUXAg/maxresdefault.jpg"><meta property="og:site_name" content="Automate the Office">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Excel Date Format Won&#x27;t Change? Fix Text Dates for Good | Automate the Office"><meta name="twitter:description" content="Excel date format won&#x27;t change? Usually the cells are text, not dates. We take one messy export of 30 orders, with dates in five different formats…"><meta name="twitter:image" content="https://i.ytimg.com/vi/nl1fugZUXAg/maxresdefault.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Excel Date Format Won't Change? Fix Text Dates for Good", "description": "Excel date format won't change? Usually the cells are text, not dates. We take one messy export of 30 orders, with dates in five different formats…", "image": "https://i.ytimg.com/vi/nl1fugZUXAg/maxresdefault.jpg", "inLanguage": "en", "mainEntityOfPage": "https://ikablocontact.github.io/automate-the-office/text-dates/", "author": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "publisher": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "keywords": "excel date format won't change, excel text to date, excel convert text to date, excel dates stored as text, excel mixed date formats, datevalue excel, dd/mm/yyyy mm/dd/yyyy excel, excel formulas, excel tutorial", "datePublished": "2026-11-17T09:20:00Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Excel Date Format Won't Change? Fix Text Dates for Good", "description": "Excel date format won't change? Usually the cells are text, not dates. We take one messy export of 30 orders, with dates in five different formats (dd/mm/yyyy, mm/dd/yyyy, yyyy-mm-dd, month names and serial numbers) plus hidden spaces, and find out why changing the format does nothing. Then we see why the DATEVALUE function gives different answers under different regional settings, deal with the ambiguous text 03/04/2026 using an explicit rule, and build formulas that turn every date into a real date. The result is checked with a separate Python script. Tested in LibreOffice, not in desktop Excel.", "thumbnailUrl": "https://i.ytimg.com/vi/nl1fugZUXAg/maxresdefault.jpg", "embedUrl": "https://www.youtube.com/embed/nl1fugZUXAg", "contentUrl": "https://youtu.be/nl1fugZUXAg", "duration": "PT4M47S", "uploadDate": "2026-11-17T09:20:00Z"}</script>
+<style>
+:root{--bg:#fff;--fg:#1b2430;--mut:#5b6b7d;--acc:#0b6bcb;--card:#f3f6fa;--bd:#d8e0ea;--code:#f6f8fa}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1621;--fg:#e8eef5;--mut:#8fa3b8;--acc:#4cc2ff;--card:#162231;--bd:#243449;--code:#0a0f16}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:820px;margin:0 auto;padding:0 20px}header{padding-top:22px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header a{color:var(--mut);text-decoration:none;font-weight:600}a{color:var(--acc)}h1{font-size:2rem;line-height:1.2;margin:.6em 0 .4em}h2{font-size:1.4rem;margin:1.8em 0 .4em}
+.video{position:relative;padding-top:56.25%;margin:1em 0;border-radius:10px;overflow:hidden;background:#000}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+pre{background:var(--code);border:1px solid var(--bd);border-radius:8px;padding:14px;overflow:auto;font-size:.82rem;line-height:1.5}code{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+table{border-collapse:collapse;width:100%;margin:1em 0}td,th{border:1px solid var(--bd);padding:8px 10px;text-align:left}th{background:var(--card)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;list-style:none;padding:0}.cards a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--fg);height:100%}
+.cards img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}.cards span{display:block;padding:10px 12px;font-weight:600;line-height:1.3;font-size:1rem}
+footer{color:var(--mut);font-size:.9rem;padding-top:30px;padding-bottom:40px}.lead{color:var(--mut)}
+.highlight .c,.highlight .c1{color:#6a8a6a}.highlight .k,.highlight .kn,.highlight .kd{color:#cf222e}.highlight .s,.highlight .s1,.highlight .s2{color:#0a7a3d}.highlight .mi,.highlight .mf{color:#0b6bcb}
+pre { line-height: 125%; }
+td.linenos .normal { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.highlight .hll { background-color: #ffffcc }
+.highlight { background: #f0f0f0; }
+.highlight .c { color: #60A0B0; font-style: italic } /* Comment */
+.highlight .err { border: 1px solid #F00 } /* Error */
+.highlight .k { color: #007020; font-weight: bold } /* Keyword */
+.highlight .o { color: #666 } /* Operator */
+.highlight .ch { color: #60A0B0; font-style: italic } /* Comment.Hashbang */
+.highlight .cm { color: #60A0B0; font-style: italic } /* Comment.Multiline */
+.highlight .cp { color: #007020 } /* Comment.Preproc */
+.highlight .cpf { color: #60A0B0; font-style: italic } /* Comment.PreprocFile */
+.highlight .c1 { color: #60A0B0; font-style: italic } /* Comment.Single */
+.highlight .cs { color: #60A0B0; background-color: #FFF0F0 } /* Comment.Special */
+.highlight .gd { color: #A00000 } /* Generic.Deleted */
+.highlight .ge { font-style: italic } /* Generic.Emph */
+.highlight .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.highlight .gr { color: #F00 } /* Generic.Error */
+.highlight .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.highlight .gi { color: #00A000 } /* Generic.Inserted */
+.highlight .go { color: #888 } /* Generic.Output */
+.highlight .gp { color: #C65D09; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.highlight .gt { color: #04D } /* Generic.Traceback */
+.highlight .kc { color: #007020; font-weight: bold } /* Keyword.Constant */
+.highlight .kd { color: #007020; font-weight: bold } /* Keyword.Declaration */
+.highlight .kn { color: #007020; font-weight: bold } /* Keyword.Namespace */
+.highlight .kp { color: #007020 } /* Keyword.Pseudo */
+.highlight .kr { color: #007020; font-weight: bold } /* Keyword.Reserved */
+.highlight .kt { color: #902000 } /* Keyword.Type */
+.highlight .m { color: #40A070 } /* Literal.Number */
+.highlight .s { color: #4070A0 } /* Literal.String */
+.highlight .na { color: #4070A0 } /* Name.Attribute */
+.highlight .nb { color: #007020 } /* Name.Builtin */
+.highlight .nc { color: #0E84B5; font-weight: bold } /* Name.Class */
+.highlight .no { color: #60ADD5 } /* Name.Constant */
+.highlight .nd { color: #555; font-weight: bold } /* Name.Decorator */
+.highlight .ni { color: #D55537; font-weight: bold } /* Name.Entity */
+.highlight .ne { color: #007020 } /* Name.Exception */
+.highlight .nf { color: #06287E } /* Name.Function */
+.highlight .nl { color: #002070; font-weight: bold } /* Name.Label */
+.highlight .nn { color: #0E84B5; font-weight: bold } /* Name.Namespace */
+.highlight .nt { color: #062873; font-weight: bold } /* Name.Tag */
+.highlight .nv { color: #BB60D5 } /* Name.Variable */
+.highlight .ow { color: #007020; font-weight: bold } /* Operator.Word */
+.highlight .w { color: #BBB } /* Text.Whitespace */
+.highlight .mb { color: #40A070 } /* Literal.Number.Bin */
+.highlight .mf { color: #40A070 } /* Literal.Number.Float */
+.highlight .mh { color: #40A070 } /* Literal.Number.Hex */
+.highlight .mi { color: #40A070 } /* Literal.Number.Integer */
+.highlight .mo { color: #40A070 } /* Literal.Number.Oct */
+.highlight .sa { color: #4070A0 } /* Literal.String.Affix */
+.highlight .sb { color: #4070A0 } /* Literal.String.Backtick */
+.highlight .sc { color: #4070A0 } /* Literal.String.Char */
+.highlight .dl { color: #4070A0 } /* Literal.String.Delimiter */
+.highlight .sd { color: #4070A0; font-style: italic } /* Literal.String.Doc */
+.highlight .s2 { color: #4070A0 } /* Literal.String.Double */
+.highlight .se { color: #4070A0; font-weight: bold } /* Literal.String.Escape */
+.highlight .sh { color: #4070A0 } /* Literal.String.Heredoc */
+.highlight .si { color: #70A0D0; font-style: italic } /* Literal.String.Interpol */
+.highlight .sx { color: #C65D09 } /* Literal.String.Other */
+.highlight .sr { color: #235388 } /* Literal.String.Regex */
+.highlight .s1 { color: #4070A0 } /* Literal.String.Single */
+.highlight .ss { color: #517918 } /* Literal.String.Symbol */
+.highlight .bp { color: #007020 } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #06287E } /* Name.Function.Magic */
+.highlight .vc { color: #BB60D5 } /* Name.Variable.Class */
+.highlight .vg { color: #BB60D5 } /* Name.Variable.Global */
+.highlight .vi { color: #BB60D5 } /* Name.Variable.Instance */
+.highlight .vm { color: #BB60D5 } /* Name.Variable.Magic */
+.highlight .il { color: #40A070 } /* Literal.Number.Integer.Long */</style></head>
+<body><header><a href="https://ikablocontact.github.io/automate-the-office/">Automate the Office</a><a href="https://www.youtube.com/@AutomateTheOffice">YouTube channel</a></header>
+<main>
+<article><h1>Excel Date Format Won&#x27;t Change? Fix Text Dates for Good</h1>
+<p class="lead">Tutorial · 4:47 video · 2026-11-17</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nl1fugZUXAg" title="Excel Date Format Won&#x27;t Change? Fix Text Dates for Good" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p>Excel date format won't change? Usually the cells are text, not dates. We take one messy export of 30 orders, with dates in five different formats (dd/mm/yyyy, mm/dd/yyyy, yyyy-mm-dd, month names and serial numbers) plus hidden spaces, and find out why changing the format does nothing. Then we see why the DATEVALUE function gives different answers under different regional settings, deal with the ambiguous text 03/04/2026 using an explicit rule, and build formulas that turn every date into a real date. The result is checked with a separate Python script. Tested in LibreOffice, not in desktop Excel.</p>
+<p>Watch the video on YouTube: <a href="https://youtu.be/nl1fugZUXAg">https://youtu.be/nl1fugZUXAg</a>. Spanish audio track available in the video's settings (gear icon, Audio track).</p>
+<h2>In this video</h2>
+<ul>
+<li><a href="https://youtu.be/nl1fugZUXAg?t=0">0:00 The problem</a></li>
+<li><a href="https://youtu.be/nl1fugZUXAg?t=26">0:26 Why the format does nothing</a></li>
+<li><a href="https://youtu.be/nl1fugZUXAg?t=47">0:47 Five formats in one column</a></li>
+<li><a href="https://youtu.be/nl1fugZUXAg?t=68">1:08 Why DATEVALUE is not enough</a></li>
+<li><a href="https://youtu.be/nl1fugZUXAg?t=101">1:41 The rule for 03/04/2026</a></li>
+<li><a href="https://youtu.be/nl1fugZUXAg?t=128">2:08 The fix, step by step</a></li>
+<li><a href="https://youtu.be/nl1fugZUXAg?t=198">3:18 Checking the result</a></li>
+<li><a href="https://youtu.be/nl1fugZUXAg?t=241">4:01 Limits</a></li>
+<li><a href="https://youtu.be/nl1fugZUXAg?t=274">4:34 Next video</a></li>
+</ul>
+<h2>The problem</h2>
+<p>You select a column of dates and change the format. Nothing changes. In this video we take one messy export, find out why, fix every date with formulas, and check the result with Python.</p>
+<p>Here are 30 orders from a fictional company, with dates from three sources. We set the date format, year, month, day, on the whole column. Most dates did not change.</p>
+<p><em>On screen: dates_export.xlsx · Orders, see it at <a href="https://youtu.be/nl1fugZUXAg?t=13">0:13</a>.</em></p>
+<h2>Why the format does nothing</h2>
+<p>The reason is in the file. We count how each cell is stored. Three cells are real dates, and their format worked. The other 27 are text. Excel stores dates as serial numbers, says Microsoft, and a date format only changes how a number is shown. Text has no number to change.</p>
+<pre class="highlight"><code>$ python inspect_types.py
+Date column, cells:    30
+Number format on all:  yyyy-mm-dd
+
+Stored as a number:     3   (the format works)
+Stored as text:        27   (the format does nothing)
+</code></pre>
+
+<h2>Five formats in one column</h2>
+<p>The text is not consistent either. We group the cells by format. Slash dates are the biggest group, 14 cells, and seven of them can be read two ways. Then year first, two kinds of month names, and serial numbers. Some cells also hide extra spaces, two of them character 160.</p>
+<pre class="highlight"><code>$ python list_formats.py
+Cells in the Date column:  30
+
+Format                    Cells   Example
+dd/mm/yyyy or mm/dd/yyyy     14   25/03/2026
+yyyy-mm-dd                    5   2026-03-12
+day Mon yyyy                  3   30 Apr 2026
+Month day, yyyy               3   April 16, 2026
+serial number                 5   46136
+
+Extra normal spaces:        3
+Non-breaking spaces (160):  2
+Slash dates that read both ways: 7 of 14
+</code></pre>
+
+<h2>Why DATEVALUE is not enough</h2>
+<p>The usual answer is DATEVALUE. We try it on the 27 text cells. With a US setting in LibreOffice, 14 dates are right, 4 are wrong with no error, and 9 are errors. With a Spanish setting the answers change: 03/04/2026 is March 4 in one and April 3 in the other. Microsoft says the result depends on the system date setting. Counting April orders this way gives 5 or 6. The real number is 11.</p>
+<pre class="highlight"><code>$ python naive_datevalue.py
+=DATEVALUE(C2), LibreOffice, 27 text cells, not cleaned
+
+Regional setting  Right  Wrong date  #VALUE!  April orders
+en-US                14           4        9             5
+es-ES                14           3       10             6
+
+April orders among those 27, really: 11
+
+Text 03/04/2026, really 3 April:
+  en-US gives 2026-03-04, es-ES gives 2026-04-03
+</code></pre>
+
+<h2>The rule for 03/04/2026</h2>
+<p>Now the hard part: 03/04/2026. April 3, or March 4? The text alone cannot say, so we need an explicit rule. In this made-up case the Source column gives it. The EU shop writes the day first. The US shop writes the month first. If the month comes out above 12, the row contradicts its source, and we mark it CHECK instead of guessing.</p>
+<p><strong>The rule for slash dates</strong></p>
+<ul>
+<li>EU shop: dd/mm/yyyy</li>
+<li>US shop: mm/dd/yyyy</li>
+<li>Month above 12: CHECK, never guess</li>
+<li>No Source column? Ask who made the file</li>
+</ul>
+<h2>The fix, step by step</h2>
+<p>First, clean the text. SUBSTITUTE swaps the non-breaking space for a normal one, and TRIM removes extra spaces. Microsoft says TRIM alone does not remove character 160. Then we detect the format from the shape of the text.</p>
+<p><code>formulas.txt</code>, lines 3 to 11:</p>
+<pre class="highlight"><code>D  Cleaned text
+=TRIM(SUBSTITUTE(C2,UNICHAR(160)," "))
+
+E  Format
+=IF(LEN(D2)=5,"serial",
+ IF(MID(D2,5,1)="-","ISO",
+ IF(MID(D2,3,1)="/","slash",
+ IF(ISNUMBER(-LEFT(D2,1)),
+  "day-month-name","month-name"))))
+</code></pre>
+
+<p>Then we take the date apart. The month formula shows the idea. For slash dates, the Source column decides which number is the month. For month names, SEARCH finds the name in a string of twelve abbreviations, and its position gives the month.</p>
+<p><code>formulas.txt</code>, lines 23 to 32:</p>
+<pre class="highlight"><code>G  Month
+=IF(E2="ISO",VALUE(MID(D2,6,2)),
+ IF(E2="slash",VALUE(IF(B2="EU shop",
+  MID(D2,4,2),LEFT(D2,2))),
+ IF(E2="day-month-name",
+  (SEARCH(MID(D2,FIND(" ",D2)+1,3),
+  "JanFebMarAprMayJunJulAugSepOctNovDec")+2)/3,
+ IF(E2="month-name",
+  (SEARCH(LEFT(D2,3),
+  "JanFebMarAprMayJunJulAugSepOctNovDec")+2)/3,""))))
+</code></pre>
+
+<p>Last, the date. A serial number just becomes a number. Everything else goes into DATE, which builds a date from three numbers and reads no text. One guard: if the month is above 12, we return CHECK. DATE would not complain. Microsoft says it adds the extra months to the year.</p>
+<p><code>formulas.txt</code>, lines 34 to 42:</p>
+<pre class="highlight"><code>H  Year
+=IF(E2="serial","",
+ IF(E2="ISO",VALUE(LEFT(D2,4)),
+ VALUE(RIGHT(D2,4))))
+
+I  Date (clean)
+=IF(E2="serial",VALUE(D2),
+ IF(G2&gt;12,"CHECK",
+ DATE(H2,G2,F2)))
+</code></pre>
+
+<p>Here is the result. Every row now has a real date, in one format. One row says CHECK, in red. It says US shop, but its date has the day first. A person has to decide that one, not a formula.</p>
+<p><em>On screen: date_fix.xlsx · Orders, see it at <a href="https://youtu.be/nl1fugZUXAg?t=183">3:03</a>.</em></p>
+<h2>Checking the result</h2>
+<p>Here is the ambiguous text again. The same text, 03/04/2026, gives April 3 for the EU shop and March 4 for the US shop. The rule decides, and it is written down. The row that contradicts its source is flagged.</p>
+<pre class="highlight"><code>$ python show_ambiguous.py
+The same text, 03/04/2026, from two sources
+
+Order   Source   Text         Day  Month  Date
+A-2002  US shop  03/04/2026     4      3  2026-03-04
+A-2014  EU shop  03/04/2026     3      4  2026-04-03
+
+Rule: EU shop = dd/mm/yyyy, US shop = mm/dd/yyyy
+A month above 12 is a contradiction:
+A-2020  US shop  25/03/2026     3     25  CHECK
+</code></pre>
+
+<p>As always, we check the check. A separate Python script reads the raw text with the same rule, using the datetime module and no spreadsheet functions. It agrees in 29 rows and flags the same one row. All 29 match the true dates we used to build the text. The result is identical in both settings.</p>
+<pre class="highlight"><code>$ python verify.py
+Rows compared:                 30
+Same date as Python:           29
+Flagged CHECK by both:         1
+Different:                     0
+Equal to the true date:        29 of 29
+Same result in en-US / es-ES:  yes
+Formulas on screen = workbook: yes
+MATCH
+</code></pre>
+
+<h2>Limits</h2>
+<p>Now the limits. We ran everything in LibreOffice, not desktop Excel, so check your own file. Microsoft says DATEVALUE can vary with the system date setting; we did not test Excel. Our formulas need four digit years, English month names and these five formats, and do not check impossible days like February 31. UNICHAR needs a recent Excel. And the Source rule is an assumption: in your data, ask who made the file.</p>
+<p><strong>What this does not cover</strong></p>
+<ul>
+<li>Tested in LibreOffice; DATEVALUE and UNICHAR not tested in Excel</li>
+<li>Needs 4-digit years, English month names, these 5 formats</li>
+<li>Impossible days (February 31) are not checked</li>
+<li>The Source rule is an assumption: ask who made your file</li>
+</ul>
+<h2>Next video</h2>
+<p>Next time, a weekly KPI dashboard, built from CSV files.</p>
+<h2>Download the files</h2>
+<p>The scripts and small data files used in this video (the data is fictional). Folder: <a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/"><code>files/text-dates/</code></a>.</p>
+<ul>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/build_case.py">build_case.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/date_fix.xlsx">date_fix.xlsx</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/dates_export.xlsx">dates_export.xlsx</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/formulas.txt">formulas.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/inspect_types.py">inspect_types.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/list_formats.py">list_formats.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/lo.py">lo.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/naive_datevalue.py">naive_datevalue.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/show_ambiguous.py">show_ambiguous.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/truth.csv">truth.csv</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/verify.py">verify.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/outputs/ambiguo.txt">outputs/ambiguo.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/outputs/formatos.txt">outputs/formatos.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/outputs/ingenuo.txt">outputs/ingenuo.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/outputs/tipos.txt">outputs/tipos.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/text-dates/outputs/verificacion.txt">outputs/verificacion.txt</a></li>
+</ul>
+<h2>More</h2>
+<ul>
+<li>Video: <a href="https://youtu.be/nl1fugZUXAg">Excel Date Format Won't Change? Fix Text Dates for Good</a></li>
+<li>Channel: <a href="https://www.youtube.com/@AutomateTheOffice">Automate the Office</a></li>
+<li>All tutorials: <a href="https://ikablocontact.github.io/automate-the-office/">https://ikablocontact.github.io/automate-the-office/</a></li>
+</ul>
+<p><em>The data in these tutorials is fictional. Every number quoted comes from code that was actually run.</em></p>
+</article>
+</main>
+<footer>Automate the Office · tutorials to automate office work with Excel, Python and free tools. <a href="https://www.youtube.com/@AutomateTheOffice">Subscribe on YouTube</a>.</footer>
+</body></html>

@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel Expense Tracker: Turn a Messy Sheet Into a Clean One | Automate the Office</title>
+<meta name="description" content="An expense sheet can look fine and still report the wrong total. We take a messy sheet of 45 fictional expenses, with subtotal rows in the middle of the…">
+<link rel="canonical" href="https://ikablocontact.github.io/automate-the-office/expense-tracker/">
+<meta property="og:type" content="article"><meta property="og:title" content="Excel Expense Tracker: Turn a Messy Sheet Into a Clean One | Automate the Office"><meta property="og:description" content="An expense sheet can look fine and still report the wrong total. We take a messy sheet of 45 fictional expenses, with subtotal rows in the middle of the…">
+<meta property="og:url" content="https://ikablocontact.github.io/automate-the-office/expense-tracker/"><meta property="og:image" content="https://i.ytimg.com/vi/MQgj4x6xmNY/maxresdefault.jpg"><meta property="og:site_name" content="Automate the Office">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Excel Expense Tracker: Turn a Messy Sheet Into a Clean One | Automate the Office"><meta name="twitter:description" content="An expense sheet can look fine and still report the wrong total. We take a messy sheet of 45 fictional expenses, with subtotal rows in the middle of the…"><meta name="twitter:image" content="https://i.ytimg.com/vi/MQgj4x6xmNY/maxresdefault.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Excel Expense Tracker: Turn a Messy Sheet Into a Clean One", "description": "An expense sheet can look fine and still report the wrong total. We take a messy sheet of 45 fictional expenses, with subtotal rows in the middle of the…", "image": "https://i.ytimg.com/vi/MQgj4x6xmNY/maxresdefault.jpg", "inLanguage": "en", "mainEntityOfPage": "https://ikablocontact.github.io/automate-the-office/expense-tracker/", "author": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "publisher": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "keywords": "excel expense tracker, excel expense tracker tutorial, excel monthly expense tracker, excel data cleaning, excel drop down list, excel sumifs, excel table, excel tutorial", "datePublished": "2026-11-03T09:20:00Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Excel Expense Tracker: Turn a Messy Sheet Into a Clean One", "description": "An expense sheet can look fine and still report the wrong total. We take a messy sheet of 45 fictional expenses, with subtotal rows in the middle of the data, amounts stored as text, dates in two shapes and the same category spelled 19 ways, and clean it in five changes: a flat table, real numbers, real dates, one spelling per category with a drop-down list, and a summary that reads from an Excel table. After each change we measure what improved, and at the end we check the result against a plain Python calculation. Tested in LibreOffice, not in desktop Excel.", "thumbnailUrl": "https://i.ytimg.com/vi/MQgj4x6xmNY/maxresdefault.jpg", "embedUrl": "https://www.youtube.com/embed/MQgj4x6xmNY", "contentUrl": "https://youtu.be/MQgj4x6xmNY", "duration": "PT4M35S", "uploadDate": "2026-11-03T09:20:00Z"}</script>
+<style>
+:root{--bg:#fff;--fg:#1b2430;--mut:#5b6b7d;--acc:#0b6bcb;--card:#f3f6fa;--bd:#d8e0ea;--code:#f6f8fa}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1621;--fg:#e8eef5;--mut:#8fa3b8;--acc:#4cc2ff;--card:#162231;--bd:#243449;--code:#0a0f16}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:820px;margin:0 auto;padding:0 20px}header{padding-top:22px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header a{color:var(--mut);text-decoration:none;font-weight:600}a{color:var(--acc)}h1{font-size:2rem;line-height:1.2;margin:.6em 0 .4em}h2{font-size:1.4rem;margin:1.8em 0 .4em}
+.video{position:relative;padding-top:56.25%;margin:1em 0;border-radius:10px;overflow:hidden;background:#000}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+pre{background:var(--code);border:1px solid var(--bd);border-radius:8px;padding:14px;overflow:auto;font-size:.82rem;line-height:1.5}code{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+table{border-collapse:collapse;width:100%;margin:1em 0}td,th{border:1px solid var(--bd);padding:8px 10px;text-align:left}th{background:var(--card)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;list-style:none;padding:0}.cards a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--fg);height:100%}
+.cards img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}.cards span{display:block;padding:10px 12px;font-weight:600;line-height:1.3;font-size:1rem}
+footer{color:var(--mut);font-size:.9rem;padding-top:30px;padding-bottom:40px}.lead{color:var(--mut)}
+.highlight .c,.highlight .c1{color:#6a8a6a}.highlight .k,.highlight .kn,.highlight .kd{color:#cf222e}.highlight .s,.highlight .s1,.highlight .s2{color:#0a7a3d}.highlight .mi,.highlight .mf{color:#0b6bcb}
+pre { line-height: 125%; }
+td.linenos .normal { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.highlight .hll { background-color: #ffffcc }
+.highlight { background: #f0f0f0; }
+.highlight .c { color: #60A0B0; font-style: italic } /* Comment */
+.highlight .err { border: 1px solid #F00 } /* Error */
+.highlight .k { color: #007020; font-weight: bold } /* Keyword */
+.highlight .o { color: #666 } /* Operator */
+.highlight .ch { color: #60A0B0; font-style: italic } /* Comment.Hashbang */
+.highlight .cm { color: #60A0B0; font-style: italic } /* Comment.Multiline */
+.highlight .cp { color: #007020 } /* Comment.Preproc */
+.highlight .cpf { color: #60A0B0; font-style: italic } /* Comment.PreprocFile */
+.highlight .c1 { color: #60A0B0; font-style: italic } /* Comment.Single */
+.highlight .cs { color: #60A0B0; background-color: #FFF0F0 } /* Comment.Special */
+.highlight .gd { color: #A00000 } /* Generic.Deleted */
+.highlight .ge { font-style: italic } /* Generic.Emph */
+.highlight .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.highlight .gr { color: #F00 } /* Generic.Error */
+.highlight .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.highlight .gi { color: #00A000 } /* Generic.Inserted */
+.highlight .go { color: #888 } /* Generic.Output */
+.highlight .gp { color: #C65D09; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.highlight .gt { color: #04D } /* Generic.Traceback */
+.highlight .kc { color: #007020; font-weight: bold } /* Keyword.Constant */
+.highlight .kd { color: #007020; font-weight: bold } /* Keyword.Declaration */
+.highlight .kn { color: #007020; font-weight: bold } /* Keyword.Namespace */
+.highlight .kp { color: #007020 } /* Keyword.Pseudo */
+.highlight .kr { color: #007020; font-weight: bold } /* Keyword.Reserved */
+.highlight .kt { color: #902000 } /* Keyword.Type */
+.highlight .m { color: #40A070 } /* Literal.Number */
+.highlight .s { color: #4070A0 } /* Literal.String */
+.highlight .na { color: #4070A0 } /* Name.Attribute */
+.highlight .nb { color: #007020 } /* Name.Builtin */
+.highlight .nc { color: #0E84B5; font-weight: bold } /* Name.Class */
+.highlight .no { color: #60ADD5 } /* Name.Constant */
+.highlight .nd { color: #555; font-weight: bold } /* Name.Decorator */
+.highlight .ni { color: #D55537; font-weight: bold } /* Name.Entity */
+.highlight .ne { color: #007020 } /* Name.Exception */
+.highlight .nf { color: #06287E } /* Name.Function */
+.highlight .nl { color: #002070; font-weight: bold } /* Name.Label */
+.highlight .nn { color: #0E84B5; font-weight: bold } /* Name.Namespace */
+.highlight .nt { color: #062873; font-weight: bold } /* Name.Tag */
+.highlight .nv { color: #BB60D5 } /* Name.Variable */
+.highlight .ow { color: #007020; font-weight: bold } /* Operator.Word */
+.highlight .w { color: #BBB } /* Text.Whitespace */
+.highlight .mb { color: #40A070 } /* Literal.Number.Bin */
+.highlight .mf { color: #40A070 } /* Literal.Number.Float */
+.highlight .mh { color: #40A070 } /* Literal.Number.Hex */
+.highlight .mi { color: #40A070 } /* Literal.Number.Integer */
+.highlight .mo { color: #40A070 } /* Literal.Number.Oct */
+.highlight .sa { color: #4070A0 } /* Literal.String.Affix */
+.highlight .sb { color: #4070A0 } /* Literal.String.Backtick */
+.highlight .sc { color: #4070A0 } /* Literal.String.Char */
+.highlight .dl { color: #4070A0 } /* Literal.String.Delimiter */
+.highlight .sd { color: #4070A0; font-style: italic } /* Literal.String.Doc */
+.highlight .s2 { color: #4070A0 } /* Literal.String.Double */
+.highlight .se { color: #4070A0; font-weight: bold } /* Literal.String.Escape */
+.highlight .sh { color: #4070A0 } /* Literal.String.Heredoc */
+.highlight .si { color: #70A0D0; font-style: italic } /* Literal.String.Interpol */
+.highlight .sx { color: #C65D09 } /* Literal.String.Other */
+.highlight .sr { color: #235388 } /* Literal.String.Regex */
+.highlight .s1 { color: #4070A0 } /* Literal.String.Single */
+.highlight .ss { color: #517918 } /* Literal.String.Symbol */
+.highlight .bp { color: #007020 } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #06287E } /* Name.Function.Magic */
+.highlight .vc { color: #BB60D5 } /* Name.Variable.Class */
+.highlight .vg { color: #BB60D5 } /* Name.Variable.Global */
+.highlight .vi { color: #BB60D5 } /* Name.Variable.Instance */
+.highlight .vm { color: #BB60D5 } /* Name.Variable.Magic */
+.highlight .il { color: #40A070 } /* Literal.Number.Integer.Long */</style></head>
+<body><header><a href="https://ikablocontact.github.io/automate-the-office/">Automate the Office</a><a href="https://www.youtube.com/@AutomateTheOffice">YouTube channel</a></header>
+<main>
+<article><h1>Excel Expense Tracker: Turn a Messy Sheet Into a Clean One</h1>
+<p class="lead">Tutorial · 4:35 video · 2026-11-03</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/MQgj4x6xmNY" title="Excel Expense Tracker: Turn a Messy Sheet Into a Clean One" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p>An expense sheet can look fine and still report the wrong total. We take a messy sheet of 45 fictional expenses, with subtotal rows in the middle of the data, amounts stored as text, dates in two shapes and the same category spelled 19 ways, and clean it in five changes: a flat table, real numbers, real dates, one spelling per category with a drop-down list, and a summary that reads from an Excel table. After each change we measure what improved, and at the end we check the result against a plain Python calculation. Tested in LibreOffice, not in desktop Excel.</p>
+<p>Watch the video on YouTube: <a href="https://youtu.be/MQgj4x6xmNY">https://youtu.be/MQgj4x6xmNY</a>. Spanish audio track available in the video's settings (gear icon, Audio track).</p>
+<h2>In this video</h2>
+<ul>
+<li><a href="https://youtu.be/MQgj4x6xmNY?t=0">0:00 The messy sheet</a></li>
+<li><a href="https://youtu.be/MQgj4x6xmNY?t=44">0:44 1: One flat table</a></li>
+<li><a href="https://youtu.be/MQgj4x6xmNY?t=79">1:19 2: Real numbers</a></li>
+<li><a href="https://youtu.be/MQgj4x6xmNY?t=107">1:47 3: Real dates</a></li>
+<li><a href="https://youtu.be/MQgj4x6xmNY?t=139">2:19 4: One spelling per category</a></li>
+<li><a href="https://youtu.be/MQgj4x6xmNY?t=179">2:59 5: A summary from the table</a></li>
+<li><a href="https://youtu.be/MQgj4x6xmNY?t=221">3:41 Checking the result</a></li>
+<li><a href="https://youtu.be/MQgj4x6xmNY?t=241">4:01 Limits</a></li>
+<li><a href="https://youtu.be/MQgj4x6xmNY?t=262">4:22 Next video</a></li>
+</ul>
+<h2>The messy sheet</h2>
+<p>This expense sheet looks fine. But its total is wrong, and nothing warns you. In this video we clean it in five changes. After each change, we measure what got better.</p>
+<p>The data is fictional: 45 expenses, from July to September. Look closely. Some amounts are text, and sit on the left. Some dates are text too. The same category is spelled many ways: Food, food, Grocery, Groceries. And a subtotal row sits in the middle of the data.</p>
+<p><em>On screen: expenses_before.xlsx · Expenses, see it at <a href="https://youtu.be/MQgj4x6xmNY?t=12">0:12</a>.</em></p>
+<p>At the bottom, there is a total: 8,474. Remember this number. It is not the real total, and we will check it against Python at the end.</p>
+<p><em>On screen: expenses_before.xlsx · Expenses, see it at <a href="https://youtu.be/MQgj4x6xmNY?t=33">0:33</a>.</em></p>
+<h2>1: One flat table</h2>
+<p>Change one: a flat table. One header row, and one expense per row. The script keeps only the rows that have a description. That removes the title, the month labels, the blank rows and the subtotals.</p>
+<p><code>clean.py</code>, lines 18 to 25:</p>
+<pre class="highlight"><code><span class="k">def</span><span class="w"> </span><span class="nf">step1_flat_table</span><span class="p">(</span><span class="n">ws</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""One header row, one expense per row. No title, month labels, subtotals or blank rows."""</span>
+    <span class="n">ws</span><span class="o">.</span><span class="n">unmerge_cells</span><span class="p">(</span><span class="s2">"A1:E1"</span><span class="p">)</span>
+    <span class="n">expenses</span> <span class="o">=</span> <span class="p">[</span><span class="n">r</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">ws</span><span class="o">.</span><span class="n">iter_rows</span><span class="p">(</span><span class="n">min_row</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">max_col</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">values_only</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="k">if</span> <span class="n">r</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">]</span>
+    <span class="n">ws</span><span class="o">.</span><span class="n">delete_rows</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">ws</span><span class="o">.</span><span class="n">max_row</span><span class="p">)</span>
+    <span class="n">ws</span><span class="o">.</span><span class="n">append</span><span class="p">([</span><span class="s2">"Date"</span><span class="p">,</span> <span class="s2">"Description"</span><span class="p">,</span> <span class="s2">"Category"</span><span class="p">,</span> <span class="s2">"Amount"</span><span class="p">,</span> <span class="s2">"Method"</span><span class="p">])</span>
+    <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">expenses</span><span class="p">:</span>
+        <span class="n">ws</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">r</span><span class="p">))</span>
+</code></pre>
+
+<p>Eight rows in the range were not expenses. Now there are none. And the total drops from 8,474 to 4,237. Exactly half, because the old total added each subtotal on top of the expenses it already summed.</p>
+<pre class="highlight"><code>$ python measure.py 1
+Step 1: one flat table
+
+                                before      after
+Rows in the data range              53         45
+Rows that are not expenses           8          0
+Total the sheet reports       8,473.94   4,236.97
+</code></pre>
+
+<h2>2: Real numbers</h2>
+<p>Change two: real numbers. Eight amounts were stored as text, some with a dollar sign. The SUM function ignores text, and Microsoft says so. So those eight expenses never reached the total. The script turns each one into a number.</p>
+<p><code>clean.py</code>, lines 28 to 32:</p>
+<pre class="highlight"><code><span class="k">def</span><span class="w"> </span><span class="nf">step2_numbers</span><span class="p">(</span><span class="n">ws</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Amounts stored as text ('34.90', '$12.00') become real numbers."""</span>
+    <span class="k">for</span> <span class="p">(</span><span class="n">cell</span><span class="p">,)</span> <span class="ow">in</span> <span class="n">ws</span><span class="o">.</span><span class="n">iter_rows</span><span class="p">(</span><span class="n">min_row</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">min_col</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">max_col</span><span class="o">=</span><span class="mi">4</span><span class="p">):</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">cell</span><span class="o">.</span><span class="n">value</span><span class="p">,</span> <span class="nb">str</span><span class="p">):</span>
+            <span class="n">cell</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">cell</span><span class="o">.</span><span class="n">value</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"$"</span><span class="p">,</span> <span class="s2">""</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">","</span><span class="p">,</span> <span class="s2">""</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()),</span> <span class="mi">2</span><span class="p">)</span>
+</code></pre>
+
+<p>Amounts stored as text: eight, now zero. And the total grows from 4,237 to 4,753.</p>
+<pre class="highlight"><code>$ python measure.py 2
+Step 2: real numbers
+
+                             before      after
+Amounts stored as text            8          0
+Total the sheet reports    4,236.97   4,753.31
+</code></pre>
+
+<h2>3: Real dates</h2>
+<p>Change three: real dates. Some dates were real, and some were text, in two different shapes. A date stored as text cannot be filtered by month. The script reads both shapes and stores true dates. If it meets a shape it does not know, it stops.</p>
+<p><code>clean.py</code>, lines 35 to 47:</p>
+<pre class="highlight"><code><span class="k">def</span><span class="w"> </span><span class="nf">step3_dates</span><span class="p">(</span><span class="n">ws</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Dates stored as text ('2026-07-03', '3 Jul 2026') become real dates."""</span>
+    <span class="k">for</span> <span class="p">(</span><span class="n">cell</span><span class="p">,)</span> <span class="ow">in</span> <span class="n">ws</span><span class="o">.</span><span class="n">iter_rows</span><span class="p">(</span><span class="n">min_row</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_col</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">cell</span><span class="o">.</span><span class="n">value</span><span class="p">,</span> <span class="nb">str</span><span class="p">):</span>
+            <span class="k">for</span> <span class="n">fmt</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"%Y-%m-</span><span class="si">%d</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"</span><span class="si">%d</span><span class="s2"> %b %Y"</span><span class="p">):</span>
+                <span class="k">try</span><span class="p">:</span>
+                    <span class="n">cell</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="n">dt</span><span class="o">.</span><span class="n">datetime</span><span class="o">.</span><span class="n">strptime</span><span class="p">(</span><span class="n">cell</span><span class="o">.</span><span class="n">value</span><span class="o">.</span><span class="n">strip</span><span class="p">(),</span> <span class="n">fmt</span><span class="p">)</span>
+                    <span class="k">break</span>
+                <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+                    <span class="k">pass</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"Unknown date format: "</span> <span class="o">+</span> <span class="n">cell</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
+        <span class="n">cell</span><span class="o">.</span><span class="n">number_format</span> <span class="o">=</span> <span class="s2">"yyyy-mm-dd"</span>
+</code></pre>
+
+<p>Rows with a real date: from 15 to 45. And look at July. A formula that adds July by date found 1,091. The real July total is 1,573.</p>
+<pre class="highlight"><code>$ python measure.py 3
+Step 3: real dates
+
+                               before      after
+Rows with a real date              15         45
+July total, found by date    1,090.99   1,573.29
+</code></pre>
+
+<h2>4: One spelling per category</h2>
+<p>Change four: one spelling for each category. A small map turns Food, food, Grocery and the others into Groceries. Then a list on its own sheet feeds a drop-down on the Category column. Its alert style is Stop, which blocks anything not on the list.</p>
+<p><code>clean.py</code>, lines 50 to 61:</p>
+<pre class="highlight"><code><span class="k">def</span><span class="w"> </span><span class="nf">step4_categories</span><span class="p">(</span><span class="n">wb</span><span class="p">,</span> <span class="n">ws</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""One spelling per category, and a drop-down list so new rows cannot drift again."""</span>
+    <span class="k">for</span> <span class="p">(</span><span class="n">cell</span><span class="p">,)</span> <span class="ow">in</span> <span class="n">ws</span><span class="o">.</span><span class="n">iter_rows</span><span class="p">(</span><span class="n">min_row</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">min_col</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">max_col</span><span class="o">=</span><span class="mi">3</span><span class="p">):</span>
+        <span class="n">cell</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="n">CATEGORY_MAP</span><span class="p">[</span><span class="n">cell</span><span class="o">.</span><span class="n">value</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="o">.</span><span class="n">lower</span><span class="p">()]</span>    <span class="c1"># an unknown spelling stops the script</span>
+    <span class="n">lists</span> <span class="o">=</span> <span class="n">wb</span><span class="o">.</span><span class="n">create_sheet</span><span class="p">(</span><span class="s2">"Lists"</span><span class="p">)</span>
+    <span class="n">lists</span><span class="p">[</span><span class="s2">"A1"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"Category"</span>
+    <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">CATEGORIES</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mi">2</span><span class="p">):</span>
+        <span class="n">lists</span><span class="o">.</span><span class="n">cell</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
+    <span class="n">dv</span> <span class="o">=</span> <span class="n">DataValidation</span><span class="p">(</span><span class="nb">type</span><span class="o">=</span><span class="s2">"list"</span><span class="p">,</span> <span class="n">formula1</span><span class="o">=</span><span class="s2">"=Lists!$A$2:$A$7"</span><span class="p">,</span> <span class="n">allow_blank</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">showErrorMessage</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">errorStyle</span><span class="o">=</span><span class="s2">"stop"</span><span class="p">,</span>
+                        <span class="n">errorTitle</span><span class="o">=</span><span class="s2">"Unknown category"</span><span class="p">,</span> <span class="n">error</span><span class="o">=</span><span class="s2">"Pick a category from the list."</span><span class="p">)</span>
+    <span class="n">dv</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"C2:C500"</span><span class="p">)</span>
+    <span class="n">ws</span><span class="o">.</span><span class="n">add_data_validation</span><span class="p">(</span><span class="n">dv</span><span class="p">)</span>
+</code></pre>
+
+<p>19 spellings become six. And 27 rows were not on the list; now none. A SUMIFS on Groceries found only 247. Now it finds 799.</p>
+<pre class="highlight"><code>$ python measure.py 4
+Step 4: one spelling per category, plus a drop-down list
+
+                                   before      after
+Different category spellings           19          6
+Rows not on the category list          27          0
+Groceries total                    247.21     798.72
+</code></pre>
+
+<p>This is the clean table: one spelling per category, real dates, real numbers.</p>
+<p><em>On screen: expenses_after.xlsx · Expenses, see it at <a href="https://youtu.be/MQgj4x6xmNY?t=172">2:52</a>.</em></p>
+<h2>5: A summary from the table</h2>
+<p>Change five: a summary. First we turn the range into an Excel table. Then the summary uses SUMIFS on that table, by category and by month. The last line is a check: the summary total minus the table total.</p>
+<p><code>clean.py</code>, lines 69 to 92:</p>
+<pre class="highlight"><code>    <span class="n">tab</span> <span class="o">=</span> <span class="n">Table</span><span class="p">(</span><span class="n">displayName</span><span class="o">=</span><span class="s2">"tblExpenses"</span><span class="p">,</span> <span class="n">ref</span><span class="o">=</span><span class="sa">f</span><span class="s2">"A1:E</span><span class="si">{</span><span class="n">last</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="n">tab</span><span class="o">.</span><span class="n">tableStyleInfo</span> <span class="o">=</span> <span class="n">TableStyleInfo</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"TableStyleMedium2"</span><span class="p">,</span> <span class="n">showRowStripes</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">ws</span><span class="o">.</span><span class="n">add_table</span><span class="p">(</span><span class="n">tab</span><span class="p">)</span>
+    <span class="n">ws</span><span class="o">.</span><span class="n">freeze_panes</span> <span class="o">=</span> <span class="s2">"A2"</span>
+    <span class="k">for</span> <span class="n">col</span><span class="p">,</span> <span class="n">w</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="s2">"ABCDE"</span><span class="p">,</span> <span class="p">[</span><span class="mi">13</span><span class="p">,</span> <span class="mi">18</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">11</span><span class="p">]):</span>
+        <span class="n">ws</span><span class="o">.</span><span class="n">column_dimensions</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="n">w</span>
+
+    <span class="n">sm</span> <span class="o">=</span> <span class="n">wb</span><span class="o">.</span><span class="n">create_sheet</span><span class="p">(</span><span class="s2">"Summary"</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="n">sm</span><span class="p">[</span><span class="s2">"A1"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"Category"</span>
+    <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">month</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">((</span><span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">)):</span>
+        <span class="n">c</span> <span class="o">=</span> <span class="n">sm</span><span class="o">.</span><span class="n">cell</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span> <span class="o">+</span> <span class="n">i</span><span class="p">,</span> <span class="n">dt</span><span class="o">.</span><span class="n">datetime</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="n">month</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+        <span class="n">c</span><span class="o">.</span><span class="n">number_format</span> <span class="o">=</span> <span class="s2">"mmm yyyy"</span>
+    <span class="n">sm</span><span class="p">[</span><span class="s2">"E1"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"Total"</span>
+    <span class="k">for</span> <span class="n">r</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">CATEGORIES</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mi">2</span><span class="p">):</span>
+        <span class="n">sm</span><span class="o">.</span><span class="n">cell</span><span class="p">(</span><span class="n">r</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="s2">"BCD"</span><span class="p">:</span>
+            <span class="n">sm</span><span class="p">[</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">col</span><span class="si">}{</span><span class="n">r</span><span class="si">}</span><span class="s2">"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="sa">f</span><span class="s1">'=SUMIFS(tblExpenses[Amount],tblExpenses[Category],$A</span><span class="si">{</span><span class="n">r</span><span class="si">}</span><span class="s1">,'</span>
+                               <span class="sa">f</span><span class="s1">'tblExpenses[Date],"&gt;="&amp;</span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s1">$1,tblExpenses[Date],"&lt;"&amp;EDATE(</span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s1">$1,1))'</span><span class="p">)</span>
+        <span class="n">sm</span><span class="p">[</span><span class="sa">f</span><span class="s2">"E</span><span class="si">{</span><span class="n">r</span><span class="si">}</span><span class="s2">"</span><span class="p">]</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"=SUM(B</span><span class="si">{</span><span class="n">r</span><span class="si">}</span><span class="s2">:D</span><span class="si">{</span><span class="n">r</span><span class="si">}</span><span class="s2">)"</span>
+    <span class="n">sm</span><span class="p">[</span><span class="s2">"A8"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"Total"</span>
+    <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="s2">"BCDE"</span><span class="p">:</span>
+        <span class="n">sm</span><span class="p">[</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2">8"</span><span class="p">]</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"=SUM(</span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2">2:</span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2">7)"</span>
+    <span class="n">sm</span><span class="p">[</span><span class="s2">"A10"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"Check: summary minus table"</span>
+    <span class="n">sm</span><span class="p">[</span><span class="s2">"E10"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"=E8-SUM(tblExpenses[Amount])"</span>
+</code></pre>
+
+<p>Here is the summary: six categories, three months. And the check cell shows zero.</p>
+<p><em>On screen: expenses_after.xlsx · Summary, see it at <a href="https://youtu.be/MQgj4x6xmNY?t=195">3:15</a>.</em></p>
+<p>The summary total is 4,753, the same as the table. Now we add one expense under the table: a taxi, 18.50. We did not touch a formula, and the summary total is 4,772. The check is still zero.</p>
+<pre class="highlight"><code>$ python measure.py 5
+Step 5: a summary that reads from the table
+
+Summary total:  4,753.31
+Table total:    4,753.31
+Check:          0.00
+
+Add one row under the table: Taxi, Transport, 18.50, 2026-09-29
+Summary total:  4,771.81
+Check:          0.00
+</code></pre>
+
+<h2>Checking the result</h2>
+<p>As always, we check the check. A plain Python script holds the true data, in cents, with no spreadsheet functions. The clean table matches it in all 45 rows. The summary matches in all 19 cells, and the true total is 4,753.</p>
+<pre class="highlight"><code>$ python verify.py
+Table rows compared:      45
+Identical to the truth:   45
+Summary cells compared:   19
+True total (Python):      4,753.31
+Summary total (sheet):    4,753.31
+Drop-down rule in file:   list on C2:C500, source =Lists!$A$2:$A$7, alert stop
+MATCH
+</code></pre>
+
+<h2>Limits</h2>
+<p>Be clear about the limits. We ran all this in LibreOffice, not in desktop Excel. We did not try the drop-down in Excel: we only checked that the rule is in the file. We simulated typing under the table by growing its range in the script. And which spellings mean which category is your choice, not a rule.</p>
+<p><strong>What this does not cover</strong></p>
+<ul>
+<li>Tested in LibreOffice, not in desktop Excel</li>
+<li>Drop-down: the rule is in the file, not tried in Excel</li>
+<li>Typing under the table was simulated in the script</li>
+<li>Which spelling maps to which category is your choice</li>
+</ul>
+<h2>Next video</h2>
+<p>Next time: remove duplicates safely, and clean ten thousand rows without losing data.</p>
+<h2>Download the files</h2>
+<p>The scripts and small data files used in this video (the data is fictional). Folder: <a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/"><code>files/expense-tracker/</code></a>.</p>
+<ul>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/build_before.py">build_before.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/clean.py">clean.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/data.py">data.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/expenses_after.xlsx">expenses_after.xlsx</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/expenses_before.xlsx">expenses_before.xlsx</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/measure.py">measure.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/measurements.json">measurements.json</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/verify.py">verify.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/outputs/paso1.txt">outputs/paso1.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/outputs/paso2.txt">outputs/paso2.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/outputs/paso3.txt">outputs/paso3.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/outputs/paso4.txt">outputs/paso4.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/outputs/paso5.txt">outputs/paso5.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/expense-tracker/outputs/verificacion.txt">outputs/verificacion.txt</a></li>
+</ul>
+<h2>More</h2>
+<ul>
+<li>Video: <a href="https://youtu.be/MQgj4x6xmNY">Excel Expense Tracker: Turn a Messy Sheet Into a Clean One</a></li>
+<li>Channel: <a href="https://www.youtube.com/@AutomateTheOffice">Automate the Office</a></li>
+<li>All tutorials: <a href="https://ikablocontact.github.io/automate-the-office/">https://ikablocontact.github.io/automate-the-office/</a></li>
+</ul>
+<p><em>The data in these tutorials is fictional. Every number quoted comes from code that was actually run.</em></p>
+</article>
+</main>
+<footer>Automate the Office · tutorials to automate office work with Excel, Python and free tools. <a href="https://www.youtube.com/@AutomateTheOffice">Subscribe on YouTube</a>.</footer>
+</body></html>

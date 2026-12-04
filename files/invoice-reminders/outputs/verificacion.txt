@@ -1,0 +1,10 @@
+Invoices checked:              16
+Sheet formulas agree:          16 of 16
+Emails expected:               9
+Emails received:               9
+Matching (to, invoice, stage): 9
+Days overdue correct in text:  9
+Stage 1 / 2 / 3 emails: 3 / 3 / 3
+Missing: 0 | unexpected: 0 | duplicates: 0
+Rows marked in the sheet:      9
+RESULT: MATCH

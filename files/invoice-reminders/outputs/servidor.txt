@@ -1,0 +1,10 @@
+Test mail server on 127.0.0.1:8025 (this PC only, nothing leaves it)
+01  billing@bluebird.example       Final notice: invoice INV-2001 is 43 days overdue
+02  accounts@harborprint.example   Second reminder: invoice INV-2002 is 18 days overdue
+03  office@pineoak.example         Friendly reminder: invoice INV-2003 is 5 days overdue
+04  shop@maplebooks.example        Second reminder: invoice INV-2007 is 7 days overdue
+05  team@sunriseyoga.example       Friendly reminder: invoice INV-2008 is 1 day overdue
+06  accounts@deltatile.example     Final notice: invoice INV-2009 is 30 days overdue
+07  bookings@riverbend.example     Friendly reminder: invoice INV-2012 is 3 days overdue
+08  finance@kiteco.example         Final notice: invoice INV-2013 is 50 days overdue
+09  accounts@ferris.example        Second reminder: invoice INV-2016 is 12 days overdue

@@ -1,0 +1,15 @@
+1. Server not reachable (dead address 127.0.0.1:9)
+  FAILED: no answer (ConnectionError)
+  Rates kept: USD 1.1232 | GBP 0.83942 | JPY 177.61
+  Sheet marked STALE, rate date still 2026-10-22
+
+2. Unknown currency XXX (the live API refuses it)
+  FAILED: HTTP 422 {"status":422,"message":"invalid currency: XXX"}
+  Rates kept: USD 1.1232 | GBP 0.83942 | JPY 177.61
+  Sheet marked STALE, rate date still 2026-10-22
+
+3. Date 1900-01-01: the live API answers with an empty list
+  FAILED: HTTP 200 but the answer is empty: no rates
+  Rates kept: USD 1.1232 | GBP 0.83942 | JPY 177.61
+  Sheet marked STALE, rate date still 2026-10-22
+

@@ -1,0 +1,5 @@
+GET https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml
+  HTTP 200 · 1,547 bytes of XML · 0.40 s
+  File saved: salidas/ecb_feed_2026-12-03T1535Z.xml
+  Rate date in the file: 2026-12-03
+  Currencies: 29

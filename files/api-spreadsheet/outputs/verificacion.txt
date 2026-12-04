@@ -1,0 +1,7 @@
+Example: Desk Lamp 21.50 EUR = 24.15 USD
+Raw answer used:      frankfurter_latest_2026-10-22T0912Z.json
+Rates in sheet match raw answer: yes
+Prices compared:      18
+Same price:           18
+Different:            0
+MATCH

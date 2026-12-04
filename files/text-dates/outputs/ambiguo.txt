@@ -1,0 +1,9 @@
+The same text, 03/04/2026, from two sources
+
+Order   Source   Text         Day  Month  Date
+A-2002  US shop  03/04/2026     4      3  2026-03-04
+A-2014  EU shop  03/04/2026     3      4  2026-04-03
+
+Rule: EU shop = dd/mm/yyyy, US shop = mm/dd/yyyy
+A month above 12 is a contradiction:
+A-2020  US shop  25/03/2026     3     25  CHECK

@@ -1,0 +1,6 @@
+Columns selected: all
+Rows before:                     10,000
+Rows after:                       9,700
+Rows removed:                       300
+Real orders lost:                     0  (worth 0.00)
+Duplicate rows still there:         500

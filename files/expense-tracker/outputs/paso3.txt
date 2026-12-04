@@ -1,0 +1,5 @@
+Step 3: real dates
+
+                               before      after
+Rows with a real date              15         45
+July total, found by date    1,090.99   1,573.29

@@ -1,0 +1,11 @@
+Data sheet, column G (copied down)
+
+G2   =WEEKNUM(B2,21)
+
+Weekly sheet, row 2 (copied down)
+
+B2   =COUNTIFS(Data!$G:$G,A2)
+C2   =SUMIFS(Data!$E:$E,Data!$G:$G,A2)
+D2   =C2/B2
+E2   =COUNTIFS(Data!$G:$G,A2,Data!$F:$F,"Yes")
+F2   =E2/B2

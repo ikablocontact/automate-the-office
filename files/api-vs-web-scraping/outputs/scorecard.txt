@@ -1,0 +1,5 @@
+Way                      Downloaded     Time   Code lines
+Scraping (HTML page)      119,651 B    0.65s           71
+API (JSON)                  1,893 B    6.11s           19
+ECB file (XML)              1,547 B    0.40s           15
+(polite.py, shared by all three, not counted)

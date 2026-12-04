@@ -1,0 +1,6 @@
+Columns selected: email,product,date
+Rows before:                     10,000
+Rows after:                       9,176
+Rows removed:                       824
+Real orders lost:                   384  (worth 33,891.80)
+Duplicate rows still there:         360

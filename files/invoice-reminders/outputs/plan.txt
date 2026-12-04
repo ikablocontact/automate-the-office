@@ -1,0 +1,14 @@
+Report date: 2026-11-17
+INV-2001  Bluebird Bakery     43 days  stage 3  send
+INV-2002  Harbor Print Shop   18 days  stage 2  send
+INV-2003  Pine & Oak Studio    5 days  stage 1  send
+INV-2007  Maple Street Books   7 days  stage 2  send
+INV-2008  Sunrise Yoga          1 day  stage 1  send
+INV-2009  Delta Tile Works    30 days  stage 3  send
+INV-2010  Orchard Cafe        16 days  stage 2  bad email
+INV-2011  Nova Dental         14 days  stage 2  already sent
+INV-2012  Riverbend Tours      3 days  stage 1  send
+INV-2013  Kite & Co           50 days  stage 3  send
+INV-2016  Ferris Hardware     12 days  stage 2  send
+To send: 9 | bad email: 1 | already sent: 1 | not due or paid: 5
+Dry run: nothing sent.

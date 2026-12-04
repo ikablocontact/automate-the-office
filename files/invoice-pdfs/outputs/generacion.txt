@@ -1,0 +1,7 @@
+PDF files written:      200
+Suppliers:              9
+Different layouts:      8
+Multi-page invoices:    13
+Scanned (image only):   6
+Total size:             0.7 MB
+Truth table:            truth.csv

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ikablocontact.github.io/automate-the-office/sitemap.xml

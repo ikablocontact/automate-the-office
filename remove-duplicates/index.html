@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel Remove Duplicates Safely: Clean 10,000 Rows | Automate the Office</title>
+<meta name="description" content="Excel&#x27;s Remove Duplicates button deletes rows for good. We build a fictional list of 10,000 orders with exact copies, the same order typed in different…">
+<link rel="canonical" href="https://ikablocontact.github.io/automate-the-office/remove-duplicates/">
+<meta property="og:type" content="article"><meta property="og:title" content="Excel Remove Duplicates Safely: Clean 10,000 Rows | Automate the Office"><meta property="og:description" content="Excel&#x27;s Remove Duplicates button deletes rows for good. We build a fictional list of 10,000 orders with exact copies, the same order typed in different…">
+<meta property="og:url" content="https://ikablocontact.github.io/automate-the-office/remove-duplicates/"><meta property="og:image" content="https://i.ytimg.com/vi/VEVyA_rqH_E/maxresdefault.jpg"><meta property="og:site_name" content="Automate the Office">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Excel Remove Duplicates Safely: Clean 10,000 Rows | Automate the Office"><meta name="twitter:description" content="Excel&#x27;s Remove Duplicates button deletes rows for good. We build a fictional list of 10,000 orders with exact copies, the same order typed in different…"><meta name="twitter:image" content="https://i.ytimg.com/vi/VEVyA_rqH_E/maxresdefault.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Excel Remove Duplicates Safely: Clean 10,000 Rows", "description": "Excel's Remove Duplicates button deletes rows for good. We build a fictional list of 10,000 orders with exact copies, the same order typed in different…", "image": "https://i.ytimg.com/vi/VEVyA_rqH_E/maxresdefault.jpg", "inLanguage": "en", "mainEntityOfPage": "https://ikablocontact.github.io/automate-the-office/remove-duplicates/", "author": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "publisher": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "keywords": "excel remove duplicates, excel remove duplicates safely, remove duplicate rows excel, excel remove duplicates multiple columns, excel duplicates not removed, excel data cleaning, trim substitute excel, excel tutorial", "datePublished": "2026-11-05T09:20:00Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Excel Remove Duplicates Safely: Clean 10,000 Rows", "description": "Excel's Remove Duplicates button deletes rows for good. We build a fictional list of 10,000 orders with exact copies, the same order typed in different ways (capitals, spaces, accents), and look-alike rows that are really different orders. A script that follows the rule Microsoft documents for the button first leaves 500 duplicates in the file, and with fewer columns selected it deletes 384 real orders. Then we use a safer method: helper columns with TRIM, SUBSTITUTE and COUNTIFS that mark KEEP, DELETE or REVIEW without touching the original, and we check every row with an independent Python count. Formulas tested in LibreOffice, not in desktop Excel.", "thumbnailUrl": "https://i.ytimg.com/vi/VEVyA_rqH_E/maxresdefault.jpg", "embedUrl": "https://www.youtube.com/embed/VEVyA_rqH_E", "contentUrl": "https://youtu.be/VEVyA_rqH_E", "duration": "PT4M29S", "uploadDate": "2026-11-05T09:20:00Z"}</script>
+<style>
+:root{--bg:#fff;--fg:#1b2430;--mut:#5b6b7d;--acc:#0b6bcb;--card:#f3f6fa;--bd:#d8e0ea;--code:#f6f8fa}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1621;--fg:#e8eef5;--mut:#8fa3b8;--acc:#4cc2ff;--card:#162231;--bd:#243449;--code:#0a0f16}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:820px;margin:0 auto;padding:0 20px}header{padding-top:22px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header a{color:var(--mut);text-decoration:none;font-weight:600}a{color:var(--acc)}h1{font-size:2rem;line-height:1.2;margin:.6em 0 .4em}h2{font-size:1.4rem;margin:1.8em 0 .4em}
+.video{position:relative;padding-top:56.25%;margin:1em 0;border-radius:10px;overflow:hidden;background:#000}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+pre{background:var(--code);border:1px solid var(--bd);border-radius:8px;padding:14px;overflow:auto;font-size:.82rem;line-height:1.5}code{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+table{border-collapse:collapse;width:100%;margin:1em 0}td,th{border:1px solid var(--bd);padding:8px 10px;text-align:left}th{background:var(--card)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;list-style:none;padding:0}.cards a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--fg);height:100%}
+.cards img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}.cards span{display:block;padding:10px 12px;font-weight:600;line-height:1.3;font-size:1rem}
+footer{color:var(--mut);font-size:.9rem;padding-top:30px;padding-bottom:40px}.lead{color:var(--mut)}
+.highlight .c,.highlight .c1{color:#6a8a6a}.highlight .k,.highlight .kn,.highlight .kd{color:#cf222e}.highlight .s,.highlight .s1,.highlight .s2{color:#0a7a3d}.highlight .mi,.highlight .mf{color:#0b6bcb}
+pre { line-height: 125%; }
+td.linenos .normal { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.highlight .hll { background-color: #ffffcc }
+.highlight { background: #f0f0f0; }
+.highlight .c { color: #60A0B0; font-style: italic } /* Comment */
+.highlight .err { border: 1px solid #F00 } /* Error */
+.highlight .k { color: #007020; font-weight: bold } /* Keyword */
+.highlight .o { color: #666 } /* Operator */
+.highlight .ch { color: #60A0B0; font-style: italic } /* Comment.Hashbang */
+.highlight .cm { color: #60A0B0; font-style: italic } /* Comment.Multiline */
+.highlight .cp { color: #007020 } /* Comment.Preproc */
+.highlight .cpf { color: #60A0B0; font-style: italic } /* Comment.PreprocFile */
+.highlight .c1 { color: #60A0B0; font-style: italic } /* Comment.Single */
+.highlight .cs { color: #60A0B0; background-color: #FFF0F0 } /* Comment.Special */
+.highlight .gd { color: #A00000 } /* Generic.Deleted */
+.highlight .ge { font-style: italic } /* Generic.Emph */
+.highlight .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.highlight .gr { color: #F00 } /* Generic.Error */
+.highlight .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.highlight .gi { color: #00A000 } /* Generic.Inserted */
+.highlight .go { color: #888 } /* Generic.Output */
+.highlight .gp { color: #C65D09; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.highlight .gt { color: #04D } /* Generic.Traceback */
+.highlight .kc { color: #007020; font-weight: bold } /* Keyword.Constant */
+.highlight .kd { color: #007020; font-weight: bold } /* Keyword.Declaration */
+.highlight .kn { color: #007020; font-weight: bold } /* Keyword.Namespace */
+.highlight .kp { color: #007020 } /* Keyword.Pseudo */
+.highlight .kr { color: #007020; font-weight: bold } /* Keyword.Reserved */
+.highlight .kt { color: #902000 } /* Keyword.Type */
+.highlight .m { color: #40A070 } /* Literal.Number */
+.highlight .s { color: #4070A0 } /* Literal.String */
+.highlight .na { color: #4070A0 } /* Name.Attribute */
+.highlight .nb { color: #007020 } /* Name.Builtin */
+.highlight .nc { color: #0E84B5; font-weight: bold } /* Name.Class */
+.highlight .no { color: #60ADD5 } /* Name.Constant */
+.highlight .nd { color: #555; font-weight: bold } /* Name.Decorator */
+.highlight .ni { color: #D55537; font-weight: bold } /* Name.Entity */
+.highlight .ne { color: #007020 } /* Name.Exception */
+.highlight .nf { color: #06287E } /* Name.Function */
+.highlight .nl { color: #002070; font-weight: bold } /* Name.Label */
+.highlight .nn { color: #0E84B5; font-weight: bold } /* Name.Namespace */
+.highlight .nt { color: #062873; font-weight: bold } /* Name.Tag */
+.highlight .nv { color: #BB60D5 } /* Name.Variable */
+.highlight .ow { color: #007020; font-weight: bold } /* Operator.Word */
+.highlight .w { color: #BBB } /* Text.Whitespace */
+.highlight .mb { color: #40A070 } /* Literal.Number.Bin */
+.highlight .mf { color: #40A070 } /* Literal.Number.Float */
+.highlight .mh { color: #40A070 } /* Literal.Number.Hex */
+.highlight .mi { color: #40A070 } /* Literal.Number.Integer */
+.highlight .mo { color: #40A070 } /* Literal.Number.Oct */
+.highlight .sa { color: #4070A0 } /* Literal.String.Affix */
+.highlight .sb { color: #4070A0 } /* Literal.String.Backtick */
+.highlight .sc { color: #4070A0 } /* Literal.String.Char */
+.highlight .dl { color: #4070A0 } /* Literal.String.Delimiter */
+.highlight .sd { color: #4070A0; font-style: italic } /* Literal.String.Doc */
+.highlight .s2 { color: #4070A0 } /* Literal.String.Double */
+.highlight .se { color: #4070A0; font-weight: bold } /* Literal.String.Escape */
+.highlight .sh { color: #4070A0 } /* Literal.String.Heredoc */
+.highlight .si { color: #70A0D0; font-style: italic } /* Literal.String.Interpol */
+.highlight .sx { color: #C65D09 } /* Literal.String.Other */
+.highlight .sr { color: #235388 } /* Literal.String.Regex */
+.highlight .s1 { color: #4070A0 } /* Literal.String.Single */
+.highlight .ss { color: #517918 } /* Literal.String.Symbol */
+.highlight .bp { color: #007020 } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #06287E } /* Name.Function.Magic */
+.highlight .vc { color: #BB60D5 } /* Name.Variable.Class */
+.highlight .vg { color: #BB60D5 } /* Name.Variable.Global */
+.highlight .vi { color: #BB60D5 } /* Name.Variable.Instance */
+.highlight .vm { color: #BB60D5 } /* Name.Variable.Magic */
+.highlight .il { color: #40A070 } /* Literal.Number.Integer.Long */</style></head>
+<body><header><a href="https://ikablocontact.github.io/automate-the-office/">Automate the Office</a><a href="https://www.youtube.com/@AutomateTheOffice">YouTube channel</a></header>
+<main>
+<article><h1>Excel Remove Duplicates Safely: Clean 10,000 Rows</h1>
+<p class="lead">Tutorial · 4:29 video · 2026-11-05</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VEVyA_rqH_E" title="Excel Remove Duplicates Safely: Clean 10,000 Rows" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p>Excel's Remove Duplicates button deletes rows for good. We build a fictional list of 10,000 orders with exact copies, the same order typed in different ways (capitals, spaces, accents), and look-alike rows that are really different orders. A script that follows the rule Microsoft documents for the button first leaves 500 duplicates in the file, and with fewer columns selected it deletes 384 real orders. Then we use a safer method: helper columns with TRIM, SUBSTITUTE and COUNTIFS that mark KEEP, DELETE or REVIEW without touching the original, and we check every row with an independent Python count. Formulas tested in LibreOffice, not in desktop Excel.</p>
+<p>Watch the video on YouTube: <a href="https://youtu.be/VEVyA_rqH_E">https://youtu.be/VEVyA_rqH_E</a>. Spanish audio track available in the video's settings (gear icon, Audio track).</p>
+<h2>In this video</h2>
+<ul>
+<li><a href="https://youtu.be/VEVyA_rqH_E?t=0">0:00 The problem</a></li>
+<li><a href="https://youtu.be/VEVyA_rqH_E?t=46">0:46 What the button does</a></li>
+<li><a href="https://youtu.be/VEVyA_rqH_E?t=100">1:40 A rule before any delete</a></li>
+<li><a href="https://youtu.be/VEVyA_rqH_E?t=121">2:01 The safe method</a></li>
+<li><a href="https://youtu.be/VEVyA_rqH_E?t=186">3:06 Applying it</a></li>
+<li><a href="https://youtu.be/VEVyA_rqH_E?t=210">3:30 Checking the result</a></li>
+<li><a href="https://youtu.be/VEVyA_rqH_E?t=228">3:48 Limits</a></li>
+<li><a href="https://youtu.be/VEVyA_rqH_E?t=256">4:16 Next video</a></li>
+</ul>
+<h2>The problem</h2>
+<p>Remove Duplicates is one click in Excel. It deletes rows for real, and once you save, there is no way back. In this video we clean a list of 10,000 orders, see what the button can destroy, and then use a safer method that deletes nothing until you decide.</p>
+<p>Here are the first rows of a fictional order list. It has 10,000 rows and four kinds of trouble. Some rows are exact copies. Some are the same order typed in a different way: capitals, extra spaces, no accents. Some look like copies but are real: the same customer bought the same product twice, with different order numbers. And a few share an order number but not the amount. You cannot tell them apart by eye.</p>
+<p><em>On screen: orders.xlsx · Orders, see it at <a href="https://youtu.be/VEVyA_rqH_E?t=18">0:18</a>.</em></p>
+<h2>What the button does</h2>
+<p>First, the default: every column selected. Microsoft says Excel compares the columns you select, keeps the first row, and deletes the others. This PC has no desktop Excel, so a Python script follows that rule. It removes 300 rows, the exact copies, and no real order is lost. But 500 duplicate rows are still in the file, because a space or an accent makes a row look different.</p>
+<pre class="highlight"><code>$ python naive_remove.py all
+Columns selected: all
+Rows before:                     10,000
+Rows after:                       9,700
+Rows removed:                       300
+Real orders lost:                     0  (worth 0.00)
+Duplicate rows still there:         500
+</code></pre>
+
+<p>So you try fewer columns: e-mail, product and date. Now a second order from the same customer, for the same product on the same day, counts as a copy. And Microsoft says the whole row is deleted, even the columns you did not select. The result is worse. 384 real orders disappear, worth almost thirty-four thousand in sales. And 360 duplicates are still there.</p>
+<pre class="highlight"><code>$ python naive_remove.py email,product,date
+Columns selected: email,product,date
+Rows before:                     10,000
+Rows after:                       9,176
+Rows removed:                       824
+Real orders lost:                   384  (worth 33,891.80)
+Duplicate rows still there:         360
+</code></pre>
+
+<h2>A rule before any delete</h2>
+<p>So we need a rule first. In this file the order number is the identity. After we clean capitals and spaces, the same number with the same content is a duplicate. A different number is a different order, even for the same customer. And the same number with different content needs a person, not a delete.</p>
+<p><strong>What counts as a duplicate here</strong></p>
+<ul>
+<li>Same order ID, same content, after cleaning: DELETE</li>
+<li>Different order ID, same customer: KEEP (a real new order)</li>
+<li>Same order ID, different content: REVIEW</li>
+<li>Never edit the original: it stays as it is</li>
+</ul>
+<h2>The safe method</h2>
+<p>The safe method adds helper columns and deletes nothing. The Key column cleans the order number. UNICHAR 160 is the non-breaking space, and TRIM does not remove it, so SUBSTITUTE swaps it for a normal space first. Then TRIM, and capitals. The Content column does the same for e-mail and product, and joins them with the date, units and amount. We leave the name out: accents change, but the order number does not.</p>
+<p><code>formulas.txt</code>, lines 1 to 6:</p>
+<pre class="highlight"><code>Row 2 of each helper column, copied down to row 10001 (split to fit the screen)
+
+H  Key      =UPPER(TRIM(SUBSTITUTE(A2,UNICHAR(160)," ")))
+I  Content  =LOWER(TRIM(SUBSTITUTE(B2,UNICHAR(160)," ")))
+              &amp;"|"&amp;LOWER(TRIM(SUBSTITUTE(D2,UNICHAR(160)," ")))
+              &amp;"|"&amp;E2&amp;"|"&amp;F2&amp;"|"&amp;G2
+</code></pre>
+
+<p>Then the Status column. If the key has not appeared above, it says KEEP. If the key appeared above with the same content, it says DELETE. If the key appeared with different content, it says REVIEW. The ranges only look at the rows above, so the first row of each order is always the one kept.</p>
+<p><code>formulas.txt</code>, lines 1 to 8:</p>
+<pre class="highlight"><code>Row 2 of each helper column, copied down to row 10001 (split to fit the screen)
+
+H  Key      =UPPER(TRIM(SUBSTITUTE(A2,UNICHAR(160)," ")))
+I  Content  =LOWER(TRIM(SUBSTITUTE(B2,UNICHAR(160)," ")))
+              &amp;"|"&amp;LOWER(TRIM(SUBSTITUTE(D2,UNICHAR(160)," ")))
+              &amp;"|"&amp;E2&amp;"|"&amp;F2&amp;"|"&amp;G2
+J  Status   =IF(COUNTIF(H$2:H2,H2)=1,"KEEP",
+              IF(COUNTIFS(H$2:H2,H2,I$2:I2,I2)&gt;1,"DELETE","REVIEW"))
+</code></pre>
+
+<p>Here is the result in the sheet. The red rows are copies, even the ones typed in a different way. The yellow row has the same order number but different units, so it waits for you. And the two orders from the same customer for the same product are not touched.</p>
+<p><em>On screen: orders.xlsx · Orders, see it at <a href="https://youtu.be/VEVyA_rqH_E?t=169">2:49</a>.</em></p>
+<h2>Applying it</h2>
+<p>Now a script copies every row that is not marked DELETE into a new file. The original still has 10,000 rows. The clean file has 9,212: 9,200 orders, plus 12 rows that wait for review. 788 copies are gone, and every one was a copy of an order that is still in the file.</p>
+<pre class="highlight"><code>$ python safe_clean.py
+KEEP:     9,200   first row of each order
+DELETE:     788   same order, same content
+REVIEW:      12   same order ID, different content
+
+orders.xlsx still has:  10,000 rows (never edited)
+orders_clean.csv has:    9,212 rows (KEEP + REVIEW)
+</code></pre>
+
+<h2>Checking the result</h2>
+<p>As always, we check the check. A separate Python script ignores the formulas. It cleans the text with its own rules, classifies every row, and compares with the sheet. All 10,000 rows agree, and no real order is missing from the clean file.</p>
+<pre class="highlight"><code>$ python verify.py
+Rows compared:                   10,000
+Same status as the sheet:        10,000
+Same label as the answer key:    10,000
+Different:                            0
+Names agree after accents:          788 of 788 deleted rows
+Real orders missing in clean:         0
+MATCH
+</code></pre>
+
+<h2>Limits</h2>
+<p>Be honest about the limits. We did not run the button itself, because we have no desktop Excel. Our script follows Microsoft's description, and it compares exact text, so Excel may count capitals differently and your numbers may change. The formulas ran in LibreOffice. Microsoft lists UNICHAR for Excel 2016 and later. And the rule that the order number is the identity fits this file. Check yours before you delete anything.</p>
+<p><strong>What this does not cover</strong></p>
+<ul>
+<li>The button itself was not run: no desktop Excel here</li>
+<li>Our script compares exact text; Excel may treat capitals differently</li>
+<li>Formulas tested in LibreOffice; UNICHAR is listed for Excel 2016+</li>
+<li>Your own file may need a different rule: test on a copy first</li>
+</ul>
+<h2>Next video</h2>
+<p>Next time, we extract data from 200 invoice PDFs into Excel with Python.</p>
+<h2>Download the files</h2>
+<p>The scripts and small data files used in this video (the data is fictional). Folder: <a href="https://ikablocontact.github.io/automate-the-office/files/remove-duplicates/"><code>files/remove-duplicates/</code></a>.</p>
+<ul>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/remove-duplicates/build_case.py">build_case.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/remove-duplicates/formulas.txt">formulas.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/remove-duplicates/naive_remove.py">naive_remove.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/remove-duplicates/recalc.py">recalc.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/remove-duplicates/safe_clean.py">safe_clean.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/remove-duplicates/verify.py">verify.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/remove-duplicates/outputs/ingenuo_todas.txt">outputs/ingenuo_todas.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/remove-duplicates/outputs/ingenuo_tres.txt">outputs/ingenuo_tres.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/remove-duplicates/outputs/limpieza.txt">outputs/limpieza.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/remove-duplicates/outputs/verificacion.txt">outputs/verificacion.txt</a></li>
+</ul>
+<h2>More</h2>
+<ul>
+<li>Video: <a href="https://youtu.be/VEVyA_rqH_E">Excel Remove Duplicates Safely: Clean 10,000 Rows</a></li>
+<li>Channel: <a href="https://www.youtube.com/@AutomateTheOffice">Automate the Office</a></li>
+<li>All tutorials: <a href="https://ikablocontact.github.io/automate-the-office/">https://ikablocontact.github.io/automate-the-office/</a></li>
+</ul>
+<p><em>The data in these tutorials is fictional. Every number quoted comes from code that was actually run.</em></p>
+</article>
+</main>
+<footer>Automate the Office · tutorials to automate office work with Excel, Python and free tools. <a href="https://www.youtube.com/@AutomateTheOffice">Subscribe on YouTube</a>.</footer>
+</body></html>

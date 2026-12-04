@@ -1,0 +1,7 @@
+Table rows compared:      45
+Identical to the truth:   45
+Summary cells compared:   19
+True total (Python):      4,753.31
+Summary total (sheet):    4,753.31
+Drop-down rule in file:   list on C2:C500, source =Lists!$A$2:$A$7, alert stop
+MATCH

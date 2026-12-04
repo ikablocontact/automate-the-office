@@ -1,0 +1,74 @@
+{
+ "0": {
+  "rows_in_range": 53,
+  "expense_rows": 45,
+  "total": 8473.94,
+  "july_total": 1006.73,
+  "groceries_total": 162.95,
+  "text_amounts": 8,
+  "real_dates": 15,
+  "spellings": 19,
+  "not_on_list": 27,
+  "sheet_own_total": 8473.94
+ },
+ "1": {
+  "rows_in_range": 45,
+  "expense_rows": 45,
+  "total": 4236.97,
+  "july_total": 1006.73,
+  "groceries_total": 162.95,
+  "text_amounts": 8,
+  "real_dates": 15,
+  "spellings": 19,
+  "not_on_list": 27
+ },
+ "2": {
+  "rows_in_range": 45,
+  "expense_rows": 45,
+  "total": 4753.31,
+  "july_total": 1090.99,
+  "groceries_total": 247.21,
+  "text_amounts": 0,
+  "real_dates": 15,
+  "spellings": 19,
+  "not_on_list": 27
+ },
+ "3": {
+  "rows_in_range": 45,
+  "expense_rows": 45,
+  "total": 4753.31,
+  "july_total": 1573.29,
+  "groceries_total": 247.21,
+  "text_amounts": 0,
+  "real_dates": 45,
+  "spellings": 19,
+  "not_on_list": 27
+ },
+ "4": {
+  "rows_in_range": 45,
+  "expense_rows": 45,
+  "total": 4753.31,
+  "july_total": 1573.29,
+  "groceries_total": 798.72,
+  "text_amounts": 0,
+  "real_dates": 45,
+  "spellings": 6,
+  "not_on_list": 0
+ },
+ "5": {
+  "rows_in_range": 45,
+  "expense_rows": 45,
+  "total": 4753.31,
+  "july_total": 1573.29,
+  "groceries_total": 798.72,
+  "text_amounts": 0,
+  "real_dates": 45,
+  "spellings": 6,
+  "not_on_list": 0,
+  "summary_total": 4753.31,
+  "check": 0,
+  "table_total": 4753.31,
+  "plus_row_summary_total": 4771.81,
+  "plus_row_check": 0
+ }
+}

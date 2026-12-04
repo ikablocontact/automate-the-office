@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Web Scraping to Excel vs an API: Same Data, One Breaks Silently | Automate the Office</title>
+<meta name="description" content="API or web scraping? We get the same data, the European Central Bank&#x27;s daily euro exchange rates, in three ways: by scraping the web page, from a free API…">
+<link rel="canonical" href="https://ikablocontact.github.io/automate-the-office/api-vs-web-scraping/">
+<meta property="og:type" content="article"><meta property="og:title" content="Web Scraping to Excel vs an API: Same Data, One Breaks Silently | Automate the Office"><meta property="og:description" content="API or web scraping? We get the same data, the European Central Bank&#x27;s daily euro exchange rates, in three ways: by scraping the web page, from a free API…">
+<meta property="og:url" content="https://ikablocontact.github.io/automate-the-office/api-vs-web-scraping/"><meta property="og:image" content="https://i.ytimg.com/vi/XrMbBCwsY1M/maxresdefault.jpg"><meta property="og:site_name" content="Automate the Office">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Web Scraping to Excel vs an API: Same Data, One Breaks Silently | Automate the Office"><meta name="twitter:description" content="API or web scraping? We get the same data, the European Central Bank&#x27;s daily euro exchange rates, in three ways: by scraping the web page, from a free API…"><meta name="twitter:image" content="https://i.ytimg.com/vi/XrMbBCwsY1M/maxresdefault.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Web Scraping to Excel vs an API: Same Data, One Breaks Silently", "description": "API or web scraping? We get the same data, the European Central Bank's daily euro exchange rates, in three ways: by scraping the web page, from a free API…", "image": "https://i.ytimg.com/vi/XrMbBCwsY1M/maxresdefault.jpg", "inLanguage": "en", "mainEntityOfPage": "https://ikablocontact.github.io/automate-the-office/api-vs-web-scraping/", "author": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "publisher": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "keywords": "web scraping to excel, extract data from website to excel, import data from website to excel, api vs web scraping, web scraping vs api, web scraping python, get data from website into excel, what is an api, is web scraping legal, robots.txt, python excel automation", "datePublished": "2026-12-08T09:20:00Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Web Scraping to Excel vs an API: Same Data, One Breaks Silently", "description": "API or web scraping? We get the same data, the European Central Bank's daily euro exchange rates, in three ways: by scraping the web page, from a free API (Frankfurter) and from the file the bank publishes for machines. An independent script compares every rate. Then we change our saved copy of the page, the way a redesign would, and watch a quick scraper return a wrong number without any error. Plus robots.txt, terms of use, download size and lines of code, side by side. Follow-up to \"What Is an API? A Spreadsheet That Updates Itself\". Source of the rates: European Central Bank. The page redesign is a simulation on our own saved copy. Not financial advice.", "thumbnailUrl": "https://i.ytimg.com/vi/XrMbBCwsY1M/maxresdefault.jpg", "embedUrl": "https://www.youtube.com/embed/XrMbBCwsY1M", "contentUrl": "https://youtu.be/XrMbBCwsY1M", "duration": "PT4M20S", "uploadDate": "2026-12-08T09:20:00Z"}</script>
+<style>
+:root{--bg:#fff;--fg:#1b2430;--mut:#5b6b7d;--acc:#0b6bcb;--card:#f3f6fa;--bd:#d8e0ea;--code:#f6f8fa}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1621;--fg:#e8eef5;--mut:#8fa3b8;--acc:#4cc2ff;--card:#162231;--bd:#243449;--code:#0a0f16}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:820px;margin:0 auto;padding:0 20px}header{padding-top:22px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header a{color:var(--mut);text-decoration:none;font-weight:600}a{color:var(--acc)}h1{font-size:2rem;line-height:1.2;margin:.6em 0 .4em}h2{font-size:1.4rem;margin:1.8em 0 .4em}
+.video{position:relative;padding-top:56.25%;margin:1em 0;border-radius:10px;overflow:hidden;background:#000}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+pre{background:var(--code);border:1px solid var(--bd);border-radius:8px;padding:14px;overflow:auto;font-size:.82rem;line-height:1.5}code{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+table{border-collapse:collapse;width:100%;margin:1em 0}td,th{border:1px solid var(--bd);padding:8px 10px;text-align:left}th{background:var(--card)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;list-style:none;padding:0}.cards a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--fg);height:100%}
+.cards img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}.cards span{display:block;padding:10px 12px;font-weight:600;line-height:1.3;font-size:1rem}
+footer{color:var(--mut);font-size:.9rem;padding-top:30px;padding-bottom:40px}.lead{color:var(--mut)}
+.highlight .c,.highlight .c1{color:#6a8a6a}.highlight .k,.highlight .kn,.highlight .kd{color:#cf222e}.highlight .s,.highlight .s1,.highlight .s2{color:#0a7a3d}.highlight .mi,.highlight .mf{color:#0b6bcb}
+pre { line-height: 125%; }
+td.linenos .normal { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.highlight .hll { background-color: #ffffcc }
+.highlight { background: #f0f0f0; }
+.highlight .c { color: #60A0B0; font-style: italic } /* Comment */
+.highlight .err { border: 1px solid #F00 } /* Error */
+.highlight .k { color: #007020; font-weight: bold } /* Keyword */
+.highlight .o { color: #666 } /* Operator */
+.highlight .ch { color: #60A0B0; font-style: italic } /* Comment.Hashbang */
+.highlight .cm { color: #60A0B0; font-style: italic } /* Comment.Multiline */
+.highlight .cp { color: #007020 } /* Comment.Preproc */
+.highlight .cpf { color: #60A0B0; font-style: italic } /* Comment.PreprocFile */
+.highlight .c1 { color: #60A0B0; font-style: italic } /* Comment.Single */
+.highlight .cs { color: #60A0B0; background-color: #FFF0F0 } /* Comment.Special */
+.highlight .gd { color: #A00000 } /* Generic.Deleted */
+.highlight .ge { font-style: italic } /* Generic.Emph */
+.highlight .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.highlight .gr { color: #F00 } /* Generic.Error */
+.highlight .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.highlight .gi { color: #00A000 } /* Generic.Inserted */
+.highlight .go { color: #888 } /* Generic.Output */
+.highlight .gp { color: #C65D09; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.highlight .gt { color: #04D } /* Generic.Traceback */
+.highlight .kc { color: #007020; font-weight: bold } /* Keyword.Constant */
+.highlight .kd { color: #007020; font-weight: bold } /* Keyword.Declaration */
+.highlight .kn { color: #007020; font-weight: bold } /* Keyword.Namespace */
+.highlight .kp { color: #007020 } /* Keyword.Pseudo */
+.highlight .kr { color: #007020; font-weight: bold } /* Keyword.Reserved */
+.highlight .kt { color: #902000 } /* Keyword.Type */
+.highlight .m { color: #40A070 } /* Literal.Number */
+.highlight .s { color: #4070A0 } /* Literal.String */
+.highlight .na { color: #4070A0 } /* Name.Attribute */
+.highlight .nb { color: #007020 } /* Name.Builtin */
+.highlight .nc { color: #0E84B5; font-weight: bold } /* Name.Class */
+.highlight .no { color: #60ADD5 } /* Name.Constant */
+.highlight .nd { color: #555; font-weight: bold } /* Name.Decorator */
+.highlight .ni { color: #D55537; font-weight: bold } /* Name.Entity */
+.highlight .ne { color: #007020 } /* Name.Exception */
+.highlight .nf { color: #06287E } /* Name.Function */
+.highlight .nl { color: #002070; font-weight: bold } /* Name.Label */
+.highlight .nn { color: #0E84B5; font-weight: bold } /* Name.Namespace */
+.highlight .nt { color: #062873; font-weight: bold } /* Name.Tag */
+.highlight .nv { color: #BB60D5 } /* Name.Variable */
+.highlight .ow { color: #007020; font-weight: bold } /* Operator.Word */
+.highlight .w { color: #BBB } /* Text.Whitespace */
+.highlight .mb { color: #40A070 } /* Literal.Number.Bin */
+.highlight .mf { color: #40A070 } /* Literal.Number.Float */
+.highlight .mh { color: #40A070 } /* Literal.Number.Hex */
+.highlight .mi { color: #40A070 } /* Literal.Number.Integer */
+.highlight .mo { color: #40A070 } /* Literal.Number.Oct */
+.highlight .sa { color: #4070A0 } /* Literal.String.Affix */
+.highlight .sb { color: #4070A0 } /* Literal.String.Backtick */
+.highlight .sc { color: #4070A0 } /* Literal.String.Char */
+.highlight .dl { color: #4070A0 } /* Literal.String.Delimiter */
+.highlight .sd { color: #4070A0; font-style: italic } /* Literal.String.Doc */
+.highlight .s2 { color: #4070A0 } /* Literal.String.Double */
+.highlight .se { color: #4070A0; font-weight: bold } /* Literal.String.Escape */
+.highlight .sh { color: #4070A0 } /* Literal.String.Heredoc */
+.highlight .si { color: #70A0D0; font-style: italic } /* Literal.String.Interpol */
+.highlight .sx { color: #C65D09 } /* Literal.String.Other */
+.highlight .sr { color: #235388 } /* Literal.String.Regex */
+.highlight .s1 { color: #4070A0 } /* Literal.String.Single */
+.highlight .ss { color: #517918 } /* Literal.String.Symbol */
+.highlight .bp { color: #007020 } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #06287E } /* Name.Function.Magic */
+.highlight .vc { color: #BB60D5 } /* Name.Variable.Class */
+.highlight .vg { color: #BB60D5 } /* Name.Variable.Global */
+.highlight .vi { color: #BB60D5 } /* Name.Variable.Instance */
+.highlight .vm { color: #BB60D5 } /* Name.Variable.Magic */
+.highlight .il { color: #40A070 } /* Literal.Number.Integer.Long */</style></head>
+<body><header><a href="https://ikablocontact.github.io/automate-the-office/">Automate the Office</a><a href="https://www.youtube.com/@AutomateTheOffice">YouTube channel</a></header>
+<main>
+<article><h1>Web Scraping to Excel vs an API: Same Data, One Breaks Silently</h1>
+<p class="lead">Tutorial · 4:20 video · 2026-12-08</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/XrMbBCwsY1M" title="Web Scraping to Excel vs an API: Same Data, One Breaks Silently" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p>API or web scraping? We get the same data, the European Central Bank's daily euro exchange rates, in three ways: by scraping the web page, from a free API (Frankfurter) and from the file the bank publishes for machines. An independent script compares every rate. Then we change our saved copy of the page, the way a redesign would, and watch a quick scraper return a wrong number without any error. Plus robots.txt, terms of use, download size and lines of code, side by side. Follow-up to &quot;What Is an API? A Spreadsheet That Updates Itself&quot;. Source of the rates: European Central Bank. The page redesign is a simulation on our own saved copy. Not financial advice.</p>
+<p>Watch the video on YouTube: <a href="https://youtu.be/XrMbBCwsY1M">https://youtu.be/XrMbBCwsY1M</a>. Spanish audio track available in the video's settings (gear icon, Audio track).</p>
+<h2>In this video</h2>
+<ul>
+<li><a href="https://youtu.be/XrMbBCwsY1M?t=0">0:00 Same data, three ways</a></li>
+<li><a href="https://youtu.be/XrMbBCwsY1M?t=50">0:50 Before you scrape</a></li>
+<li><a href="https://youtu.be/XrMbBCwsY1M?t=72">1:12 Scraping the page</a></li>
+<li><a href="https://youtu.be/XrMbBCwsY1M?t=100">1:40 The API</a></li>
+<li><a href="https://youtu.be/XrMbBCwsY1M?t=141">2:21 Same numbers?</a></li>
+<li><a href="https://youtu.be/XrMbBCwsY1M?t=158">2:38 When the page changes</a></li>
+<li><a href="https://youtu.be/XrMbBCwsY1M?t=187">3:07 Side by side</a></li>
+<li><a href="https://youtu.be/XrMbBCwsY1M?t=207">3:27 Which should you use</a></li>
+<li><a href="https://youtu.be/XrMbBCwsY1M?t=247">4:07 Next video</a></li>
+</ul>
+<h2>Same data, three ways</h2>
+<p>You need data from a website in your spreadsheet. Do you use an API, or do you scrape the page? Today we get the same numbers both ways, plus a third way that most people miss, and we see which one breaks without telling you.</p>
+<p>First, the words. An API is a door made for programs: you ask, and the answer comes with names and values. Scraping means downloading a page made for people, and digging the numbers out of its HTML. Same data, very different contract.</p>
+<p><strong>Two ways in</strong></p>
+<ul>
+<li>API: a door made for programs, answers with names and values</li>
+<li>Scraping: a page made for people, numbers dug out of the HTML</li>
+<li>The API is a promise. The page layout is not.</li>
+</ul>
+<p>Our data: the euro reference rates of the European Central Bank. They are published every working day on this page. The bank lets you reuse them if you cite it as the source, and it says they are for information only, not for payments.</p>
+<p><em>On screen: ecb.europa.eu · euro reference rates, see it at <a href="https://youtu.be/XrMbBCwsY1M?t=34">0:34</a>.</em></p>
+<h2>Before you scrape</h2>
+<p>Before scraping any site, two checks. Its terms, which we just read. And its robots file, where the site says what automatic visitors may fetch. The bank's file allows our page and the XML file, and asks for 5 seconds between requests. One request a day is fine. A thousand a minute is not.</p>
+<pre class="highlight"><code>$ python check_robots.py
+GET https://www.ecb.europa.eu/robots.txt
+  HTTP 200 · 35 lines
+  Rates page allowed for us: yes
+  XML file allowed for us:   yes
+  Crawl-delay asked: 5 s
+</code></pre>
+
+<h2>Scraping the page</h2>
+<p>This is a careful scraper. It finds the table by its Spot column, and each currency by its code, not by its position. And if the page does not look as expected, it stops with a reason instead of guessing.</p>
+<p><code>scrape_ecb.py</code>, lines 25 to 45:</p>
+<pre class="highlight"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_rates</span><span class="p">(</span><span class="n">html</span><span class="p">):</span>
+    <span class="n">table</span> <span class="o">=</span> <span class="nb">next</span><span class="p">((</span><span class="n">t</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">tables_of</span><span class="p">(</span><span class="n">html</span><span class="p">)</span> <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="s2">"text"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"Spot"</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">t</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">row</span><span class="p">)),</span> <span class="kc">None</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">table</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="n">ScrapeError</span><span class="p">(</span><span class="s2">"no table with a 'Spot' column"</span><span class="p">)</span>
+    <span class="n">rates</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">table</span><span class="p">:</span>
+        <span class="n">texts</span> <span class="o">=</span> <span class="p">[</span><span class="n">c</span><span class="p">[</span><span class="s2">"text"</span><span class="p">]</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">row</span><span class="p">]</span>
+        <span class="n">codes</span> <span class="o">=</span> <span class="p">[</span><span class="n">i</span> <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">texts</span><span class="p">)</span> <span class="k">if</span> <span class="n">re</span><span class="o">.</span><span class="n">fullmatch</span><span class="p">(</span><span class="sa">r</span><span class="s2">"[A-Z]</span><span class="si">{3}</span><span class="s2">"</span><span class="p">,</span> <span class="n">t</span><span class="p">)]</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">codes</span><span class="p">:</span>
+            <span class="k">continue</span>
+        <span class="n">values</span> <span class="o">=</span> <span class="p">[</span><span class="n">number</span><span class="p">(</span><span class="n">t</span><span class="p">)</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">texts</span><span class="p">[</span><span class="n">codes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span><span class="p">:]</span> <span class="k">if</span> <span class="n">number</span><span class="p">(</span><span class="n">t</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">]</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">values</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="n">ScrapeError</span><span class="p">(</span><span class="s2">"row "</span> <span class="o">+</span> <span class="n">texts</span><span class="p">[</span><span class="n">codes</span><span class="p">[</span><span class="mi">0</span><span class="p">]]</span> <span class="o">+</span> <span class="s2">" has no number"</span><span class="p">)</span>
+        <span class="n">rates</span><span class="p">[</span><span class="n">texts</span><span class="p">[</span><span class="n">codes</span><span class="p">[</span><span class="mi">0</span><span class="p">]]]</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">rates</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="n">ScrapeError</span><span class="p">(</span><span class="s2">"table found, but no currency rows"</span><span class="p">)</span>
+    <span class="n">found</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="sa">r</span><span class="s2">"\b(\d{1,2}) ("</span> <span class="o">+</span> <span class="s2">"|"</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">MONTHS</span><span class="p">)</span> <span class="o">+</span> <span class="sa">r</span><span class="s2">") (\d</span><span class="si">{4}</span><span class="s2">)\b"</span><span class="p">,</span> <span class="n">html</span><span class="p">[:</span><span class="n">html</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">"Spot"</span><span class="p">)])</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">found</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="n">ScrapeError</span><span class="p">(</span><span class="s2">"no date before the table"</span><span class="p">)</span>
+    <span class="n">d</span><span class="p">,</span> <span class="n">m</span><span class="p">,</span> <span class="n">y</span> <span class="o">=</span> <span class="n">found</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+    <span class="k">return</span> <span class="s2">"</span><span class="si">%s</span><span class="s2">-</span><span class="si">%02d</span><span class="s2">-</span><span class="si">%02d</span><span class="s2">"</span> <span class="o">%</span> <span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">MONTHS</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="n">m</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">d</span><span class="p">)),</span> <span class="n">rates</span>
+</code></pre>
+
+<p>We run it. 119,651 bytes of HTML, 29 currencies, dated 3 December 2026. It works. For now.</p>
+<pre class="highlight"><code>$ python scrape_ecb.py
+GET https://www.ecb.europa.eu
+    /stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
+  HTTP 200 · 119,651 bytes of HTML · 0.65 s
+  Page saved: salidas/ecb_page_2026-12-03T1535Z.html
+  Rate date on the page: 2026-12-03
+  Currencies found: 29
+  USD 1.0827 | JPY 173.61 | CZK 24.331 | DKK 7.4733
+</code></pre>
+
+<h2>The API</h2>
+<p>Now the API: Frankfurter, the one from our earlier videos. We ask for the same day, and only the central bank's rates. Each item says, by name, which currency it is and what the rate is. No table to find, nothing to dig out.</p>
+<p><code>api_rates.py</code>, lines 7 to 17:</p>
+<pre class="highlight"><code><span class="n">date</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">latest</span><span class="p">(</span><span class="s2">"scraped_rates.json"</span><span class="p">)</span><span class="o">.</span><span class="n">read_text</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">))[</span><span class="s2">"date"</span><span class="p">]</span>
+<span class="n">url</span> <span class="o">=</span> <span class="n">API_URL</span> <span class="o">+</span> <span class="s2">"?base=EUR&amp;date="</span> <span class="o">+</span> <span class="n">date</span> <span class="o">+</span> <span class="s2">"&amp;providers=ecb"</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"GET "</span> <span class="o">+</span> <span class="n">url</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"?"</span><span class="p">,</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">    ?"</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="n">resp</span><span class="p">,</span> <span class="n">seconds</span> <span class="o">=</span> <span class="n">fetch</span><span class="p">(</span><span class="n">url</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">resp</span><span class="o">.</span><span class="n">status_code</span> <span class="o">!=</span> <span class="mi">200</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"  API FAILED: HTTP "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">resp</span><span class="o">.</span><span class="n">status_code</span><span class="p">)</span> <span class="o">+</span> <span class="s2">" "</span> <span class="o">+</span> <span class="n">resp</span><span class="o">.</span><span class="n">text</span><span class="p">[:</span><span class="mi">80</span><span class="p">])</span>
+    <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">rows</span> <span class="o">=</span> <span class="n">resp</span><span class="o">.</span><span class="n">json</span><span class="p">()</span>
+<span class="n">saved</span> <span class="o">=</span> <span class="n">save</span><span class="p">(</span><span class="s2">"frankfurter_ecb_"</span> <span class="o">+</span> <span class="n">stamp</span><span class="p">(</span><span class="n">resp</span><span class="p">)</span> <span class="o">+</span> <span class="s2">".json"</span><span class="p">,</span> <span class="n">resp</span><span class="o">.</span><span class="n">text</span><span class="p">)</span>
+<span class="n">save</span><span class="p">(</span><span class="s2">"metrics_api.json"</span><span class="p">,</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">({</span><span class="s2">"bytes"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">resp</span><span class="o">.</span><span class="n">content</span><span class="p">),</span> <span class="s2">"seconds"</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="n">seconds</span><span class="p">,</span> <span class="mi">2</span><span class="p">)}))</span>
+<span class="n">rates</span> <span class="o">=</span> <span class="p">{</span><span class="n">row</span><span class="p">[</span><span class="s2">"quote"</span><span class="p">]:</span> <span class="n">row</span><span class="p">[</span><span class="s2">"rate"</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">}</span>
+</code></pre>
+
+<p>1,893 bytes of JSON, 30 currencies, same date. One more than the page.</p>
+<pre class="highlight"><code>$ python api_rates.py
+GET https://api.frankfurter.dev/v2/rates
+    ?base=EUR&amp;date=2026-12-03&amp;providers=ecb
+  HTTP 200 · 1,893 bytes of JSON · 6.11 s
+  Answer saved: salidas/frankfurter_ecb_2026-12-03T1535Z.json
+  Rate date in the answer: 2026-12-03
+  Currencies: 30
+  AUD 1.6363 | BRL 6.0878 | CAD 1.5439 | CHF 0.9187
+</code></pre>
+
+<p>And the third way. Before you scrape, look for a file made for machines. The bank itself publishes these rates as a small XML file: 1,547 bytes. No scraping needed at all.</p>
+<pre class="highlight"><code>$ python ecb_feed.py
+GET https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml
+  HTTP 200 · 1,547 bytes of XML · 0.40 s
+  File saved: salidas/ecb_feed_2026-12-03T1535Z.xml
+  Rate date in the file: 2026-12-03
+  Currencies: 29
+</code></pre>
+
+<h2>Same numbers?</h2>
+<p>Do the three agree? A separate script compares every currency, as exact decimals. Page and XML file: 29 of 29 the same. Page and API: 29 of 29 the same. Not a single difference.</p>
+<pre class="highlight"><code>$ python compare.py
+Rate date: page 2026-12-03 · XML file 2026-12-03 · API 2026-12-03
+Currencies on the page: 29
+Page vs XML file: same 29 · different 0 · missing 0
+Page vs API: same 29 · different 0 · missing 0
+</code></pre>
+
+<h2>When the page changes</h2>
+<p>Now the real difference. Websites get redesigned. We simulate two changes on our own saved copy. A quick scraper, copied from the browser as first row, third cell. And our careful one. If the rows come in a new order, the quick one returns the wrong number, with no error. If a column is renamed, the quick one crashes with a cryptic error, and the careful one stops and says why. The API answer has none of this problem: fields come by name.</p>
+<pre class="highlight"><code>$ python redesign_demo.py
+Original page
+  Quick scraper (row 1, cell 3):  USD = 1.0827
+  Careful scraper (code + Spot):  USD = 1.0827
+
+A. Rows in alphabetical order
+  Quick scraper (row 1, cell 3):  USD = 1.6363
+  Careful scraper (code + Spot):  USD = 1.0827
+
+B. Column 'Spot' renamed 'Rate'
+  Quick scraper (row 1, cell 3):  ERROR StopIteration
+  Careful scraper (code + Spot):  STOPPED: no table with a 'Spot' column
+</code></pre>
+
+<h2>Side by side</h2>
+<p>Side by side. The page: 119,651 bytes and 71 lines of our code. The API: 1,893 bytes and 19 lines. The bank's file: 1,547 bytes and 15 lines.</p>
+<pre class="highlight"><code>$ python scorecard.py
+Way                      Downloaded     Time   Code lines
+Scraping (HTML page)      119,651 B    0.65s           71
+API (JSON)                  1,893 B    6.11s           19
+ECB file (XML)              1,547 B    0.40s           15
+(polite.py, shared by all three, not counted)
+</code></pre>
+
+<h2>Which should you use</h2>
+<p>So, which one? If there is an official API or file, use it. Scrape only when there is none, only public pages, after reading the terms and robots file, slowly, and with checks that stop when the page changes. Never scrape pages behind a login, or personal data.</p>
+<p><strong>API or scraping?</strong></p>
+<ul>
+<li>Official API or file? Use it</li>
+<li>Scrape only public pages, after terms and robots.txt</li>
+<li>Go slow, save what you download, check it</li>
+<li>Never behind a login, never personal data</li>
+</ul>
+<p>The limits. This is one site and one day. The redesign was a simulation on our own copy, not a real change. This is not legal advice: rules on scraping depend on the site and the country. And Excel can also read web tables with Power Query, which we did not test here.</p>
+<p><strong>What this does not cover</strong></p>
+<ul>
+<li>One site, one day</li>
+<li>The redesign is simulated on our saved copy</li>
+<li>Not legal advice: rules depend on the site and the country</li>
+<li>Power Query 'From Web' on HTML tables: not tested here</li>
+</ul>
+<h2>Next video</h2>
+<p>If you have not seen it yet, the video where an API keeps a spreadsheet up to date by itself is on screen now. Thanks for watching.</p>
+<h2>Download the files</h2>
+<p>The scripts and small data files used in this video (the data is fictional). Folder: <a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/"><code>files/api-vs-web-scraping/</code></a>.</p>
+<ul>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/api_rates.py">api_rates.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/check_robots.py">check_robots.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/compare.py">compare.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/ecb_feed.py">ecb_feed.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/html_table.py">html_table.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/naive_scraper.py">naive_scraper.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/polite.py">polite.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/redesign_demo.py">redesign_demo.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/scorecard.py">scorecard.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/scrape_ecb.py">scrape_ecb.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/outputs/api.txt">outputs/api.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/outputs/compare.txt">outputs/compare.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/outputs/ecb_robots.txt">outputs/ecb_robots.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/outputs/feed.txt">outputs/feed.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/outputs/naive_today.txt">outputs/naive_today.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/outputs/redesign.txt">outputs/redesign.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/outputs/robots.txt">outputs/robots.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/outputs/scorecard.txt">outputs/scorecard.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/outputs/scrape.txt">outputs/scrape.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/outputs/sugerencias_youtube.txt">outputs/sugerencias_youtube.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/api-vs-web-scraping/outputs/versions.txt">outputs/versions.txt</a></li>
+</ul>
+<h2>More</h2>
+<ul>
+<li>Video: <a href="https://youtu.be/XrMbBCwsY1M">Web Scraping to Excel vs an API: Same Data, One Breaks Silently</a></li>
+<li>Channel: <a href="https://www.youtube.com/@AutomateTheOffice">Automate the Office</a></li>
+<li>All tutorials: <a href="https://ikablocontact.github.io/automate-the-office/">https://ikablocontact.github.io/automate-the-office/</a></li>
+</ul>
+<p><em>The data in these tutorials is fictional. Every number quoted comes from code that was actually run.</em></p>
+</article>
+</main>
+<footer>Automate the Office · tutorials to automate office work with Excel, Python and free tools. <a href="https://www.youtube.com/@AutomateTheOffice">Subscribe on YouTube</a>.</footer>
+</body></html>

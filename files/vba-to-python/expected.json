@@ -1,0 +1,160 @@
+{
+ "seed": 7,
+ "shifts": 508,
+ "rows_read": 537,
+ "duplicates": 12,
+ "blank_rows": 6,
+ "bad_time": 7,
+ "unknown_employee": 4,
+ "employees": {
+  "E001": {
+   "name": "Alba Ruiz",
+   "regular_min": 6815,
+   "overtime_min": 0,
+   "cost_cents": 153338
+  },
+  "E002": {
+   "name": "Bruno Soler",
+   "regular_min": 10785,
+   "overtime_min": 755,
+   "cost_cents": 327731
+  },
+  "E003": {
+   "name": "Carla Vega",
+   "regular_min": 10480,
+   "overtime_min": 240,
+   "cost_cents": 271000
+  },
+  "E004": {
+   "name": "Diego Lara",
+   "regular_min": 10375,
+   "overtime_min": 1370,
+   "cost_cents": 295213
+  },
+  "E005": {
+   "name": "Elena Mora",
+   "regular_min": 8480,
+   "overtime_min": 0,
+   "cost_cents": 212000
+  },
+  "E006": {
+   "name": "Fabio Nieto",
+   "regular_min": 7125,
+   "overtime_min": 0,
+   "cost_cents": 160313
+  },
+  "E007": {
+   "name": "Gema Ortiz",
+   "regular_min": 10495,
+   "overtime_min": 510,
+   "cost_cents": 295575
+  },
+  "E008": {
+   "name": "Hugo Pardo",
+   "regular_min": 10195,
+   "overtime_min": 925,
+   "cost_cents": 250954
+  },
+  "E009": {
+   "name": "Irene Ramos",
+   "regular_min": 7300,
+   "overtime_min": 0,
+   "cost_cents": 152083
+  },
+  "E010": {
+   "name": "Javier Sanz",
+   "regular_min": 11095,
+   "overtime_min": 1265,
+   "cost_cents": 270677
+  },
+  "E011": {
+   "name": "Karen Toro",
+   "regular_min": 8665,
+   "overtime_min": 0,
+   "cost_cents": 205794
+  },
+  "E012": {
+   "name": "Luis Vidal",
+   "regular_min": 7475,
+   "overtime_min": 0,
+   "cost_cents": 177531
+  },
+  "E013": {
+   "name": "Marta Zapata",
+   "regular_min": 10850,
+   "overtime_min": 810,
+   "cost_cents": 286544
+  },
+  "E014": {
+   "name": "Nico Alonso",
+   "regular_min": 10900,
+   "overtime_min": 665,
+   "cost_cents": 257779
+  },
+  "E015": {
+   "name": "Olga Bravo",
+   "regular_min": 10795,
+   "overtime_min": 1445,
+   "cost_cents": 340266
+  },
+  "E016": {
+   "name": "Pablo Cano",
+   "regular_min": 8360,
+   "overtime_min": 0,
+   "cost_cents": 198550
+  },
+  "E017": {
+   "name": "Quique Duran",
+   "regular_min": 10055,
+   "overtime_min": 160,
+   "cost_cents": 231638
+  },
+  "E018": {
+   "name": "Rosa Egea",
+   "regular_min": 10040,
+   "overtime_min": 180,
+   "cost_cents": 257750
+  },
+  "E019": {
+   "name": "Sergio Fuentes",
+   "regular_min": 9205,
+   "overtime_min": 25,
+   "cost_cents": 254169
+  },
+  "E020": {
+   "name": "Tania Gil",
+   "regular_min": 10540,
+   "overtime_min": 600,
+   "cost_cents": 257400
+  },
+  "E021": {
+   "name": "Unai Heras",
+   "regular_min": 10800,
+   "overtime_min": 685,
+   "cost_cents": 280903
+  },
+  "E022": {
+   "name": "Vera Ibarra",
+   "regular_min": 10220,
+   "overtime_min": 100,
+   "cost_cents": 285175
+  },
+  "E023": {
+   "name": "Xavi Jove",
+   "regular_min": 11210,
+   "overtime_min": 685,
+   "cost_cents": 305938
+  },
+  "E024": {
+   "name": "Yolanda Luna",
+   "regular_min": 8945,
+   "overtime_min": 0,
+   "cost_cents": 186354
+  }
+ },
+ "total": {
+  "regular_min": 231205,
+  "overtime_min": 10420,
+  "cost_cents": 5914675
+ }
+}

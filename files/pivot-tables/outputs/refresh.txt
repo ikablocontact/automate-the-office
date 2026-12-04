@@ -1,0 +1,5 @@
+Refresh test: add 1,000.00 to the revenue of one West order in the Data sheet
+  Source cell G10:         604.56 -> 1,604.56
+  West total before the edit:     10,291.42
+  West total after the edit:      10,291.42   (pivot table not refreshed)
+  West total after Refresh:       11,291.42

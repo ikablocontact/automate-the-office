@@ -1,0 +1,7 @@
+GET https://api.frankfurter.dev/v2/rates
+    ?base=EUR&date=2026-12-03&providers=ecb
+  HTTP 200 · 1,893 bytes of JSON · 6.11 s
+  Answer saved: salidas/frankfurter_ecb_2026-12-03T1535Z.json
+  Rate date in the answer: 2026-12-03
+  Currencies: 30
+  AUD 1.6363 | BRL 6.0878 | CAD 1.5439 | CHF 0.9187

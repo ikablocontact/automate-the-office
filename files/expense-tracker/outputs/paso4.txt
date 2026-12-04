@@ -1,0 +1,6 @@
+Step 4: one spelling per category, plus a drop-down list
+
+                                   before      after
+Different category spellings           19          6
+Rows not on the category list          27          0
+Groceries total                    247.21     798.72

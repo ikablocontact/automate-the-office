@@ -1,0 +1,4 @@
+Rate date: page 2026-12-03 · XML file 2026-12-03 · API 2026-12-03
+Currencies on the page: 29
+Page vs XML file: same 29 · different 0 · missing 0
+Page vs API: same 29 · different 0 · missing 0

@@ -1,0 +1,5 @@
+Date column, cells:    30
+Number format on all:  yyyy-mm-dd
+
+Stored as a number:     3   (the format works)
+Stored as text:        27   (the format does nothing)

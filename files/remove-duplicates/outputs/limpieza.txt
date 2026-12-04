@@ -1,0 +1,6 @@
+KEEP:     9,200   first row of each order
+DELETE:     788   same order, same content
+REVIEW:      12   same order ID, different content
+
+orders.xlsx still has:  10,000 rows (never edited)
+orders_clean.csv has:    9,212 rows (KEEP + REVIEW)

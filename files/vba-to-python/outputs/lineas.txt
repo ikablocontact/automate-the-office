@@ -1,0 +1,4 @@
+                       All lines  Code lines
+VBA macro (.bas)             346         299
+Python script (.py)           63          55
+Ratio (code lines): 5.4 to 1

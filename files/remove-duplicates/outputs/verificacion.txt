@@ -1,0 +1,7 @@
+Rows compared:                   10,000
+Same status as the sheet:        10,000
+Same label as the answer key:    10,000
+Different:                            0
+Names agree after accents:          788 of 788 deleted rows
+Real orders missing in clean:         0
+MATCH

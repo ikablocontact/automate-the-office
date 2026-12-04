@@ -1,0 +1,8 @@
+Row 2 of each helper column, copied down to row 10001 (split to fit the screen)
+
+H  Key      =UPPER(TRIM(SUBSTITUTE(A2,UNICHAR(160)," ")))
+I  Content  =LOWER(TRIM(SUBSTITUTE(B2,UNICHAR(160)," ")))
+              &"|"&LOWER(TRIM(SUBSTITUTE(D2,UNICHAR(160)," ")))
+              &"|"&E2&"|"&F2&"|"&G2
+J  Status   =IF(COUNTIF(H$2:H2,H2)=1,"KEEP",
+              IF(COUNTIFS(H$2:H2,H2,I$2:I2,I2)>1,"DELETE","REVIEW"))

@@ -1,0 +1,6 @@
+Step 1: one flat table
+
+                                before      after
+Rows in the data range              53         45
+Rows that are not expenses           8          0
+Total the sheet reports       8,473.94   4,236.97

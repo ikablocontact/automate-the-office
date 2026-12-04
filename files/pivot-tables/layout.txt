@@ -1,0 +1,17 @@
+Question 1: Which region sells the most?
+  Rows:    Region
+  Values:  Sum of Revenue
+
+Question 2: How big is the average order in each category?
+  Rows:    Category
+  Values:  Count of Order ID, Average of Revenue
+
+Question 3: Which category sells best in each region?
+  Rows:    Region
+  Columns: Category
+  Values:  Sum of Revenue
+
+Question 4: How does revenue change by month in the West?
+  Rows:    Month
+  Values:  Sum of Revenue
+  Filter:  Region = West

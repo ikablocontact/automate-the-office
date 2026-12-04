@@ -1,0 +1,9 @@
+Kestrel Logistics
+12 Example Street, Nowhere (fictional)
+INVOICE # DATE CUSTOMER
+KL-7446 10 Feb 2026 Pinecrest Law Office
+Description Qty Unit price Amount
+Hand soap refill 1 $6.50 $6.50
+Backup storage, 1 TB 1 $79.00 $79.00
+Cleaning service, 2 hours 5 $48.00 $240.00
+...

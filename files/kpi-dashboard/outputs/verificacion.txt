@@ -1,0 +1,14 @@
+KPI, week 41            Workbook    Python     vs W40
+Revenue                 3,290.90  3,290.90     +25.9%
+Orders                        89        89      -1.1%
+Average order value        36.98     36.98     +27.3%
+Refund rate                 4.5%      4.5%    -4.4 pp
+
+Orders in Python:       650
+Orders in workbook:     650
+Weekly table cells:     40
+Dashboard cells:        12
+Week 39 selected:       12 cells
+Total cells compared:   64
+Different:              0
+MATCH

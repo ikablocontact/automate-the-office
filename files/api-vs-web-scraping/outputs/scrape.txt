@@ -1,0 +1,7 @@
+GET https://www.ecb.europa.eu
+    /stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
+  HTTP 200 · 119,651 bytes of HTML · 0.65 s
+  Page saved: salidas/ecb_page_2026-12-03T1535Z.html
+  Rate date on the page: 2026-12-03
+  Currencies found: 29
+  USD 1.0827 | JPY 173.61 | CZK 24.331 | DKK 7.4733

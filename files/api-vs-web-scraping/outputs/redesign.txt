@@ -1,0 +1,12 @@
+Original page
+  Quick scraper (row 1, cell 3):  USD = 1.0827
+  Careful scraper (code + Spot):  USD = 1.0827
+
+A. Rows in alphabetical order
+  Quick scraper (row 1, cell 3):  USD = 1.6363
+  Careful scraper (code + Spot):  USD = 1.0827
+
+B. Column 'Spot' renamed 'Rate'
+  Quick scraper (row 1, cell 3):  ERROR StopIteration
+  Careful scraper (code + Spot):  STOPPED: no table with a 'Spot' column
+

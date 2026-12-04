@@ -1,0 +1,10 @@
+Files read:           3
+Rows read:            537
+Blank rows ignored:   6
+Duplicates removed:   12
+Rows rejected:        11
+Shifts counted:       508
+Regular hours:        3,853.42
+Overtime hours:       173.67
+Total cost (EUR):     59,146.75
+Done in 0.58 s (whole script, including loading pandas)

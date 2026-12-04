@@ -1,0 +1,13 @@
+From:    accounts@demo-shop.example
+To:      accounts@deltatile.example
+Subject: Final notice: invoice INV-2009 is 30 days overdue
+
+Hello Delta Tile Works,
+
+Invoice INV-2009 for 3,420.00 EUR was due on 18 Oct 2026.
+It is now 30 days overdue.
+
+If you have already paid, please ignore this message.
+
+Thank you,
+Accounts team (demo data)

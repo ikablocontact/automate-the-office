@@ -1,0 +1,5 @@
+Step 2: real numbers
+
+                             before      after
+Amounts stored as text            8          0
+Total the sheet reports    4,236.97   4,753.31

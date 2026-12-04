@@ -1,0 +1,15 @@
+Supplier                 Invoices All right
+Brightwell Supplies            37        36
+Tidewater IT Services          18         0
+Harbor Office Goods            26         0
+Oakridge Packaging             12         0
+Kestrel Logistics              30         0
+Lumen Cleaning Co              24         0
+Quarry Hill Catering           22         0
+Alder & Pine Print             28         0
+Fernhill Garden Centre          3         0
+
+Total read, but wrong: 13
+  inv_021.pdf  PDF: Total €2.329,49 script read: 2.32
+  inv_037.pdf  PDF: Total €3.336,70 script read: 3.33
+  inv_039.pdf  PDF: Total €1.142,48 script read: 1.14

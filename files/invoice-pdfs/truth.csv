@@ -1,0 +1,201 @@
+file,vendor,layout,invoice_no,date,total,pages,scanned
+inv_001.pdf,Tidewater IT Services,L7,TW-5249,2026-03-08,962.69,1,0
+inv_002.pdf,Harbor Office Goods,L4,HOG-5130,2026-01-20,1747.52,1,0
+inv_003.pdf,Harbor Office Goods,L4,HOG-5143,2026-09-18,211.43,1,0
+inv_004.pdf,Harbor Office Goods,L4,HOG-5113,2026-03-03,1475.85,1,0
+inv_005.pdf,Brightwell Supplies,L1,BW-2003,2026-04-04,754.81,1,0
+inv_006.pdf,Oakridge Packaging,L8,OP-3086,2026-03-31,227.10,1,0
+inv_007.pdf,Kestrel Logistics,L2,KL-7446,2026-02-10,1229.25,1,0
+inv_008.pdf,Lumen Cleaning Co,L5,LC-6342,2026-04-08,6014.61,2,0
+inv_009.pdf,Quarry Hill Catering,L6,QH-1855,2026-08-01,231.60,1,0
+inv_010.pdf,Lumen Cleaning Co,L5,LC-6284,2026-03-05,4074.26,1,0
+inv_011.pdf,Harbor Office Goods,L4,HOG-5178,2026-08-29,442.23,1,0
+inv_012.pdf,Brightwell Supplies,L1,BW-2029,2026-08-26,957.58,1,0
+inv_013.pdf,Kestrel Logistics,L2,KL-7424,2026-03-21,2284.26,1,0
+inv_014.pdf,Tidewater IT Services,L7,TW-5254,2026-03-05,193.64,1,0
+inv_015.pdf,Tidewater IT Services,L7,TW-5212,2026-02-19,553.94,1,0
+inv_016.pdf,Alder & Pine Print,L3,AP-6023,2026-09-06,600.70,1,0
+inv_017.pdf,Kestrel Logistics,L2,KL-7460,2026-07-16,73.37,1,0
+inv_018.pdf,Kestrel Logistics,L2,KL-7471,2026-05-15,337.04,1,0
+inv_019.pdf,Tidewater IT Services,L7,TW-5241,2026-02-28,969.99,1,0
+inv_020.pdf,Brightwell Supplies,L1,BW-2067,2026-07-11,893.48,1,0
+inv_021.pdf,Alder & Pine Print,L3,AP-5990,2026-05-21,2329.49,1,0
+inv_022.pdf,Brightwell Supplies,L1,BW-2046,2026-01-12,1899.07,1,0
+inv_023.pdf,Lumen Cleaning Co,L5,LC-6317,2026-07-26,2598.23,1,0
+inv_024.pdf,Brightwell Supplies,L1,BW-2039,2026-06-10,242.73,1,0
+inv_025.pdf,Alder & Pine Print,L3,AP-6077,2026-04-23,338.86,1,0
+inv_026.pdf,Oakridge Packaging,L8,OP-3118,2026-04-19,202.80,1,0
+inv_027.pdf,Harbor Office Goods,L4,HOG-5126,2026-01-22,1314.71,1,0
+inv_028.pdf,Quarry Hill Catering,L6,QH-1847,2026-07-13,1076.00,1,0
+inv_029.pdf,Lumen Cleaning Co,L5,LC-6297,2026-05-27,3491.46,1,0
+inv_030.pdf,Tidewater IT Services,L7,TW-5227,2026-06-24,548.27,1,1
+inv_031.pdf,Harbor Office Goods,L4,HOG-5165,2026-05-31,2385.46,1,0
+inv_032.pdf,Harbor Office Goods,L4,HOG-5150,2026-07-08,214.86,1,0
+inv_033.pdf,Lumen Cleaning Co,L5,LC-6338,2026-03-22,5561.69,2,0
+inv_034.pdf,Kestrel Logistics,L2,KL-7497,2026-06-23,1466.91,1,0
+inv_035.pdf,Kestrel Logistics,L2,KL-7502,2026-06-25,1387.10,1,0
+inv_036.pdf,Alder & Pine Print,L3,AP-6082,2026-06-28,376.67,1,0
+inv_037.pdf,Alder & Pine Print,L3,AP-6043,2026-06-22,3336.70,1,0
+inv_038.pdf,Kestrel Logistics,L2,KL-7409,2026-09-18,1352.12,1,0
+inv_039.pdf,Alder & Pine Print,L3,AP-5997,2026-06-05,1142.48,1,0
+inv_040.pdf,Brightwell Supplies,L1,BW-2097,2026-04-26,410.83,1,0
+inv_041.pdf,Alder & Pine Print,L3,AP-6067,2026-07-09,1449.52,1,0
+inv_042.pdf,Alder & Pine Print,L3,AP-6060,2026-02-23,1195.96,1,0
+inv_043.pdf,Lumen Cleaning Co,L5,LC-6345,2026-04-29,5906.83,2,0
+inv_044.pdf,Kestrel Logistics,L2,KL-7505,2026-03-07,101.20,1,0
+inv_045.pdf,Tidewater IT Services,L7,TW-5193,2026-05-18,190.37,1,0
+inv_046.pdf,Brightwell Supplies,L1,BW-2113,2026-06-22,775.87,1,0
+inv_047.pdf,Quarry Hill Catering,L6,QH-1820,2026-07-07,350.00,1,0
+inv_048.pdf,Fernhill Garden Centre,L1,FG-4113,2026-07-06,953.59,1,0
+inv_049.pdf,Kestrel Logistics,L2,KL-7468,2026-02-08,838.31,1,0
+inv_050.pdf,Alder & Pine Print,L3,AP-6036,2026-07-31,700.23,1,0
+inv_051.pdf,Brightwell Supplies,L1,BW-2019,2026-09-12,1299.35,1,0
+inv_052.pdf,Tidewater IT Services,L7,TW-5203,2026-04-02,434.26,1,0
+inv_053.pdf,Quarry Hill Catering,L6,QH-1860,2026-06-20,637.30,1,0
+inv_054.pdf,Alder & Pine Print,L3,AP-6028,2026-01-06,701.80,1,0
+inv_055.pdf,Brightwell Supplies,L1,BW-2025,2026-04-07,1592.51,1,0
+inv_056.pdf,Alder & Pine Print,L3,AP-6024,2026-08-15,1484.79,1,0
+inv_057.pdf,Lumen Cleaning Co,L5,LC-6330,2026-03-16,6033.25,2,0
+inv_058.pdf,Lumen Cleaning Co,L5,LC-6309,2026-09-26,4259.69,2,0
+inv_059.pdf,Kestrel Logistics,L2,KL-7439,2026-03-12,1496.66,1,0
+inv_060.pdf,Brightwell Supplies,L1,BW-2080,2026-07-19,669.38,1,0
+inv_061.pdf,Alder & Pine Print,L3,AP-6006,2026-04-26,1575.90,1,0
+inv_062.pdf,Kestrel Logistics,L2,KL-7404,2026-06-23,978.12,1,0
+inv_063.pdf,Harbor Office Goods,L4,HOG-5169,2026-01-31,98.76,1,0
+inv_064.pdf,Harbor Office Goods,L4,HOG-5089,2026-09-24,1730.62,1,0
+inv_065.pdf,Kestrel Logistics,L2,KL-7416,2026-04-02,588.50,1,0
+inv_066.pdf,Quarry Hill Catering,L6,QH-1848,2026-09-23,1522.20,1,0
+inv_067.pdf,Brightwell Supplies,L1,BW-2018,2026-04-11,707.18,1,0
+inv_068.pdf,Alder & Pine Print,L3,AP-6008,2026-07-13,1129.60,1,0
+inv_069.pdf,Harbor Office Goods,L4,HOG-5182,2026-02-18,909.07,1,0
+inv_070.pdf,Lumen Cleaning Co,L5,LC-6358,2026-09-17,3630.27,1,0
+inv_071.pdf,Lumen Cleaning Co,L5,LC-6335,2026-02-14,6589.75,2,0
+inv_072.pdf,Lumen Cleaning Co,L5,LC-6289,2026-06-24,4546.29,1,0
+inv_073.pdf,Kestrel Logistics,L2,KL-7432,2026-09-04,471.90,1,0
+inv_074.pdf,Alder & Pine Print,L3,AP-6094,2026-02-04,591.87,1,0
+inv_075.pdf,Brightwell Supplies,L1,BW-1992,2026-05-13,1535.33,1,0
+inv_076.pdf,Harbor Office Goods,L4,HOG-5131,2026-06-06,1859.82,1,1
+inv_077.pdf,Oakridge Packaging,L8,OP-3123,2026-01-21,271.80,1,0
+inv_078.pdf,Lumen Cleaning Co,L5,LC-6353,2026-03-28,2216.97,1,1
+inv_079.pdf,Brightwell Supplies,L1,BW-2059,2026-01-15,1108.30,1,0
+inv_080.pdf,Tidewater IT Services,L7,TW-5204,2026-02-10,1610.58,1,0
+inv_081.pdf,Oakridge Packaging,L8,OP-3103,2026-03-24,278.90,1,0
+inv_082.pdf,Brightwell Supplies,L1,BW-2009,2026-03-03,189.86,1,0
+inv_083.pdf,Harbor Office Goods,L4,HOG-5104,2026-09-08,1180.32,1,0
+inv_084.pdf,Lumen Cleaning Co,L5,LC-6361,2026-01-19,6417.23,2,0
+inv_085.pdf,Tidewater IT Services,L7,TW-5229,2026-06-06,1175.46,1,0
+inv_086.pdf,Brightwell Supplies,L1,BW-1982,2026-05-28,140.72,1,0
+inv_087.pdf,Brightwell Supplies,L1,BW-2056,2026-08-06,1421.28,1,0
+inv_088.pdf,Fernhill Garden Centre,L1,FG-4120,2026-07-05,2623.43,1,0
+inv_089.pdf,Alder & Pine Print,L3,AP-6050,2026-01-28,283.14,1,0
+inv_090.pdf,Kestrel Logistics,L2,KL-7487,2026-03-29,843.48,1,0
+inv_091.pdf,Kestrel Logistics,L2,KL-7419,2026-09-08,787.60,1,0
+inv_092.pdf,Lumen Cleaning Co,L5,LC-6304,2026-03-29,4729.57,2,0
+inv_093.pdf,Quarry Hill Catering,L6,QH-1857,2026-02-22,1026.95,1,0
+inv_094.pdf,Brightwell Supplies,L1,BW-2036,2026-04-20,1267.49,1,0
+inv_095.pdf,Tidewater IT Services,L7,TW-5220,2026-07-24,1250.99,1,0
+inv_096.pdf,Alder & Pine Print,L3,AP-6016,2026-01-02,221.91,1,0
+inv_097.pdf,Quarry Hill Catering,L6,QH-1805,2026-05-26,423.60,1,0
+inv_098.pdf,Lumen Cleaning Co,L5,LC-6324,2026-08-22,3442.43,2,0
+inv_099.pdf,Tidewater IT Services,L7,TW-5235,2026-05-19,1351.27,1,0
+inv_100.pdf,Brightwell Supplies,L1,BW-1990,2026-08-05,939.06,1,0
+inv_101.pdf,Alder & Pine Print,L3,AP-6090,2026-05-22,2245.52,1,0
+inv_102.pdf,Brightwell Supplies,L1,BW-2090,2026-06-04,530.39,1,0
+inv_103.pdf,Lumen Cleaning Co,L5,LC-6296,2026-07-19,4849.74,2,0
+inv_104.pdf,Kestrel Logistics,L2,KL-7389,2026-04-18,1126.40,1,0
+inv_105.pdf,Alder & Pine Print,L3,AP-6013,2026-03-01,1379.16,1,0
+inv_106.pdf,Brightwell Supplies,L1,BW-2065,2026-09-24,2213.78,1,1
+inv_107.pdf,Harbor Office Goods,L4,HOG-5138,2026-03-27,871.57,1,0
+inv_108.pdf,Oakridge Packaging,L8,OP-3093,2026-05-22,700.40,1,0
+inv_109.pdf,Harbor Office Goods,L4,HOG-5140,2026-02-17,446.83,1,0
+inv_110.pdf,Brightwell Supplies,L1,BW-2118,2026-03-30,79.49,1,0
+inv_111.pdf,Brightwell Supplies,L1,BW-2105,2026-06-18,91.26,1,0
+inv_112.pdf,Kestrel Logistics,L2,KL-7455,2026-05-03,1551.55,1,0
+inv_113.pdf,Brightwell Supplies,L1,BW-2121,2026-06-23,652.32,1,0
+inv_114.pdf,Kestrel Logistics,L2,KL-7392,2026-08-02,805.75,1,0
+inv_115.pdf,Harbor Office Goods,L4,HOG-5160,2026-07-28,456.94,1,0
+inv_116.pdf,Kestrel Logistics,L2,KL-7428,2026-08-05,1840.74,1,0
+inv_117.pdf,Quarry Hill Catering,L6,QH-1865,2026-02-21,164.20,1,0
+inv_118.pdf,Brightwell Supplies,L1,BW-2094,2026-03-02,529.52,1,0
+inv_119.pdf,Kestrel Logistics,L2,KL-7454,2026-02-06,118.36,1,0
+inv_120.pdf,Harbor Office Goods,L4,HOG-5184,2026-06-21,880.50,1,0
+inv_121.pdf,Tidewater IT Services,L7,TW-5197,2026-01-14,32.59,1,0
+inv_122.pdf,Alder & Pine Print,L3,AP-5995,2026-06-16,2146.24,1,0
+inv_123.pdf,Quarry Hill Catering,L6,QH-1815,2026-06-18,890.00,1,0
+inv_124.pdf,Brightwell Supplies,L1,BW-2014,2026-06-10,1574.32,1,0
+inv_125.pdf,Alder & Pine Print,L3,AP-6084,2026-04-08,638.88,1,0
+inv_126.pdf,Alder & Pine Print,L3,AP-6057,2026-09-22,117.13,1,0
+inv_127.pdf,Tidewater IT Services,L7,TW-5218,2026-03-10,1784.55,1,0
+inv_128.pdf,Oakridge Packaging,L8,OP-3110,2026-02-17,1007.80,1,0
+inv_129.pdf,Kestrel Logistics,L2,KL-7463,2026-08-10,303.60,1,0
+inv_130.pdf,Oakridge Packaging,L8,OP-3115,2026-09-01,747.75,1,0
+inv_131.pdf,Kestrel Logistics,L2,KL-7411,2026-04-07,326.81,1,0
+inv_132.pdf,Brightwell Supplies,L1,BW-2002,2026-04-13,1039.18,1,0
+inv_133.pdf,Quarry Hill Catering,L6,QH-1826,2026-07-08,461.10,1,0
+inv_134.pdf,Quarry Hill Catering,L6,QH-1801,2026-01-07,127.90,1,0
+inv_135.pdf,Quarry Hill Catering,L6,QH-1830,2026-07-04,705.60,1,0
+inv_136.pdf,Lumen Cleaning Co,L5,LC-6371,2026-03-02,3046.05,1,0
+inv_137.pdf,Kestrel Logistics,L2,KL-7475,2026-01-19,466.62,1,0
+inv_138.pdf,Oakridge Packaging,L8,OP-3131,2026-01-07,2493.20,1,0
+inv_139.pdf,Quarry Hill Catering,L6,QH-1839,2026-07-13,1153.40,1,0
+inv_140.pdf,Quarry Hill Catering,L6,QH-1835,2026-04-07,703.70,1,0
+inv_141.pdf,Harbor Office Goods,L4,HOG-5152,2026-06-10,1025.92,1,0
+inv_142.pdf,Quarry Hill Catering,L6,QH-1886,2026-05-08,1674.60,1,0
+inv_143.pdf,Lumen Cleaning Co,L5,LC-6288,2026-07-11,4362.12,1,0
+inv_144.pdf,Alder & Pine Print,L3,AP-6002,2026-09-12,454.96,1,0
+inv_145.pdf,Quarry Hill Catering,L6,QH-1818,2026-09-07,677.40,1,0
+inv_146.pdf,Lumen Cleaning Co,L5,LC-6316,2026-08-24,7641.11,2,0
+inv_147.pdf,Oakridge Packaging,L8,OP-3089,2026-05-31,1315.75,1,0
+inv_148.pdf,Quarry Hill Catering,L6,QH-1840,2026-04-17,604.00,1,1
+inv_149.pdf,Alder & Pine Print,L3,AP-6044,2026-07-13,988.45,1,0
+inv_150.pdf,Alder & Pine Print,L3,AP-6072,2026-03-23,1134.01,1,0
+inv_151.pdf,Harbor Office Goods,L4,HOG-5094,2026-05-11,1963.08,1,0
+inv_152.pdf,Brightwell Supplies,L1,BW-2100,2026-08-26,1197.50,1,0
+inv_153.pdf,Alder & Pine Print,L3,AP-5987,2026-06-01,242.12,1,0
+inv_154.pdf,Quarry Hill Catering,L6,QH-1808,2026-02-16,842.90,1,0
+inv_155.pdf,Harbor Office Goods,L4,HOG-5158,2026-08-26,532.33,1,0
+inv_156.pdf,Lumen Cleaning Co,L5,LC-6307,2026-02-06,3677.73,1,0
+inv_157.pdf,Brightwell Supplies,L1,BW-1998,2026-03-04,2015.82,1,0
+inv_158.pdf,Kestrel Logistics,L2,KL-7401,2026-05-21,1838.54,1,0
+inv_159.pdf,Quarry Hill Catering,L6,QH-1881,2026-06-11,51.25,1,0
+inv_160.pdf,Tidewater IT Services,L7,TW-5208,2026-04-27,95.48,1,0
+inv_161.pdf,Brightwell Supplies,L1,BW-2053,2026-08-02,733.64,1,0
+inv_162.pdf,Harbor Office Goods,L4,HOG-5118,2026-03-29,902.44,1,0
+inv_163.pdf,Tidewater IT Services,L7,TW-5239,2026-09-25,429.35,1,0
+inv_164.pdf,Tidewater IT Services,L7,TW-5245,2026-05-14,960.51,1,0
+inv_165.pdf,Lumen Cleaning Co,L5,LC-6352,2026-08-17,2695.88,1,0
+inv_166.pdf,Oakridge Packaging,L8,OP-3097,2026-04-26,1289.25,1,0
+inv_167.pdf,Harbor Office Goods,L4,HOG-5109,2026-07-28,1052.88,1,0
+inv_168.pdf,Quarry Hill Catering,L6,QH-1869,2026-03-24,161.30,1,0
+inv_169.pdf,Harbor Office Goods,L4,HOG-5173,2026-01-28,829.89,1,0
+inv_170.pdf,Lumen Cleaning Co,L5,LC-6367,2026-07-16,4488.44,1,0
+inv_171.pdf,Harbor Office Goods,L4,HOG-5119,2026-07-20,1249.23,1,1
+inv_172.pdf,Kestrel Logistics,L2,KL-7437,2026-04-15,1583.18,1,0
+inv_173.pdf,Kestrel Logistics,L2,KL-7491,2026-03-08,1121.18,1,0
+inv_174.pdf,Quarry Hill Catering,L6,QH-1879,2026-07-18,275.70,1,0
+inv_175.pdf,Harbor Office Goods,L4,HOG-5101,2026-03-30,1061.44,1,0
+inv_176.pdf,Tidewater IT Services,L7,TW-5258,2026-09-06,614.76,1,0
+inv_177.pdf,Tidewater IT Services,L7,TW-5189,2026-07-03,1186.79,1,0
+inv_178.pdf,Kestrel Logistics,L2,KL-7480,2026-01-04,1218.03,1,0
+inv_179.pdf,Lumen Cleaning Co,L5,LC-6325,2026-01-07,4552.75,2,0
+inv_180.pdf,Harbor Office Goods,L4,HOG-5187,2026-01-27,661.26,1,0
+inv_181.pdf,Brightwell Supplies,L1,BW-2049,2026-04-21,1606.93,1,0
+inv_182.pdf,Brightwell Supplies,L1,BW-2032,2026-04-04,309.42,1,0
+inv_183.pdf,Alder & Pine Print,L3,AP-6069,2026-05-28,825.46,1,0
+inv_184.pdf,Quarry Hill Catering,L6,QH-1873,2026-07-15,901.50,1,0
+inv_185.pdf,Oakridge Packaging,L8,OP-3125,2026-05-06,786.90,1,0
+inv_186.pdf,Kestrel Logistics,L2,KL-7483,2026-06-30,739.20,1,0
+inv_187.pdf,Brightwell Supplies,L1,BW-2107,2026-03-15,169.13,1,0
+inv_188.pdf,Brightwell Supplies,L1,BW-2075,2026-01-10,1634.58,1,0
+inv_189.pdf,Alder & Pine Print,L3,AP-6034,2026-05-16,1761.16,1,0
+inv_190.pdf,Brightwell Supplies,L1,BW-2085,2026-01-05,702.97,1,0
+inv_191.pdf,Oakridge Packaging,L8,OP-3107,2026-06-15,744.90,1,0
+inv_192.pdf,Lumen Cleaning Co,L5,LC-6374,2026-01-02,5740.35,2,0
+inv_193.pdf,Kestrel Logistics,L2,KL-7449,2026-01-12,450.56,1,0
+inv_194.pdf,Brightwell Supplies,L1,BW-2073,2026-07-29,73.39,1,0
+inv_195.pdf,Brightwell Supplies,L1,BW-1975,2026-06-13,1395.14,1,0
+inv_196.pdf,Kestrel Logistics,L2,KL-7398,2026-06-25,578.93,1,0
+inv_197.pdf,Harbor Office Goods,L4,HOG-5095,2026-03-04,903.40,1,0
+inv_198.pdf,Fernhill Garden Centre,L1,FG-4118,2026-01-11,1219.27,1,0
+inv_199.pdf,Brightwell Supplies,L1,BW-1985,2026-07-02,1052.68,1,0
+inv_200.pdf,Alder & Pine Print,L3,AP-6054,2026-04-22,297.06,1,0

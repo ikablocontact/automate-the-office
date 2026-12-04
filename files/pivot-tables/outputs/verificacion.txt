@@ -1,0 +1,10 @@
+Q1 region: checked
+Q2 category: checked
+Q3 region x category: checked
+Q4 months in the West: checked
+
+Orders in sales.csv:     160
+Pivot tables in the file: 4
+Numbers compared:        36
+Different:               0
+MATCH

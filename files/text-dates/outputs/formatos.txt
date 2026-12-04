@@ -1,0 +1,12 @@
+Cells in the Date column:  30
+
+Format                    Cells   Example
+dd/mm/yyyy or mm/dd/yyyy     14   25/03/2026
+yyyy-mm-dd                    5   2026-03-12
+day Mon yyyy                  3   30 Apr 2026
+Month day, yyyy               3   April 16, 2026
+serial number                 5   46136
+
+Extra normal spaces:        3
+Non-breaking spaces (160):  2
+Slash dates that read both ways: 7 of 14

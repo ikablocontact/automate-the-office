@@ -1,0 +1,9 @@
+Step 5: a summary that reads from the table
+
+Summary total:  4,753.31
+Table total:    4,753.31
+Check:          0.00
+
+Add one row under the table: Taxi, Transport, 18.50, 2026-09-29
+Summary total:  4,771.81
+Check:          0.00

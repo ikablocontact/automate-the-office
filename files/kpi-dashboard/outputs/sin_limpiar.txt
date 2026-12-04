@@ -1,0 +1,5 @@
+Stacking the files with no cleaning:
+  Latest week would be W42 with only 5 orders
+  W41 revenue with duplicates: 3,475.80
+  W41 revenue, cleaned:        3,290.90
+  Overstated by:              5.6%

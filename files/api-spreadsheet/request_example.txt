@@ -1,0 +1,6 @@
+https://api.frankfurter.dev/v2/rates?base=EUR&quotes=USD,GBP,JPY
+
+address   https://api.frankfurter.dev/v2/rates
+question  base=EUR            the money we start from
+question  quotes=USD,GBP,JPY  the rates we want
+key       none needed

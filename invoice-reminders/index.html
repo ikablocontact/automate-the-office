@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Send Email From Excel Automatically: Overdue Invoice Reminders (Python) | Automate the Office</title>
+<meta name="description" content="How do you send email from an Excel invoice list automatically? We build a small invoice tracker with 16 fictional invoices, a Python script that sends a…">
+<link rel="canonical" href="https://ikablocontact.github.io/automate-the-office/invoice-reminders/">
+<meta property="og:type" content="article"><meta property="og:title" content="Send Email From Excel Automatically: Overdue Invoice Reminders (Python) | Automate the Office"><meta property="og:description" content="How do you send email from an Excel invoice list automatically? We build a small invoice tracker with 16 fictional invoices, a Python script that sends a…">
+<meta property="og:url" content="https://ikablocontact.github.io/automate-the-office/invoice-reminders/"><meta property="og:image" content="https://i.ytimg.com/vi/trqlscxP1tc/maxresdefault.jpg"><meta property="og:site_name" content="Automate the Office">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Send Email From Excel Automatically: Overdue Invoice Reminders (Python) | Automate the Office"><meta name="twitter:description" content="How do you send email from an Excel invoice list automatically? We build a small invoice tracker with 16 fictional invoices, a Python script that sends a…"><meta name="twitter:image" content="https://i.ytimg.com/vi/trqlscxP1tc/maxresdefault.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Send Email From Excel Automatically: Overdue Invoice Reminders (Python)", "description": "How do you send email from an Excel invoice list automatically? We build a small invoice tracker with 16 fictional invoices, a Python script that sends a…", "image": "https://i.ytimg.com/vi/trqlscxP1tc/maxresdefault.jpg", "inLanguage": "en", "mainEntityOfPage": "https://ikablocontact.github.io/automate-the-office/invoice-reminders/", "author": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "publisher": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "keywords": "send email from excel, excel send email automatically, excel send email reminders, overdue invoice reminder, invoice tracker excel, python send email, python excel automation, python smtp test server, invoice reminder automation, excel automation", "datePublished": "2026-10-29T09:20:00Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Send Email From Excel Automatically: Overdue Invoice Reminders (Python)", "description": "How do you send email from an Excel invoice list automatically? We build a small invoice tracker with 16 fictional invoices, a Python script that sends a friendly reminder, a second reminder or a final notice depending on the days overdue, and a local test mail server that catches every message, so no real email is ever sent. We test the date rules at the exact boundaries (1, 7 and 30 days), see that a second run sends nothing twice, what happens when the mail server is down, and check the result with an independent script. The sheet was recalculated in LibreOffice, not in desktop Excel. Sending real email needs your own mail account and is not covered.", "thumbnailUrl": "https://i.ytimg.com/vi/trqlscxP1tc/maxresdefault.jpg", "embedUrl": "https://www.youtube.com/embed/trqlscxP1tc", "contentUrl": "https://youtu.be/trqlscxP1tc", "duration": "PT4M21S", "uploadDate": "2026-10-29T09:20:00Z"}</script>
+<style>
+:root{--bg:#fff;--fg:#1b2430;--mut:#5b6b7d;--acc:#0b6bcb;--card:#f3f6fa;--bd:#d8e0ea;--code:#f6f8fa}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1621;--fg:#e8eef5;--mut:#8fa3b8;--acc:#4cc2ff;--card:#162231;--bd:#243449;--code:#0a0f16}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:820px;margin:0 auto;padding:0 20px}header{padding-top:22px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header a{color:var(--mut);text-decoration:none;font-weight:600}a{color:var(--acc)}h1{font-size:2rem;line-height:1.2;margin:.6em 0 .4em}h2{font-size:1.4rem;margin:1.8em 0 .4em}
+.video{position:relative;padding-top:56.25%;margin:1em 0;border-radius:10px;overflow:hidden;background:#000}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+pre{background:var(--code);border:1px solid var(--bd);border-radius:8px;padding:14px;overflow:auto;font-size:.82rem;line-height:1.5}code{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+table{border-collapse:collapse;width:100%;margin:1em 0}td,th{border:1px solid var(--bd);padding:8px 10px;text-align:left}th{background:var(--card)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;list-style:none;padding:0}.cards a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--fg);height:100%}
+.cards img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}.cards span{display:block;padding:10px 12px;font-weight:600;line-height:1.3;font-size:1rem}
+footer{color:var(--mut);font-size:.9rem;padding-top:30px;padding-bottom:40px}.lead{color:var(--mut)}
+.highlight .c,.highlight .c1{color:#6a8a6a}.highlight .k,.highlight .kn,.highlight .kd{color:#cf222e}.highlight .s,.highlight .s1,.highlight .s2{color:#0a7a3d}.highlight .mi,.highlight .mf{color:#0b6bcb}
+pre { line-height: 125%; }
+td.linenos .normal { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.highlight .hll { background-color: #ffffcc }
+.highlight { background: #f0f0f0; }
+.highlight .c { color: #60A0B0; font-style: italic } /* Comment */
+.highlight .err { border: 1px solid #F00 } /* Error */
+.highlight .k { color: #007020; font-weight: bold } /* Keyword */
+.highlight .o { color: #666 } /* Operator */
+.highlight .ch { color: #60A0B0; font-style: italic } /* Comment.Hashbang */
+.highlight .cm { color: #60A0B0; font-style: italic } /* Comment.Multiline */
+.highlight .cp { color: #007020 } /* Comment.Preproc */
+.highlight .cpf { color: #60A0B0; font-style: italic } /* Comment.PreprocFile */
+.highlight .c1 { color: #60A0B0; font-style: italic } /* Comment.Single */
+.highlight .cs { color: #60A0B0; background-color: #FFF0F0 } /* Comment.Special */
+.highlight .gd { color: #A00000 } /* Generic.Deleted */
+.highlight .ge { font-style: italic } /* Generic.Emph */
+.highlight .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.highlight .gr { color: #F00 } /* Generic.Error */
+.highlight .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.highlight .gi { color: #00A000 } /* Generic.Inserted */
+.highlight .go { color: #888 } /* Generic.Output */
+.highlight .gp { color: #C65D09; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.highlight .gt { color: #04D } /* Generic.Traceback */
+.highlight .kc { color: #007020; font-weight: bold } /* Keyword.Constant */
+.highlight .kd { color: #007020; font-weight: bold } /* Keyword.Declaration */
+.highlight .kn { color: #007020; font-weight: bold } /* Keyword.Namespace */
+.highlight .kp { color: #007020 } /* Keyword.Pseudo */
+.highlight .kr { color: #007020; font-weight: bold } /* Keyword.Reserved */
+.highlight .kt { color: #902000 } /* Keyword.Type */
+.highlight .m { color: #40A070 } /* Literal.Number */
+.highlight .s { color: #4070A0 } /* Literal.String */
+.highlight .na { color: #4070A0 } /* Name.Attribute */
+.highlight .nb { color: #007020 } /* Name.Builtin */
+.highlight .nc { color: #0E84B5; font-weight: bold } /* Name.Class */
+.highlight .no { color: #60ADD5 } /* Name.Constant */
+.highlight .nd { color: #555; font-weight: bold } /* Name.Decorator */
+.highlight .ni { color: #D55537; font-weight: bold } /* Name.Entity */
+.highlight .ne { color: #007020 } /* Name.Exception */
+.highlight .nf { color: #06287E } /* Name.Function */
+.highlight .nl { color: #002070; font-weight: bold } /* Name.Label */
+.highlight .nn { color: #0E84B5; font-weight: bold } /* Name.Namespace */
+.highlight .nt { color: #062873; font-weight: bold } /* Name.Tag */
+.highlight .nv { color: #BB60D5 } /* Name.Variable */
+.highlight .ow { color: #007020; font-weight: bold } /* Operator.Word */
+.highlight .w { color: #BBB } /* Text.Whitespace */
+.highlight .mb { color: #40A070 } /* Literal.Number.Bin */
+.highlight .mf { color: #40A070 } /* Literal.Number.Float */
+.highlight .mh { color: #40A070 } /* Literal.Number.Hex */
+.highlight .mi { color: #40A070 } /* Literal.Number.Integer */
+.highlight .mo { color: #40A070 } /* Literal.Number.Oct */
+.highlight .sa { color: #4070A0 } /* Literal.String.Affix */
+.highlight .sb { color: #4070A0 } /* Literal.String.Backtick */
+.highlight .sc { color: #4070A0 } /* Literal.String.Char */
+.highlight .dl { color: #4070A0 } /* Literal.String.Delimiter */
+.highlight .sd { color: #4070A0; font-style: italic } /* Literal.String.Doc */
+.highlight .s2 { color: #4070A0 } /* Literal.String.Double */
+.highlight .se { color: #4070A0; font-weight: bold } /* Literal.String.Escape */
+.highlight .sh { color: #4070A0 } /* Literal.String.Heredoc */
+.highlight .si { color: #70A0D0; font-style: italic } /* Literal.String.Interpol */
+.highlight .sx { color: #C65D09 } /* Literal.String.Other */
+.highlight .sr { color: #235388 } /* Literal.String.Regex */
+.highlight .s1 { color: #4070A0 } /* Literal.String.Single */
+.highlight .ss { color: #517918 } /* Literal.String.Symbol */
+.highlight .bp { color: #007020 } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #06287E } /* Name.Function.Magic */
+.highlight .vc { color: #BB60D5 } /* Name.Variable.Class */
+.highlight .vg { color: #BB60D5 } /* Name.Variable.Global */
+.highlight .vi { color: #BB60D5 } /* Name.Variable.Instance */
+.highlight .vm { color: #BB60D5 } /* Name.Variable.Magic */
+.highlight .il { color: #40A070 } /* Literal.Number.Integer.Long */</style></head>
+<body><header><a href="https://ikablocontact.github.io/automate-the-office/">Automate the Office</a><a href="https://www.youtube.com/@AutomateTheOffice">YouTube channel</a></header>
+<main>
+<article><h1>Send Email From Excel Automatically: Overdue Invoice Reminders (Python)</h1>
+<p class="lead">Tutorial · 4:21 video · 2026-10-29</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/trqlscxP1tc" title="Send Email From Excel Automatically: Overdue Invoice Reminders (Python)" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p>How do you send email from an Excel invoice list automatically? We build a small invoice tracker with 16 fictional invoices, a Python script that sends a friendly reminder, a second reminder or a final notice depending on the days overdue, and a local test mail server that catches every message, so no real email is ever sent. We test the date rules at the exact boundaries (1, 7 and 30 days), see that a second run sends nothing twice, what happens when the mail server is down, and check the result with an independent script. The sheet was recalculated in LibreOffice, not in desktop Excel. Sending real email needs your own mail account and is not covered.</p>
+<p>Watch the video on YouTube: <a href="https://youtu.be/trqlscxP1tc">https://youtu.be/trqlscxP1tc</a>. Spanish audio track available in the video's settings (gear icon, Audio track).</p>
+<h2>In this video</h2>
+<ul>
+<li><a href="https://youtu.be/trqlscxP1tc?t=0">0:00 The problem</a></li>
+<li><a href="https://youtu.be/trqlscxP1tc?t=15">0:15 The sheet and the rules</a></li>
+<li><a href="https://youtu.be/trqlscxP1tc?t=62">1:02 Dry run</a></li>
+<li><a href="https://youtu.be/trqlscxP1tc?t=81">1:21 A safe test server</a></li>
+<li><a href="https://youtu.be/trqlscxP1tc?t=105">1:45 Sending the emails</a></li>
+<li><a href="https://youtu.be/trqlscxP1tc?t=157">2:37 Safety checks</a></li>
+<li><a href="https://youtu.be/trqlscxP1tc?t=200">3:20 Checking the result</a></li>
+<li><a href="https://youtu.be/trqlscxP1tc?t=220">3:40 Limits</a></li>
+<li><a href="https://youtu.be/trqlscxP1tc?t=248">4:08 Next video</a></li>
+</ul>
+<h2>The problem</h2>
+<p>Late invoices often stay late because nobody remembers to chase them. In this video we build a sheet and a script that send the right reminder to the right client. And we test it without sending a single real email.</p>
+<h2>The sheet and the rules</h2>
+<p>Here are 16 invoices from a fictional company. Formulas work out the days overdue from the due date, then the reminder stage, then the action. The report date is fixed at 17 November 2026, so you will see exactly what we see. A real sheet would use TODAY. Green means send, red is a bad email address, and yellow means already sent.</p>
+<p><em>On screen: invoices.xlsx · Invoices, see it at <a href="https://youtu.be/trqlscxP1tc?t=15">0:15</a>.</em></p>
+<p>Now the rules, in Python. The script has its own fixed date, the same 17 November 2026. A friendly reminder starts at 1 day overdue. A second reminder starts at 7 days. A final notice starts at 30 days. An invoice due today is not overdue yet, and a paid invoice never gets anything.</p>
+<p><code>send_reminders.py</code>, lines 12 to 23:</p>
+<pre class="highlight"><code><span class="n">TODAY</span> <span class="o">=</span> <span class="n">date</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">17</span><span class="p">)</span>            <span class="c1"># fixed on purpose</span>
+<span class="n">SMTP_HOST</span><span class="p">,</span> <span class="n">SMTP_PORT</span> <span class="o">=</span> <span class="s2">"127.0.0.1"</span><span class="p">,</span> <span class="mi">8025</span>
+<span class="n">SENDER</span> <span class="o">=</span> <span class="s2">"accounts@demo-shop.example"</span>
+<span class="n">STAGES</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">30</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"Final notice"</span><span class="p">),</span> <span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"Second reminder"</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"Friendly reminder"</span><span class="p">)]</span>
+<span class="n">EMAIL_OK</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="sa">r</span><span class="s2">"^[^@\s]+@[^@\s]+\.[^@\s]+$"</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">stage_for</span><span class="p">(</span><span class="n">days_overdue</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">min_days</span><span class="p">,</span> <span class="n">stage</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">STAGES</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">days_overdue</span> <span class="o">&gt;=</span> <span class="n">min_days</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">stage</span><span class="p">,</span> <span class="n">name</span>
+    <span class="k">return</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">""</span>
+</code></pre>
+
+<h2>Dry run</h2>
+<p>First run, without the send option. This only prints a plan. 9 reminders are ready. One invoice has a bad email address, so it is reported and not skipped in silence. One reminder was already sent. And 5 invoices are not due or already paid.</p>
+<pre class="highlight"><code>$ python send_reminders.py
+Report date: 2026-11-17
+INV-2001  Bluebird Bakery     43 days  stage 3  send
+INV-2002  Harbor Print Shop   18 days  stage 2  send
+INV-2003  Pine &amp; Oak Studio    5 days  stage 1  send
+INV-2007  Maple Street Books   7 days  stage 2  send
+INV-2008  Sunrise Yoga          1 day  stage 1  send
+INV-2009  Delta Tile Works    30 days  stage 3  send
+INV-2010  Orchard Cafe        16 days  stage 2  bad email
+INV-2011  Nova Dental         14 days  stage 2  already sent
+INV-2012  Riverbend Tours      3 days  stage 1  send
+INV-2013  Kite &amp; Co           50 days  stage 3  send
+INV-2016  Ferris Hardware     12 days  stage 2  send
+To send: 9 | bad email: 1 | already sent: 1 | not due or paid: 5
+Dry run: nothing sent.
+</code></pre>
+
+<h2>A safe test server</h2>
+<p>To test safely, we write a tiny mail server. It listens only on this computer, at address 127.0.0.1, and saves every message as a file in an inbox folder. Nothing leaves this PC and no real mailbox is involved. Even the addresses end in dot example, a name reserved for examples.</p>
+<p><code>test_mail_server.py</code>, lines 9 to 29:</p>
+<pre class="highlight"><code><span class="n">HOST</span><span class="p">,</span> <span class="n">PORT</span> <span class="o">=</span> <span class="s2">"127.0.0.1"</span><span class="p">,</span> <span class="mi">8025</span>
+<span class="n">INBOX</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"inbox"</span><span class="p">)</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">SaveToInbox</span><span class="p">:</span>
+    <span class="n">count</span> <span class="o">=</span> <span class="mi">0</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">handle_DATA</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">server</span><span class="p">,</span> <span class="n">session</span><span class="p">,</span> <span class="n">envelope</span><span class="p">):</span>
+        <span class="n">SaveToInbox</span><span class="o">.</span><span class="n">count</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="n">n</span><span class="p">,</span> <span class="n">to</span> <span class="o">=</span> <span class="n">SaveToInbox</span><span class="o">.</span><span class="n">count</span><span class="p">,</span> <span class="n">envelope</span><span class="o">.</span><span class="n">rcpt_tos</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+        <span class="n">msg</span> <span class="o">=</span> <span class="n">message_from_bytes</span><span class="p">(</span><span class="n">envelope</span><span class="o">.</span><span class="n">content</span><span class="p">)</span>
+        <span class="n">INBOX</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+        <span class="p">(</span><span class="n">INBOX</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">02d</span><span class="si">}</span><span class="s2">_</span><span class="si">{</span><span class="n">to</span><span class="si">}</span><span class="s2">.eml"</span><span class="p">)</span><span class="o">.</span><span class="n">write_bytes</span><span class="p">(</span><span class="n">envelope</span><span class="o">.</span><span class="n">content</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">02d</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">to</span><span class="si">:</span><span class="s2">&lt;30</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">msg</span><span class="p">[</span><span class="s1">'Subject'</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="n">flush</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+        <span class="k">return</span> <span class="s2">"250 Message saved to the inbox folder"</span>
+
+
+<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
+    <span class="n">controller</span> <span class="o">=</span> <span class="n">Controller</span><span class="p">(</span><span class="n">SaveToInbox</span><span class="p">(),</span> <span class="n">hostname</span><span class="o">=</span><span class="n">HOST</span><span class="p">,</span> <span class="n">port</span><span class="o">=</span><span class="n">PORT</span><span class="p">)</span>
+    <span class="n">controller</span><span class="o">.</span><span class="n">start</span><span class="p">()</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Test mail server on </span><span class="si">{</span><span class="n">HOST</span><span class="si">}</span><span class="s2">:</span><span class="si">{</span><span class="n">PORT</span><span class="si">}</span><span class="s2"> (this PC only, nothing leaves it)"</span><span class="p">,</span> <span class="n">flush</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+
+<h2>Sending the emails</h2>
+<p>Now the real run, with the send option. The script sends 9 emails, one by one. And it writes the stage into the sheet only after the server has accepted each one.</p>
+<pre class="highlight"><code>$ python send_reminders.py --send
+Report date: 2026-11-17
+INV-2001  Bluebird Bakery     43 days  stage 3  send
+INV-2002  Harbor Print Shop   18 days  stage 2  send
+INV-2003  Pine &amp; Oak Studio    5 days  stage 1  send
+INV-2007  Maple Street Books   7 days  stage 2  send
+INV-2008  Sunrise Yoga          1 day  stage 1  send
+INV-2009  Delta Tile Works    30 days  stage 3  send
+INV-2010  Orchard Cafe        16 days  stage 2  bad email
+INV-2011  Nova Dental         14 days  stage 2  already sent
+INV-2012  Riverbend Tours      3 days  stage 1  send
+INV-2013  Kite &amp; Co           50 days  stage 3  send
+INV-2016  Ferris Hardware     12 days  stage 2  send
+To send: 9 | bad email: 1 | already sent: 1 | not due or paid: 5
+Sent 9 emails and updated the sheet.
+</code></pre>
+
+<p>On the other side, the test server received them. Nine messages, with the right stage for each client: three final notices, three second reminders and three friendly ones.</p>
+<pre class="highlight"><code>$ python test_mail_server.py
+Test mail server on 127.0.0.1:8025 (this PC only, nothing leaves it)
+01  billing@bluebird.example       Final notice: invoice INV-2001 is 43 days overdue
+02  accounts@harborprint.example   Second reminder: invoice INV-2002 is 18 days overdue
+03  office@pineoak.example         Friendly reminder: invoice INV-2003 is 5 days overdue
+04  shop@maplebooks.example        Second reminder: invoice INV-2007 is 7 days overdue
+05  team@sunriseyoga.example       Friendly reminder: invoice INV-2008 is 1 day overdue
+06  accounts@deltatile.example     Final notice: invoice INV-2009 is 30 days overdue
+07  bookings@riverbend.example     Friendly reminder: invoice INV-2012 is 3 days overdue
+08  finance@kiteco.example         Final notice: invoice INV-2013 is 50 days overdue
+09  accounts@ferris.example        Second reminder: invoice INV-2016 is 12 days overdue
+</code></pre>
+
+<p>This is one saved message. It is for the invoice that is exactly 30 days overdue. Day 30 is the boundary, so it gets the final notice, as the rules say. The words are simple, and there is a line for people who already paid.</p>
+<pre class="highlight"><code>$ python show_inbox.py INV-2009
+From:    accounts@demo-shop.example
+To:      accounts@deltatile.example
+Subject: Final notice: invoice INV-2009 is 30 days overdue
+
+Hello Delta Tile Works,
+
+Invoice INV-2009 for 3,420.00 EUR was due on 18 Oct 2026.
+It is now 30 days overdue.
+
+If you have already paid, please ignore this message.
+
+Thank you,
+Accounts team (demo data)
+</code></pre>
+
+<p>Back in the sheet, the last stage sent and its date are now filled in for 9 invoices. The action column now says already sent.</p>
+<p><em>On screen: invoices.xlsx · Invoices, see it at <a href="https://youtu.be/trqlscxP1tc?t=147">2:27</a>.</em></p>
+<h2>Safety checks</h2>
+<p>Now the most important test: run the same command again. It finds 0 to send, because every stage is already in the sheet. Nobody gets the same email twice. The bad address is still reported, every time, until someone fixes it.</p>
+<pre class="highlight"><code>$ python send_reminders.py --send
+Report date: 2026-11-17
+INV-2001  Bluebird Bakery     43 days  stage 3  already sent
+INV-2002  Harbor Print Shop   18 days  stage 2  already sent
+INV-2003  Pine &amp; Oak Studio    5 days  stage 1  already sent
+INV-2007  Maple Street Books   7 days  stage 2  already sent
+INV-2008  Sunrise Yoga          1 day  stage 1  already sent
+INV-2009  Delta Tile Works    30 days  stage 3  already sent
+INV-2010  Orchard Cafe        16 days  stage 2  bad email
+INV-2011  Nova Dental         14 days  stage 2  already sent
+INV-2012  Riverbend Tours      3 days  stage 1  already sent
+INV-2013  Kite &amp; Co           50 days  stage 3  already sent
+INV-2016  Ferris Hardware     12 days  stage 2  already sent
+To send: 0 | bad email: 1 | already sent: 10 | not due or paid: 5
+Nothing to send.
+</code></pre>
+
+<p>One more risk: the mail server is down. Then the script must not pretend. It marks an invoice as sent only after the server accepts the message, and it catches the connection error.</p>
+<p><code>send_reminders.py</code>, lines 83 to 98:</p>
+<pre class="highlight"><code>    <span class="n">wb</span> <span class="o">=</span> <span class="n">openpyxl</span><span class="o">.</span><span class="n">load_workbook</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">file</span><span class="p">)</span>
+    <span class="n">ws</span> <span class="o">=</span> <span class="n">wb</span><span class="p">[</span><span class="s2">"Invoices"</span><span class="p">]</span>
+    <span class="n">sent</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">with</span> <span class="n">smtplib</span><span class="o">.</span><span class="n">SMTP</span><span class="p">(</span><span class="n">SMTP_HOST</span><span class="p">,</span> <span class="n">SMTP_PORT</span><span class="p">,</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span> <span class="k">as</span> <span class="n">smtp</span><span class="p">:</span>
+            <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">todo</span><span class="p">:</span>
+                <span class="n">smtp</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span><span class="n">build_message</span><span class="p">(</span><span class="n">r</span><span class="p">))</span>
+                <span class="n">ws</span><span class="o">.</span><span class="n">cell</span><span class="p">(</span><span class="n">r</span><span class="p">[</span><span class="s2">"row"</span><span class="p">],</span> <span class="mi">7</span><span class="p">)</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="n">r</span><span class="p">[</span><span class="s2">"stage"</span><span class="p">]</span>       <span class="c1"># only after the server accepted it</span>
+                <span class="n">ws</span><span class="o">.</span><span class="n">cell</span><span class="p">(</span><span class="n">r</span><span class="p">[</span><span class="s2">"row"</span><span class="p">],</span> <span class="mi">8</span><span class="p">)</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="n">a</span><span class="o">.</span><span class="n">today</span>
+                <span class="n">sent</span> <span class="o">+=</span> <span class="mi">1</span>
+    <span class="k">except</span> <span class="ne">OSError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Could not send: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">e</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">. </span><span class="si">{</span><span class="n">sent</span><span class="si">}</span><span class="s2"> sent; the rest stay unmarked."</span><span class="p">)</span>
+        <span class="n">wb</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">file</span><span class="p">)</span>
+        <span class="k">return</span> <span class="mi">1</span>
+    <span class="n">wb</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">file</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Sent </span><span class="si">{</span><span class="n">sent</span><span class="si">}</span><span class="s2"> emails and updated the sheet."</span><span class="p">)</span>
+</code></pre>
+
+<p>We switched the server off and ran it again from a clean start. The script says it could not send, and 0 sent. The sheet does not change, so the next run will try again.</p>
+<pre class="highlight"><code>$ python send_reminders.py --send
+Report date: 2026-11-17
+INV-2001  Bluebird Bakery     43 days  stage 3  send
+INV-2002  Harbor Print Shop   18 days  stage 2  send
+INV-2003  Pine &amp; Oak Studio    5 days  stage 1  send
+INV-2007  Maple Street Books   7 days  stage 2  send
+INV-2008  Sunrise Yoga          1 day  stage 1  send
+INV-2009  Delta Tile Works    30 days  stage 3  send
+INV-2010  Orchard Cafe        16 days  stage 2  bad email
+INV-2011  Nova Dental         14 days  stage 2  already sent
+INV-2012  Riverbend Tours      3 days  stage 1  send
+INV-2013  Kite &amp; Co           50 days  stage 3  send
+INV-2016  Ferris Hardware     12 days  stage 2  send
+To send: 9 | bad email: 1 | already sent: 1 | not due or paid: 5
+Could not send: ConnectionRefusedError. 0 sent; the rest stay unmarked.
+</code></pre>
+
+<h2>Checking the result</h2>
+<p>As always, we check the check. A separate script, which does not use the sending code, recomputes everything from the raw dates. The sheet's own formulas agree on 16 of 16 rows. And the 9 emails received match the 9 expected: none missing, none extra, none twice.</p>
+<pre class="highlight"><code>$ python verify.py
+Invoices checked:              16
+Sheet formulas agree:          16 of 16
+Emails expected:               9
+Emails received:               9
+Matching (to, invoice, stage): 9
+Days overdue correct in text:  9
+Stage 1 / 2 / 3 emails: 3 / 3 / 3
+Missing: 0 | unexpected: 0 | duplicates: 0
+Rows marked in the sheet:      9
+RESULT: MATCH
+</code></pre>
+
+<h2>Limits</h2>
+<p>Be honest about the limits. We only tested with a local test server, and no real mail account was used. Sending real email needs your own account and its settings, and this video does not cover that. The sheet was recalculated in LibreOffice, not in desktop Excel. The script counts calendar days, with no weekends or holidays. And the rules and wording for payment reminders differ by country, and we did not check them.</p>
+<p><strong>What this does not cover</strong></p>
+<ul>
+<li>Local test server only: no real mail account was used</li>
+<li>Real sending needs your own account and settings: not covered</li>
+<li>Sheet recalculated in LibreOffice, not in desktop Excel</li>
+<li>Calendar days only: no weekends or holidays</li>
+<li>Reminder rules and wording differ by country: not checked</li>
+</ul>
+<h2>Next video</h2>
+<p>Next time, an Excel expense tracker. We turn a messy sheet into a clean one.</p>
+<h2>Download the files</h2>
+<p>The scripts and small data files used in this video (the data is fictional). Folder: <a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/"><code>files/invoice-reminders/</code></a>.</p>
+<ul>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/build_case.py">build_case.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/invoices.xlsx">invoices.xlsx</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/invoices_after.xlsx">invoices_after.xlsx</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/invoices_start.xlsx">invoices_start.xlsx</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/recalc.py">recalc.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/run_case.py">run_case.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/send_reminders.py">send_reminders.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/show_inbox.py">show_inbox.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/test_mail_server.py">test_mail_server.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/verify.py">verify.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/outputs/envio.txt">outputs/envio.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/outputs/mensaje.txt">outputs/mensaje.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/outputs/plan.txt">outputs/plan.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/outputs/segunda.txt">outputs/segunda.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/outputs/servidor.txt">outputs/servidor.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/outputs/sin_servidor.txt">outputs/sin_servidor.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/invoice-reminders/outputs/verificacion.txt">outputs/verificacion.txt</a></li>
+</ul>
+<h2>More</h2>
+<ul>
+<li>Video: <a href="https://youtu.be/trqlscxP1tc">Send Email From Excel Automatically: Overdue Invoice Reminders (Python)</a></li>
+<li>Channel: <a href="https://www.youtube.com/@AutomateTheOffice">Automate the Office</a></li>
+<li>All tutorials: <a href="https://ikablocontact.github.io/automate-the-office/">https://ikablocontact.github.io/automate-the-office/</a></li>
+</ul>
+<p><em>The data in these tutorials is fictional. Every number quoted comes from code that was actually run.</em></p>
+</article>
+</main>
+<footer>Automate the Office · tutorials to automate office work with Excel, Python and free tools. <a href="https://www.youtube.com/@AutomateTheOffice">Subscribe on YouTube</a>.</footer>
+</body></html>

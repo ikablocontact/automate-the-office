@@ -1,0 +1,15 @@
+Rows in invoices.xlsx:      200
+Rows with status OK:        191
+Sum of OK totals, Excel:      259,758.56
+Sum of OK totals, truth:      259,758.56
+OK rows that differ:        0
+Not OK (a person looks):    9
+  inv_048.pdf  REVIEW   date order unclear
+  inv_088.pdf  REVIEW   date order unclear
+  inv_198.pdf  REVIEW   date order unclear
+  inv_030.pdf  NO TEXT  no text layer: probably a scan
+  inv_076.pdf  NO TEXT  no text layer: probably a scan
+  inv_078.pdf  NO TEXT  no text layer: probably a scan
+  inv_106.pdf  NO TEXT  no text layer: probably a scan
+  inv_148.pdf  NO TEXT  no text layer: probably a scan
+  inv_171.pdf  NO TEXT  no text layer: probably a scan

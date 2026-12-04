@@ -1,0 +1,35 @@
+Q1  Which region sells the most?
+  Region          Sum - Revenue
+  East                 5,519.88
+  North                7,124.91
+  South               10,188.21
+  West                10,291.42
+  Total Result        33,124.42
+
+Q2  How big is the average order in each category?
+                              Data
+  Category        Count - Order ID  Average - Revenue
+  Furniture                  39.00             384.60
+  Paper                      60.00              71.39
+  Tech                       61.00             226.92
+  Total Result              160.00             207.03
+
+Q3  Which category sells best in each region?
+  Sum - Revenue     Category
+  Region           Furniture    Paper      Tech  Total Result
+  East              1,907.19   906.33  2,706.36      5,519.88
+  North             3,585.42 1,197.06  2,342.43      7,124.91
+  South             6,977.00   779.91  2,431.30     10,188.21
+  West              2,529.63 1,399.84  6,361.95     10,291.42
+  Total Result     14,999.24 4,283.14 13,842.04     33,124.42
+
+Q4  How does revenue change by month in the West?
+  Region                   West
+  Month           Sum - Revenue
+  2026-01                834.64
+  2026-02              2,483.36
+  2026-03                790.88
+  2026-04              1,476.34
+  2026-05              2,782.47
+  2026-06              1,923.73
+  Total Result        10,291.42

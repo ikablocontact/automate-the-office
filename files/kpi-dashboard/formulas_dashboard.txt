@@ -1,0 +1,10 @@
+Dashboard sheet
+
+C4   =MAX(Weekly!$A$2:$A$9)
+     week shown: the latest week by default
+
+B7   =INDEX(Weekly!$C$2:$C$9,MATCH($C$4,Weekly!$A$2:$A$9,0))
+     revenue of the week shown
+
+B8   =B7/INDEX(Weekly!$C$2:$C$9,MATCH($C$4-1,Weekly!$A$2:$A$9,0))-1
+     change against the previous week

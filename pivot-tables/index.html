@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pivot Tables Explained: One Dataset, Four Answers | Automate the Office</title>
+<meta name="description" content="What is a pivot table, and how do you use it? We take one table of 160 fictional sales orders and answer four different questions by only changing which…">
+<link rel="canonical" href="https://ikablocontact.github.io/automate-the-office/pivot-tables/">
+<meta property="og:type" content="article"><meta property="og:title" content="Pivot Tables Explained: One Dataset, Four Answers | Automate the Office"><meta property="og:description" content="What is a pivot table, and how do you use it? We take one table of 160 fictional sales orders and answer four different questions by only changing which…">
+<meta property="og:url" content="https://ikablocontact.github.io/automate-the-office/pivot-tables/"><meta property="og:image" content="https://i.ytimg.com/vi/dlUhxC8pBMY/maxresdefault.jpg"><meta property="og:site_name" content="Automate the Office">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Pivot Tables Explained: One Dataset, Four Answers | Automate the Office"><meta name="twitter:description" content="What is a pivot table, and how do you use it? We take one table of 160 fictional sales orders and answer four different questions by only changing which…"><meta name="twitter:image" content="https://i.ytimg.com/vi/dlUhxC8pBMY/maxresdefault.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Pivot Tables Explained: One Dataset, Four Answers", "description": "What is a pivot table, and how do you use it? We take one table of 160 fictional sales orders and answer four different questions by only changing which…", "image": "https://i.ytimg.com/vi/dlUhxC8pBMY/maxresdefault.jpg", "inLanguage": "en", "mainEntityOfPage": "https://ikablocontact.github.io/automate-the-office/pivot-tables/", "author": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "publisher": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "keywords": "pivot table explained, pivot tables for beginners, how pivot tables work, excel pivot table, pivot table tutorial, libreoffice pivot table, excel tutorial, data analysis", "datePublished": "2026-10-27T09:20:00Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Pivot Tables Explained: One Dataset, Four Answers", "description": "What is a pivot table, and how do you use it? We take one table of 160 fictional sales orders and answer four different questions by only changing which fields go in Rows, Columns, Values and Filter: total by region, count and average by category, a region-by-category grid, and a monthly view of one region. Every number is checked with a separate calculation in plain Python. We also show the trap that catches most beginners: a pivot table does not update until you refresh it. Built in LibreOffice Calc, not in desktop Excel: the idea is the same, but menus and some labels differ.", "thumbnailUrl": "https://i.ytimg.com/vi/dlUhxC8pBMY/maxresdefault.jpg", "embedUrl": "https://www.youtube.com/embed/dlUhxC8pBMY", "contentUrl": "https://youtu.be/dlUhxC8pBMY", "duration": "PT4M16S", "uploadDate": "2026-10-27T09:20:00Z"}</script>
+<style>
+:root{--bg:#fff;--fg:#1b2430;--mut:#5b6b7d;--acc:#0b6bcb;--card:#f3f6fa;--bd:#d8e0ea;--code:#f6f8fa}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1621;--fg:#e8eef5;--mut:#8fa3b8;--acc:#4cc2ff;--card:#162231;--bd:#243449;--code:#0a0f16}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:820px;margin:0 auto;padding:0 20px}header{padding-top:22px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header a{color:var(--mut);text-decoration:none;font-weight:600}a{color:var(--acc)}h1{font-size:2rem;line-height:1.2;margin:.6em 0 .4em}h2{font-size:1.4rem;margin:1.8em 0 .4em}
+.video{position:relative;padding-top:56.25%;margin:1em 0;border-radius:10px;overflow:hidden;background:#000}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+pre{background:var(--code);border:1px solid var(--bd);border-radius:8px;padding:14px;overflow:auto;font-size:.82rem;line-height:1.5}code{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+table{border-collapse:collapse;width:100%;margin:1em 0}td,th{border:1px solid var(--bd);padding:8px 10px;text-align:left}th{background:var(--card)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;list-style:none;padding:0}.cards a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--fg);height:100%}
+.cards img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}.cards span{display:block;padding:10px 12px;font-weight:600;line-height:1.3;font-size:1rem}
+footer{color:var(--mut);font-size:.9rem;padding-top:30px;padding-bottom:40px}.lead{color:var(--mut)}
+.highlight .c,.highlight .c1{color:#6a8a6a}.highlight .k,.highlight .kn,.highlight .kd{color:#cf222e}.highlight .s,.highlight .s1,.highlight .s2{color:#0a7a3d}.highlight .mi,.highlight .mf{color:#0b6bcb}
+pre { line-height: 125%; }
+td.linenos .normal { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.highlight .hll { background-color: #ffffcc }
+.highlight { background: #f0f0f0; }
+.highlight .c { color: #60A0B0; font-style: italic } /* Comment */
+.highlight .err { border: 1px solid #F00 } /* Error */
+.highlight .k { color: #007020; font-weight: bold } /* Keyword */
+.highlight .o { color: #666 } /* Operator */
+.highlight .ch { color: #60A0B0; font-style: italic } /* Comment.Hashbang */
+.highlight .cm { color: #60A0B0; font-style: italic } /* Comment.Multiline */
+.highlight .cp { color: #007020 } /* Comment.Preproc */
+.highlight .cpf { color: #60A0B0; font-style: italic } /* Comment.PreprocFile */
+.highlight .c1 { color: #60A0B0; font-style: italic } /* Comment.Single */
+.highlight .cs { color: #60A0B0; background-color: #FFF0F0 } /* Comment.Special */
+.highlight .gd { color: #A00000 } /* Generic.Deleted */
+.highlight .ge { font-style: italic } /* Generic.Emph */
+.highlight .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.highlight .gr { color: #F00 } /* Generic.Error */
+.highlight .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.highlight .gi { color: #00A000 } /* Generic.Inserted */
+.highlight .go { color: #888 } /* Generic.Output */
+.highlight .gp { color: #C65D09; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.highlight .gt { color: #04D } /* Generic.Traceback */
+.highlight .kc { color: #007020; font-weight: bold } /* Keyword.Constant */
+.highlight .kd { color: #007020; font-weight: bold } /* Keyword.Declaration */
+.highlight .kn { color: #007020; font-weight: bold } /* Keyword.Namespace */
+.highlight .kp { color: #007020 } /* Keyword.Pseudo */
+.highlight .kr { color: #007020; font-weight: bold } /* Keyword.Reserved */
+.highlight .kt { color: #902000 } /* Keyword.Type */
+.highlight .m { color: #40A070 } /* Literal.Number */
+.highlight .s { color: #4070A0 } /* Literal.String */
+.highlight .na { color: #4070A0 } /* Name.Attribute */
+.highlight .nb { color: #007020 } /* Name.Builtin */
+.highlight .nc { color: #0E84B5; font-weight: bold } /* Name.Class */
+.highlight .no { color: #60ADD5 } /* Name.Constant */
+.highlight .nd { color: #555; font-weight: bold } /* Name.Decorator */
+.highlight .ni { color: #D55537; font-weight: bold } /* Name.Entity */
+.highlight .ne { color: #007020 } /* Name.Exception */
+.highlight .nf { color: #06287E } /* Name.Function */
+.highlight .nl { color: #002070; font-weight: bold } /* Name.Label */
+.highlight .nn { color: #0E84B5; font-weight: bold } /* Name.Namespace */
+.highlight .nt { color: #062873; font-weight: bold } /* Name.Tag */
+.highlight .nv { color: #BB60D5 } /* Name.Variable */
+.highlight .ow { color: #007020; font-weight: bold } /* Operator.Word */
+.highlight .w { color: #BBB } /* Text.Whitespace */
+.highlight .mb { color: #40A070 } /* Literal.Number.Bin */
+.highlight .mf { color: #40A070 } /* Literal.Number.Float */
+.highlight .mh { color: #40A070 } /* Literal.Number.Hex */
+.highlight .mi { color: #40A070 } /* Literal.Number.Integer */
+.highlight .mo { color: #40A070 } /* Literal.Number.Oct */
+.highlight .sa { color: #4070A0 } /* Literal.String.Affix */
+.highlight .sb { color: #4070A0 } /* Literal.String.Backtick */
+.highlight .sc { color: #4070A0 } /* Literal.String.Char */
+.highlight .dl { color: #4070A0 } /* Literal.String.Delimiter */
+.highlight .sd { color: #4070A0; font-style: italic } /* Literal.String.Doc */
+.highlight .s2 { color: #4070A0 } /* Literal.String.Double */
+.highlight .se { color: #4070A0; font-weight: bold } /* Literal.String.Escape */
+.highlight .sh { color: #4070A0 } /* Literal.String.Heredoc */
+.highlight .si { color: #70A0D0; font-style: italic } /* Literal.String.Interpol */
+.highlight .sx { color: #C65D09 } /* Literal.String.Other */
+.highlight .sr { color: #235388 } /* Literal.String.Regex */
+.highlight .s1 { color: #4070A0 } /* Literal.String.Single */
+.highlight .ss { color: #517918 } /* Literal.String.Symbol */
+.highlight .bp { color: #007020 } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #06287E } /* Name.Function.Magic */
+.highlight .vc { color: #BB60D5 } /* Name.Variable.Class */
+.highlight .vg { color: #BB60D5 } /* Name.Variable.Global */
+.highlight .vi { color: #BB60D5 } /* Name.Variable.Instance */
+.highlight .vm { color: #BB60D5 } /* Name.Variable.Magic */
+.highlight .il { color: #40A070 } /* Literal.Number.Integer.Long */</style></head>
+<body><header><a href="https://ikablocontact.github.io/automate-the-office/">Automate the Office</a><a href="https://www.youtube.com/@AutomateTheOffice">YouTube channel</a></header>
+<main>
+<article><h1>Pivot Tables Explained: One Dataset, Four Answers</h1>
+<p class="lead">Tutorial · 4:16 video · 2026-10-27</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dlUhxC8pBMY" title="Pivot Tables Explained: One Dataset, Four Answers" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p>What is a pivot table, and how do you use it? We take one table of 160 fictional sales orders and answer four different questions by only changing which fields go in Rows, Columns, Values and Filter: total by region, count and average by category, a region-by-category grid, and a monthly view of one region. Every number is checked with a separate calculation in plain Python. We also show the trap that catches most beginners: a pivot table does not update until you refresh it. Built in LibreOffice Calc, not in desktop Excel: the idea is the same, but menus and some labels differ.</p>
+<p>Watch the video on YouTube: <a href="https://youtu.be/dlUhxC8pBMY">https://youtu.be/dlUhxC8pBMY</a>. Spanish audio track available in the video's settings (gear icon, Audio track).</p>
+<h2>In this video</h2>
+<ul>
+<li><a href="https://youtu.be/dlUhxC8pBMY?t=0">0:00 The idea</a></li>
+<li><a href="https://youtu.be/dlUhxC8pBMY?t=34">0:34 Question 1: by region</a></li>
+<li><a href="https://youtu.be/dlUhxC8pBMY?t=66">1:06 Question 2: count and average</a></li>
+<li><a href="https://youtu.be/dlUhxC8pBMY?t=107">1:47 Question 3: rows and columns</a></li>
+<li><a href="https://youtu.be/dlUhxC8pBMY?t=144">2:24 Question 4: a filter</a></li>
+<li><a href="https://youtu.be/dlUhxC8pBMY?t=178">2:58 The trap: refresh</a></li>
+<li><a href="https://youtu.be/dlUhxC8pBMY?t=203">3:23 Checking the numbers</a></li>
+<li><a href="https://youtu.be/dlUhxC8pBMY?t=221">3:41 Limits</a></li>
+<li><a href="https://youtu.be/dlUhxC8pBMY?t=243">4:03 Next video</a></li>
+</ul>
+<h2>The idea</h2>
+<p>You have a long table of sales. Four people ask you four different questions. You do not need four reports. You need one pivot table, arranged four ways. In this video we build four of them from one dataset, and we check every number.</p>
+<p>Here is the data: 160 orders from a fictional shop. One row per order, with region, category, month, units and revenue. A pivot table does not change these rows. It groups them, and then it calculates one number for each group.</p>
+<p><em>On screen: sales.csv · Data, see it at <a href="https://youtu.be/dlUhxC8pBMY?t=17">0:17</a>.</em></p>
+<h2>Question 1: by region</h2>
+<p>Question one: which region sells the most? A pivot table has areas where you drop fields. Put the region in Rows. Put the revenue in Values, and choose Sum. That is the whole recipe: what to group by, and what to calculate.</p>
+<p><code>layout.txt</code>, lines 1 to 17:</p>
+<pre class="highlight"><code>Question 1: Which region sells the most?
+  Rows:    Region
+  Values:  Sum of Revenue
+
+Question 2: How big is the average order in each category?
+  Rows:    Category
+  Values:  Count of Order ID, Average of Revenue
+
+Question 3: Which category sells best in each region?
+  Rows:    Region
+  Columns: Category
+  Values:  Sum of Revenue
+
+Question 4: How does revenue change by month in the West?
+  Rows:    Month
+  Values:  Sum of Revenue
+  Filter:  Region = West
+</code></pre>
+
+<p>Four rows, one per region, and a total. Each number is the sum of many order rows. The West is first with 10,291. The South is very close, with 10,188.</p>
+<p><em>On screen: sales_pivots · Q1 Region, see it at <a href="https://youtu.be/dlUhxC8pBMY?t=50">0:50</a>.</em></p>
+<h2>Question 2: count and average</h2>
+<p>Same data, new question: how big is the average order in each category? We group by category, but now we calculate two things: a count of orders and an average of revenue. The calculation is not always a sum. Microsoft says Excel sums number fields by default, and counts text fields. You can change it.</p>
+<p><code>layout.txt</code>, lines 1 to 17:</p>
+<pre class="highlight"><code>Question 1: Which region sells the most?
+  Rows:    Region
+  Values:  Sum of Revenue
+
+Question 2: How big is the average order in each category?
+  Rows:    Category
+  Values:  Count of Order ID, Average of Revenue
+
+Question 3: Which category sells best in each region?
+  Rows:    Region
+  Columns: Category
+  Values:  Sum of Revenue
+
+Question 4: How does revenue change by month in the West?
+  Rows:    Month
+  Values:  Sum of Revenue
+  Filter:  Region = West
+</code></pre>
+
+<p>Furniture has the fewest orders, 39, but the biggest average order, about 385. Paper has 60 orders, and an average of only 71. So the count and the average tell different stories. A total alone would hide that.</p>
+<p><em>On screen: sales_pivots · Q2 Category, see it at <a href="https://youtu.be/dlUhxC8pBMY?t=89">1:29</a>.</em></p>
+<h2>Question 3: rows and columns</h2>
+<p>Question three: which category sells best in each region? Now there are two things to group by. The region goes in Rows, and the category goes in Columns. Values stay the same. Rows and columns together make a grid.</p>
+<p><code>layout.txt</code>, lines 1 to 17:</p>
+<pre class="highlight"><code>Question 1: Which region sells the most?
+  Rows:    Region
+  Values:  Sum of Revenue
+
+Question 2: How big is the average order in each category?
+  Rows:    Category
+  Values:  Count of Order ID, Average of Revenue
+
+Question 3: Which category sells best in each region?
+  Rows:    Region
+  Columns: Category
+  Values:  Sum of Revenue
+
+Question 4: How does revenue change by month in the West?
+  Rows:    Month
+  Values:  Sum of Revenue
+  Filter:  Region = West
+</code></pre>
+
+<p>Each region has its own winner. In the South, furniture leads with 6,977. In the West, tech leads with 6,362. So the best category depends on where you look. The first table, the total by region, could not show this. Same rows, just a different arrangement.</p>
+<p><em>On screen: sales_pivots · Q3 Region x Category, see it at <a href="https://youtu.be/dlUhxC8pBMY?t=123">2:03</a>.</em></p>
+<h2>Question 4: a filter</h2>
+<p>Question four: how does revenue change by month, only in the West? The month goes in Rows. The region goes into a filter, and we set it to West. Now the table only counts West orders.</p>
+<p><code>layout.txt</code>, lines 1 to 17:</p>
+<pre class="highlight"><code>Question 1: Which region sells the most?
+  Rows:    Region
+  Values:  Sum of Revenue
+
+Question 2: How big is the average order in each category?
+  Rows:    Category
+  Values:  Count of Order ID, Average of Revenue
+
+Question 3: Which category sells best in each region?
+  Rows:    Region
+  Columns: Category
+  Values:  Sum of Revenue
+
+Question 4: How does revenue change by month in the West?
+  Rows:    Month
+  Values:  Sum of Revenue
+  Filter:  Region = West
+</code></pre>
+
+<p>The best month in the West was May, with 2,782. The weakest was March, with 791. The total of 10,291 is the same West number as in the first table. Same data, same answer, different view.</p>
+<p><em>On screen: sales_pivots · Q4 Months West, see it at <a href="https://youtu.be/dlUhxC8pBMY?t=158">2:38</a>.</em></p>
+<h2>The trap: refresh</h2>
+<p>Now the trap. A pivot table works on a snapshot of your data. Microsoft says you must refresh it after the data changes. Here we add 1,000 to one West order. The pivot table still shows 10,291. After a refresh, it shows 11,291. LibreOffice behaves the same way here. So refresh first, then trust the numbers.</p>
+<pre class="highlight"><code>$ python build_pivots.py   # LibreOffice's own Python
+Refresh test: add 1,000.00 to the revenue of one West order in the Data sheet
+  Source cell G10:         604.56 -&gt; 1,604.56
+  West total before the edit:     10,291.42
+  West total after the edit:      10,291.42   (pivot table not refreshed)
+  West total after Refresh:       11,291.42
+</code></pre>
+
+<h2>Checking the numbers</h2>
+<p>As always, we check the check. A separate Python script reads the same C S V file and does the grouping with plain dictionaries. No spreadsheet, no pivot code. It compares 36 numbers from the four tables, and finds zero differences.</p>
+<pre class="highlight"><code>$ python verify.py
+Q1 region: checked
+Q2 category: checked
+Q3 region x category: checked
+Q4 months in the West: checked
+
+Orders in sales.csv:     160
+Pivot tables in the file: 4
+Numbers compared:        36
+Different:               0
+MATCH
+</code></pre>
+
+<h2>Limits</h2>
+<p>Be honest about the limits. We built everything in LibreOffice, not in desktop Excel. The idea is the same, but menus and some labels differ. The saved file holds four pivot tables, but we did not open it in Excel. The data is fictional, and the Month column is plain text that we added ourselves.</p>
+<p><strong>What this does not cover</strong></p>
+<ul>
+<li>Built in LibreOffice, not in desktop Excel</li>
+<li>Saved file not opened in Excel</li>
+<li>Fictional data; Month is a plain-text column</li>
+<li>A pivot table needs a Refresh after the data changes</li>
+</ul>
+<h2>Next video</h2>
+<p>Next time, we send email from Excel automatically, with overdue invoice reminders and a Python script.</p>
+<h2>Download the files</h2>
+<p>The scripts and small data files used in this video (the data is fictional). Folder: <a href="https://ikablocontact.github.io/automate-the-office/files/pivot-tables/"><code>files/pivot-tables/</code></a>.</p>
+<ul>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/pivot-tables/build_pivots.py">build_pivots.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/pivot-tables/layout.txt">layout.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/pivot-tables/make_data.py">make_data.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/pivot-tables/pivot_values.json">pivot_values.json</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/pivot-tables/sales.csv">sales.csv</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/pivot-tables/sales_pivots.ods">sales_pivots.ods</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/pivot-tables/sales_pivots.xlsx">sales_pivots.xlsx</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/pivot-tables/verify.py">verify.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/pivot-tables/outputs/pivots.txt">outputs/pivots.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/pivot-tables/outputs/refresh.txt">outputs/refresh.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/pivot-tables/outputs/verificacion.txt">outputs/verificacion.txt</a></li>
+</ul>
+<h2>More</h2>
+<ul>
+<li>Video: <a href="https://youtu.be/dlUhxC8pBMY">Pivot Tables Explained: One Dataset, Four Answers</a></li>
+<li>Channel: <a href="https://www.youtube.com/@AutomateTheOffice">Automate the Office</a></li>
+<li>All tutorials: <a href="https://ikablocontact.github.io/automate-the-office/">https://ikablocontact.github.io/automate-the-office/</a></li>
+</ul>
+<p><em>The data in these tutorials is fictional. Every number quoted comes from code that was actually run.</em></p>
+</article>
+</main>
+<footer>Automate the Office · tutorials to automate office work with Excel, Python and free tools. <a href="https://www.youtube.com/@AutomateTheOffice">Subscribe on YouTube</a>.</footer>
+</body></html>

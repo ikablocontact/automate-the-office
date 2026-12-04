@@ -1,0 +1,6 @@
+Files read:            8  (W34 to W41)
+Rows read:           683
+Duplicate orders:     28  (the same order is in two files)
+Held back:             5  (dated after W41, they come in the next file)
+Orders kept:         650
+Saved: kpi_dashboard.xlsx

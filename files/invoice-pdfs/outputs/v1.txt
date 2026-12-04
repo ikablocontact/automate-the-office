@@ -1,0 +1,8 @@
+Read 200 PDFs -> results_v1.csv
+Checked against truth.csv: 200 invoices
+Field         Right  Empty  Wrong
+invoice_no       51    149      0
+date             36    164      0
+total            66    121     13
+vendor          173      6     21
+All four fields right: 36 of 200

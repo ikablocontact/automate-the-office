@@ -1,0 +1,7 @@
+GET https://api.frankfurter.dev/v2/rates?base=EUR&quotes=USD,GBP,JPY
+HTTP 200
+Answered: Thu, 22 Oct 2026 09:12:19 GMT
+
+{"date": "2026-10-22", "base": "EUR", "quote": "GBP", "rate": 0.83942}
+{"date": "2026-10-22", "base": "EUR", "quote": "JPY", "rate": 177.61}
+{"date": "2026-10-22", "base": "EUR", "quote": "USD", "rate": 1.1232}

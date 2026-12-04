@@ -1,0 +1,7 @@
+Employees compared:      24
+Same hours and cost:     24
+Different:               0
+Counts compared:         5  (different: 0)
+Rejected, bad time:      7  (expected 7)
+Rejected, unknown ID:    4  (expected 4)
+MATCH

@@ -1,0 +1,5 @@
+GET https://www.ecb.europa.eu/robots.txt
+  HTTP 200 · 35 lines
+  Rates page allowed for us: yes
+  XML file allowed for us:   yes
+  Crawl-delay asked: 5 s
