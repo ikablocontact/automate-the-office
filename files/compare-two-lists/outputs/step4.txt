@@ -1,0 +1,9 @@
+Same ID, different plan: 6
+   key Plan Jan Plan Feb
+C-1006      Pro    Basic
+C-1010    Basic      Pro
+C-1015    Basic Standard
+C-1023    Basic      Pro
+C-1031      Pro    Basic
+C-1037      Pro Standard
+Saved report.xlsx with 3 sheets: Gone, New, Changed

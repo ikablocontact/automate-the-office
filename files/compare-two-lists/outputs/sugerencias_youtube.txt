@@ -1,0 +1,6 @@
+== excel compare two lists
+["excel compare two lists and return differences", "excel compare two lists", "excel countif compare two lists", "excel vlookup compare two lists", "vlookup in excel compare two lists", "compare two lists in excel and highlight matches", "compare two lists in excel for differences"]
+== excel compare two columns
+["excel compare two columns for matches and differences", "excel compare two columns for matches", "excel compare two columns", "excel compare two columns for differences", "excel compare two columns and find the missing values", "excel compare two columns and return value from third", "excel compare two columns to find unmatched values", "vlookup in excel compare two columns", "excel conditional formatting compare two columns", "compare two columns in excel and highlight differences"]
+== compare two excel sheets
+["compare two excel sheets using vlookup", "compare two excel sheets and highlight differences", "compare two excel sheets for matching data", "compare two excel sheets for duplicates", "compare two excel sheets and find differences", "compare two excel sheets and catch every single difference", "compare two excel sheets using power query", "compare two excel sheets for differences", "compare two excel sheets using vlookup malayalam", "compare two excel sheets"]

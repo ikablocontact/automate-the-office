@@ -1,0 +1,3 @@
+IDs with extra spaces or lower case: 5
+Repeated IDs in February: 3
+February rows after cleaning: 41

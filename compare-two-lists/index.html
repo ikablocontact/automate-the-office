@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel Compare Two Lists and Return Differences: Missing, New and Changed | Automate the Office</title>
+<meta name="description" content="How do you compare two lists in Excel and return the differences? We take two fictional customer lists, one for January and one for February, and answer…">
+<link rel="canonical" href="https://ikablocontact.github.io/automate-the-office/compare-two-lists/">
+<meta property="og:type" content="article"><meta property="og:title" content="Excel Compare Two Lists and Return Differences: Missing, New and Changed | Automate the Office"><meta property="og:description" content="How do you compare two lists in Excel and return the differences? We take two fictional customer lists, one for January and one for February, and answer…">
+<meta property="og:url" content="https://ikablocontact.github.io/automate-the-office/compare-two-lists/"><meta property="og:image" content="https://i.ytimg.com/vi/yM9LS8V_0kE/maxresdefault.jpg"><meta property="og:site_name" content="Automate the Office">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Excel Compare Two Lists and Return Differences: Missing, New and Changed | Automate the Office"><meta name="twitter:description" content="How do you compare two lists in Excel and return the differences? We take two fictional customer lists, one for January and one for February, and answer…"><meta name="twitter:image" content="https://i.ytimg.com/vi/yM9LS8V_0kE/maxresdefault.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Excel Compare Two Lists and Return Differences: Missing, New and Changed", "description": "How do you compare two lists in Excel and return the differences? We take two fictional customer lists, one for January and one for February, and answer…", "image": "https://i.ytimg.com/vi/yM9LS8V_0kE/maxresdefault.jpg", "inLanguage": "en", "mainEntityOfPage": "https://ikablocontact.github.io/automate-the-office/compare-two-lists/", "author": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "publisher": {"@type": "Organization", "name": "Automate the Office", "url": "https://www.youtube.com/@AutomateTheOffice"}, "keywords": "excel compare two lists, compare two lists in excel, excel compare two columns, compare two excel lists and return differences, find missing values in excel, excel countif compare two lists, excel xlookup compare two lists, compare two excel sheets, pandas compare two dataframes, python excel automation, excel tutorial", "datePublished": "2026-12-10T09:20:00Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Excel Compare Two Lists and Return Differences: Missing, New and Changed", "description": "How do you compare two lists in Excel and return the differences? We take two fictional customer lists, one for January and one for February, and answer three questions: who is gone, who is new, and who changed plan. A quick exact-text compare reports 9 and 10 differences. After cleaning the IDs and removing repeated rows, the real answer is 4 customers gone, 5 new and 6 plan changes. The comparison runs in Python with pandas, and a second script checks every result. We also name the Excel formulas for the same questions (COUNTIF, XLOOKUP, conditional formatting). The Excel formulas are not run in this video. All data is fictional. Follow-up to \"Web Scraping to Excel vs an API: Same Data, One Breaks Silently\".", "thumbnailUrl": "https://i.ytimg.com/vi/yM9LS8V_0kE/maxresdefault.jpg", "embedUrl": "https://www.youtube.com/embed/yM9LS8V_0kE", "contentUrl": "https://youtu.be/yM9LS8V_0kE", "duration": "PT3M11S", "uploadDate": "2026-12-10T09:20:00Z"}</script>
+<style>
+:root{--bg:#fff;--fg:#1b2430;--mut:#5b6b7d;--acc:#0b6bcb;--card:#f3f6fa;--bd:#d8e0ea;--code:#f6f8fa}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1621;--fg:#e8eef5;--mut:#8fa3b8;--acc:#4cc2ff;--card:#162231;--bd:#243449;--code:#0a0f16}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:820px;margin:0 auto;padding:0 20px}header{padding-top:22px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header a{color:var(--mut);text-decoration:none;font-weight:600}a{color:var(--acc)}h1{font-size:2rem;line-height:1.2;margin:.6em 0 .4em}h2{font-size:1.4rem;margin:1.8em 0 .4em}
+.video{position:relative;padding-top:56.25%;margin:1em 0;border-radius:10px;overflow:hidden;background:#000}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+pre{background:var(--code);border:1px solid var(--bd);border-radius:8px;padding:14px;overflow:auto;font-size:.82rem;line-height:1.5}code{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+table{border-collapse:collapse;width:100%;margin:1em 0}td,th{border:1px solid var(--bd);padding:8px 10px;text-align:left}th{background:var(--card)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;list-style:none;padding:0}.cards a{display:block;background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--fg);height:100%}
+.cards img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}.cards span{display:block;padding:10px 12px;font-weight:600;line-height:1.3;font-size:1rem}
+footer{color:var(--mut);font-size:.9rem;padding-top:30px;padding-bottom:40px}.lead{color:var(--mut)}
+.highlight .c,.highlight .c1{color:#6a8a6a}.highlight .k,.highlight .kn,.highlight .kd{color:#cf222e}.highlight .s,.highlight .s1,.highlight .s2{color:#0a7a3d}.highlight .mi,.highlight .mf{color:#0b6bcb}
+pre { line-height: 125%; }
+td.linenos .normal { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.highlight .hll { background-color: #ffffcc }
+.highlight { background: #f0f0f0; }
+.highlight .c { color: #60A0B0; font-style: italic } /* Comment */
+.highlight .err { border: 1px solid #F00 } /* Error */
+.highlight .k { color: #007020; font-weight: bold } /* Keyword */
+.highlight .o { color: #666 } /* Operator */
+.highlight .ch { color: #60A0B0; font-style: italic } /* Comment.Hashbang */
+.highlight .cm { color: #60A0B0; font-style: italic } /* Comment.Multiline */
+.highlight .cp { color: #007020 } /* Comment.Preproc */
+.highlight .cpf { color: #60A0B0; font-style: italic } /* Comment.PreprocFile */
+.highlight .c1 { color: #60A0B0; font-style: italic } /* Comment.Single */
+.highlight .cs { color: #60A0B0; background-color: #FFF0F0 } /* Comment.Special */
+.highlight .gd { color: #A00000 } /* Generic.Deleted */
+.highlight .ge { font-style: italic } /* Generic.Emph */
+.highlight .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.highlight .gr { color: #F00 } /* Generic.Error */
+.highlight .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.highlight .gi { color: #00A000 } /* Generic.Inserted */
+.highlight .go { color: #888 } /* Generic.Output */
+.highlight .gp { color: #C65D09; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.highlight .gt { color: #04D } /* Generic.Traceback */
+.highlight .kc { color: #007020; font-weight: bold } /* Keyword.Constant */
+.highlight .kd { color: #007020; font-weight: bold } /* Keyword.Declaration */
+.highlight .kn { color: #007020; font-weight: bold } /* Keyword.Namespace */
+.highlight .kp { color: #007020 } /* Keyword.Pseudo */
+.highlight .kr { color: #007020; font-weight: bold } /* Keyword.Reserved */
+.highlight .kt { color: #902000 } /* Keyword.Type */
+.highlight .m { color: #40A070 } /* Literal.Number */
+.highlight .s { color: #4070A0 } /* Literal.String */
+.highlight .na { color: #4070A0 } /* Name.Attribute */
+.highlight .nb { color: #007020 } /* Name.Builtin */
+.highlight .nc { color: #0E84B5; font-weight: bold } /* Name.Class */
+.highlight .no { color: #60ADD5 } /* Name.Constant */
+.highlight .nd { color: #555; font-weight: bold } /* Name.Decorator */
+.highlight .ni { color: #D55537; font-weight: bold } /* Name.Entity */
+.highlight .ne { color: #007020 } /* Name.Exception */
+.highlight .nf { color: #06287E } /* Name.Function */
+.highlight .nl { color: #002070; font-weight: bold } /* Name.Label */
+.highlight .nn { color: #0E84B5; font-weight: bold } /* Name.Namespace */
+.highlight .nt { color: #062873; font-weight: bold } /* Name.Tag */
+.highlight .nv { color: #BB60D5 } /* Name.Variable */
+.highlight .ow { color: #007020; font-weight: bold } /* Operator.Word */
+.highlight .w { color: #BBB } /* Text.Whitespace */
+.highlight .mb { color: #40A070 } /* Literal.Number.Bin */
+.highlight .mf { color: #40A070 } /* Literal.Number.Float */
+.highlight .mh { color: #40A070 } /* Literal.Number.Hex */
+.highlight .mi { color: #40A070 } /* Literal.Number.Integer */
+.highlight .mo { color: #40A070 } /* Literal.Number.Oct */
+.highlight .sa { color: #4070A0 } /* Literal.String.Affix */
+.highlight .sb { color: #4070A0 } /* Literal.String.Backtick */
+.highlight .sc { color: #4070A0 } /* Literal.String.Char */
+.highlight .dl { color: #4070A0 } /* Literal.String.Delimiter */
+.highlight .sd { color: #4070A0; font-style: italic } /* Literal.String.Doc */
+.highlight .s2 { color: #4070A0 } /* Literal.String.Double */
+.highlight .se { color: #4070A0; font-weight: bold } /* Literal.String.Escape */
+.highlight .sh { color: #4070A0 } /* Literal.String.Heredoc */
+.highlight .si { color: #70A0D0; font-style: italic } /* Literal.String.Interpol */
+.highlight .sx { color: #C65D09 } /* Literal.String.Other */
+.highlight .sr { color: #235388 } /* Literal.String.Regex */
+.highlight .s1 { color: #4070A0 } /* Literal.String.Single */
+.highlight .ss { color: #517918 } /* Literal.String.Symbol */
+.highlight .bp { color: #007020 } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #06287E } /* Name.Function.Magic */
+.highlight .vc { color: #BB60D5 } /* Name.Variable.Class */
+.highlight .vg { color: #BB60D5 } /* Name.Variable.Global */
+.highlight .vi { color: #BB60D5 } /* Name.Variable.Instance */
+.highlight .vm { color: #BB60D5 } /* Name.Variable.Magic */
+.highlight .il { color: #40A070 } /* Literal.Number.Integer.Long */</style></head>
+<body><header><a href="https://ikablocontact.github.io/automate-the-office/">Automate the Office</a><a href="https://www.youtube.com/@AutomateTheOffice">YouTube channel</a></header>
+<main>
+<article><h1>Excel Compare Two Lists and Return Differences: Missing, New and Changed</h1>
+<p class="lead">Tutorial · 3:11 video · 2026-12-10</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yM9LS8V_0kE" title="Excel Compare Two Lists and Return Differences: Missing, New and Changed" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p>How do you compare two lists in Excel and return the differences? We take two fictional customer lists, one for January and one for February, and answer three questions: who is gone, who is new, and who changed plan. A quick exact-text compare reports 9 and 10 differences. After cleaning the IDs and removing repeated rows, the real answer is 4 customers gone, 5 new and 6 plan changes. The comparison runs in Python with pandas, and a second script checks every result. We also name the Excel formulas for the same questions (COUNTIF, XLOOKUP, conditional formatting). The Excel formulas are not run in this video. All data is fictional. Follow-up to &quot;Web Scraping to Excel vs an API: Same Data, One Breaks Silently&quot;.</p>
+<p>Watch the video on YouTube: <a href="https://youtu.be/yM9LS8V_0kE">https://youtu.be/yM9LS8V_0kE</a>. Spanish audio track available in the video's settings (gear icon, Audio track).</p>
+<h2>In this video</h2>
+<ul>
+<li><a href="https://youtu.be/yM9LS8V_0kE?t=0">0:00 The question</a></li>
+<li><a href="https://youtu.be/yM9LS8V_0kE?t=28">0:28 The quick way</a></li>
+<li><a href="https://youtu.be/yM9LS8V_0kE?t=47">0:47 Clean the key</a></li>
+<li><a href="https://youtu.be/yM9LS8V_0kE?t=65">1:05 The code</a></li>
+<li><a href="https://youtu.be/yM9LS8V_0kE?t=83">1:23 Who left, who is new</a></li>
+<li><a href="https://youtu.be/yM9LS8V_0kE?t=98">1:38 Who changed</a></li>
+<li><a href="https://youtu.be/yM9LS8V_0kE?t=122">2:02 In Excel</a></li>
+<li><a href="https://youtu.be/yM9LS8V_0kE?t=143">2:23 Check</a></li>
+<li><a href="https://youtu.be/yM9LS8V_0kE?t=159">2:39 Limits</a></li>
+<li><a href="https://youtu.be/yM9LS8V_0kE?t=178">2:58 Next video</a></li>
+</ul>
+<h2>The question</h2>
+<p>You have two lists of customers, last month and this month. Who left? Who is new? Who changed? Today we answer all three with a short script, and we check every number. All the data is fictional.</p>
+<p>This is the February list, from a billing system. The January list has the same four columns. Look at row 8: the ID is in lower case. And row 12 has a space before it. Keep that in mind.</p>
+<p><em>On screen: billing_february.xlsx · February, see it at <a href="https://youtu.be/yM9LS8V_0kE?t=13">0:13</a>.</em></p>
+<h2>The quick way</h2>
+<p>The quick way is to compare the IDs exactly as they are. January has 40 rows, February has 44. The quick compare finds 9 IDs only in January, and 10 only in February. That looks like a lot of change. It is not.</p>
+<pre class="highlight"><code>$ python lists.py 1
+January rows: 40
+February rows: 44
+IDs only in January: 9
+IDs only in February: 10
+</code></pre>
+
+<h2>Clean the key</h2>
+<p>Why? A computer sees a space or a capital letter as a different text. So we clean the key first. Five IDs were messy. Then we look for repeats. Three IDs appear twice in February. Without them, February has 41 rows.</p>
+<pre class="highlight"><code>$ python lists.py 2
+IDs with extra spaces or lower case: 5
+Repeated IDs in February: 3
+February rows after cleaning: 41
+</code></pre>
+
+<h2>The code</h2>
+<p>Here is the key part. Two lines build the clean key. Then one merge puts both lists side by side, using that key. An indicator column says where each row came from: only January, only February, or both. Three filters give us the three groups.</p>
+<p><code>lists.py</code>, lines 17 to 31:</p>
+<pre class="highlight"><code><span class="k">else</span><span class="p">:</span>
+    <span class="n">raw</span> <span class="o">=</span> <span class="n">feb</span><span class="p">[</span><span class="s2">"Customer ID"</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="n">jan</span><span class="p">[</span><span class="s2">"key"</span><span class="p">]</span> <span class="o">=</span> <span class="n">jan</span><span class="p">[</span><span class="s2">"Customer ID"</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span>
+    <span class="n">feb</span><span class="p">[</span><span class="s2">"key"</span><span class="p">]</span> <span class="o">=</span> <span class="n">feb</span><span class="p">[</span><span class="s2">"Customer ID"</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">step</span> <span class="o">==</span> <span class="s2">"2"</span><span class="p">:</span>                                <span class="c1"># clean the key, then look for repeated keys</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"IDs with extra spaces or lower case:"</span><span class="p">,</span> <span class="nb">int</span><span class="p">((</span><span class="n">raw</span> <span class="o">!=</span> <span class="n">feb</span><span class="p">[</span><span class="s2">"key"</span><span class="p">])</span><span class="o">.</span><span class="n">sum</span><span class="p">()))</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Repeated IDs in February:"</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">feb</span><span class="p">[</span><span class="s2">"key"</span><span class="p">]</span><span class="o">.</span><span class="n">duplicated</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()))</span>
+        <span class="n">feb</span> <span class="o">=</span> <span class="n">feb</span><span class="o">.</span><span class="n">drop_duplicates</span><span class="p">(</span><span class="s2">"key"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"February rows after cleaning:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">feb</span><span class="p">))</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">feb</span> <span class="o">=</span> <span class="n">feb</span><span class="o">.</span><span class="n">drop_duplicates</span><span class="p">(</span><span class="s2">"key"</span><span class="p">)</span>
+        <span class="n">both</span> <span class="o">=</span> <span class="n">jan</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">feb</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="s2">"key"</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"outer"</span><span class="p">,</span> <span class="n">suffixes</span><span class="o">=</span><span class="p">(</span><span class="s2">" Jan"</span><span class="p">,</span> <span class="s2">" Feb"</span><span class="p">),</span> <span class="n">indicator</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+        <span class="n">gone</span> <span class="o">=</span> <span class="n">both</span><span class="p">[</span><span class="n">both</span><span class="p">[</span><span class="s2">"_merge"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"left_only"</span><span class="p">]</span>
+        <span class="n">new</span> <span class="o">=</span> <span class="n">both</span><span class="p">[</span><span class="n">both</span><span class="p">[</span><span class="s2">"_merge"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"right_only"</span><span class="p">]</span>
+        <span class="n">kept</span> <span class="o">=</span> <span class="n">both</span><span class="p">[</span><span class="n">both</span><span class="p">[</span><span class="s2">"_merge"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"both"</span><span class="p">]</span>
+</code></pre>
+
+<h2>Who left, who is new</h2>
+<p>Now the real answer. Four customers are only in January: they are gone. Five are only in February: they are new. And 36 are in both lists. So the real difference is nine, not nineteen.</p>
+<pre class="highlight"><code>$ python lists.py 3
+Only in January (gone): 4 -&gt; C-1004, C-1012, C-1020, C-1028
+Only in February (new): 5 -&gt; C-1041, C-1042, C-1043, C-1044, C-1045
+In both lists: 36
+</code></pre>
+
+<h2>Who changed</h2>
+<p>Last question: same customer, different value. We compare the plan of the customers who are in both lists. Six changed plan, and the table shows the old plan and the new one. The script also saves a report with three sheets.</p>
+<pre class="highlight"><code>$ python lists.py 4
+Same ID, different plan: 6
+   key Plan Jan Plan Feb
+C-1006      Pro    Basic
+C-1010    Basic      Pro
+C-1015    Basic Standard
+C-1023    Basic      Pro
+C-1031      Pro    Basic
+C-1037      Pro Standard
+Saved report.xlsx with 3 sheets: Gone, New, Changed
+</code></pre>
+
+<p>Here is the changed sheet of that report, ready to send to a colleague. The new plan is highlighted.</p>
+<p><em>On screen: report.xlsx · Changed, see it at <a href="https://youtu.be/yM9LS8V_0kE?t=115">1:55</a>.</em></p>
+<h2>In Excel</h2>
+<p>Do you prefer formulas? The same questions work in Excel. COUNTIF on the other list shows who is missing. XLOOKUP brings back the other plan, so you can compare it. And conditional formatting can color the rows. We do not run these formulas in this video. Clean the IDs first with TRIM.</p>
+<p><strong>The same questions in Excel</strong></p>
+<ul>
+<li>Who is missing: COUNTIF of each ID in the other list</li>
+<li>Who changed: XLOOKUP the other plan, then compare</li>
+<li>Colors: conditional formatting with the same COUNTIF</li>
+<li>Clean the IDs first: TRIM removes extra spaces</li>
+</ul>
+<h2>Check</h2>
+<p>Do not trust one script. A second script reads the files again, without pandas. It checks the gone, new and changed customers against the answer key we saved when we built the data, and against the report. All three match.</p>
+<pre class="highlight"><code>$ python verify.py
+gone     OK
+new      OK
+changed  OK
+All checks passed
+</code></pre>
+
+<h2>Limits</h2>
+<p>Limits. The data is fictional and small. We need one clean key, the customer ID: if two customers share an ID, or an ID is typed wrong, no script can know. We did not run the Excel formulas here. And always check a few rows by eye before you act on a list.</p>
+<p><strong>What this does not cover</strong></p>
+<ul>
+<li>Fictional data, 40 customers</li>
+<li>One clean key needed: the customer ID</li>
+<li>Excel formulas named, not run here</li>
+<li>Always check a few rows by eye</li>
+</ul>
+<h2>Next video</h2>
+<p>If you have not seen it yet, the video about scraping a web page or using an API is on screen now. Thanks for watching.</p>
+<h2>Download the files</h2>
+<p>The scripts and small data files used in this video (the data is fictional). Folder: <a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/"><code>files/compare-two-lists/</code></a>.</p>
+<ul>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/billing_february.xlsx">billing_february.xlsx</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/build_case.py">build_case.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/crm_january.xlsx">crm_january.xlsx</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/expected.json">expected.json</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/lists.py">lists.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/report.xlsx">report.xlsx</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/verify.py">verify.py</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/outputs/step1.txt">outputs/step1.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/outputs/step2.txt">outputs/step2.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/outputs/step3.txt">outputs/step3.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/outputs/step4.txt">outputs/step4.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/outputs/sugerencias_youtube.txt">outputs/sugerencias_youtube.txt</a></li>
+<li><a href="https://ikablocontact.github.io/automate-the-office/files/compare-two-lists/outputs/verify.txt">outputs/verify.txt</a></li>
+</ul>
+<h2>More</h2>
+<ul>
+<li>Video: <a href="https://youtu.be/yM9LS8V_0kE">Excel Compare Two Lists and Return Differences: Missing, New and Changed</a></li>
+<li>Channel: <a href="https://www.youtube.com/@AutomateTheOffice">Automate the Office</a></li>
+<li>All tutorials: <a href="https://ikablocontact.github.io/automate-the-office/">https://ikablocontact.github.io/automate-the-office/</a></li>
+</ul>
+<p><em>The data in these tutorials is fictional. Every number quoted comes from code that was actually run.</em></p>
+</article>
+</main>
+<footer>Automate the Office · tutorials to automate office work with Excel, Python and free tools. <a href="https://www.youtube.com/@AutomateTheOffice">Subscribe on YouTube</a>. Scripts are free; if one saved you time, <a href="https://buy.stripe.com/6oU3cx4DL6zQgyCetHfjG02">buy us a coffee</a>.</footer>
+</body></html>

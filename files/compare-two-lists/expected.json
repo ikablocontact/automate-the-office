@@ -1,0 +1,45 @@
+{
+ "january_rows": 40,
+ "february_rows": 44,
+ "gone": [
+  "C-1004",
+  "C-1012",
+  "C-1020",
+  "C-1028"
+ ],
+ "new": [
+  "C-1041",
+  "C-1042",
+  "C-1043",
+  "C-1044",
+  "C-1045"
+ ],
+ "changed": {
+  "C-1006": [
+   "Pro",
+   "Basic"
+  ],
+  "C-1010": [
+   "Basic",
+   "Pro"
+  ],
+  "C-1015": [
+   "Basic",
+   "Standard"
+  ],
+  "C-1023": [
+   "Basic",
+   "Pro"
+  ],
+  "C-1031": [
+   "Pro",
+   "Basic"
+  ],
+  "C-1037": [
+   "Pro",
+   "Standard"
+  ]
+ },
+ "messy": 5,
+ "duplicates": 3
+}

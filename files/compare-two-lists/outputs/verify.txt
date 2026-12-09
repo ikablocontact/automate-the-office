@@ -1,0 +1,4 @@
+gone     OK
+new      OK
+changed  OK
+All checks passed

@@ -1,0 +1,4 @@
+January rows: 40
+February rows: 44
+IDs only in January: 9
+IDs only in February: 10
