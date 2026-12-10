@@ -1,0 +1,5 @@
+rows                     OK
+against the answer key   OK
+against the clean file   OK
+ZIPs stored as text      OK
+All checks passed

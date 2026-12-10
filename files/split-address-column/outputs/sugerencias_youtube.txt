@@ -1,0 +1,6 @@
+== excel split column
+["excel split column into multiple columns", "excel split column", "excel split column by delimiter", "split excel column into two", "excel split text into columns", "excel split data into columns", "excel split text to column", "power query excel split column", "excel split name into two columns"]
+== excel text to columns
+["excel text to columns tutorial", "excel text to columns", "excel text to columns formula", "excel text to columns date", "excel text to columns hindi", "excel text to columns tamil", "excel text to columns bangla", "text to columns excel español", "text to columns trong excel", "excel convert text to columns"]
+== excel leading zeros
+["excel leading zeros", "excel keep leading zeros", "excel add leading zeros", "excel remove leading zeros"]

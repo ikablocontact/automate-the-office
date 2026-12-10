@@ -1,0 +1,7 @@
+Rows: 40
+Rows with 3 parts: 40
+ZIPs with 5 digits: 40
+ZIPs that keep a leading zero: 11
+Streets that keep their comma: 7
+Rows flagged for review: 0
+Saved leads_clean.xlsx

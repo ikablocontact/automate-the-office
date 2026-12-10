@@ -1,0 +1,8 @@
+Rows: 40
+Rows split into 4 parts, not 3: 7
+ZIPs that lost a leading zero: 10
+Rows with a wrong city or ZIP: 17
+           Street      City    ZIP
+0  32 Lake Street     Tampa  33601
+3    76 Mill Lane    Unit 5  Boise
+5  85 Lake Street  Hartford   6103
