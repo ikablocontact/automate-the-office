@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programar canal | Automate the Office</title>
+<meta name="robots" content="noindex">
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#222}h1,h2{line-height:1.2}nav a{margin-right:1rem}</style>
+</head>
+<body>
+<nav><a href="../">Automate the Office</a><a href="../privacy/">Privacy policy</a><a href="../terms/">Terms of service</a></nav>
+<h1>Programar canal</h1>
+<p>"Programar canal" is a small internal command-line tool that ikablo runs on its own computer to publish its own videos on
+its own YouTube channels: <a href="https://www.youtube.com/@AutomateTheOffice">Automate the Office</a> and
+<a href="https://www.youtube.com/channel/UC40p61NAzadSUgkSDxtxSpw">Eso no viene en el libro</a>. It has no public interface
+and no other users.</p>
+<h2>What it does</h2>
+<ol>
+<li>Uploads each finished video file as private (<code>videos.insert</code>).</li>
+<li>Sets title, description with sources, tags, category, language, "not made for kids" and the publish date
+(<code>videos.update</code>), and the thumbnail for long videos (<code>thumbnails.set</code>).</li>
+<li>Uploads Spanish/English captions (<code>captions.insert</code>) and posts one pinned comment from the channel linking the
+related video (<code>commentThreads.insert</code>).</li>
+<li>Reads the channel's own uploads to avoid duplicates and find free publishing slots (<code>channels.list</code>,
+<code>playlistItems.list</code>, <code>videos.list</code>).</li>
+</ol>
+<p>It uses the YouTube API Services; see the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>,
+the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, our <a href="../privacy/">privacy policy</a>
+and our <a href="../terms/">terms of service</a>.</p>
+<p>Contact: ikablo · <a href="mailto:ikablo.contact@gmail.com">ikablo.contact@gmail.com</a></p>
+</body>
+</html>
